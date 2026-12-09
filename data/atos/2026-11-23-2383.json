@@ -1,0 +1,526 @@
+[
+ {
+  "ato_id": "276039",
+  "grupo": "ATOS DA SECRETARIA GERAL",
+  "texto": "Portaria Nº 10184/2026/SEGE\nFortaleza, 19 de novembro de 2026\nO PROCURADOR-GERAL DE JUSTIÇA DO ESTADO DO\nCEARÁ,  ou seu substituto legal na forma da Lei\nComplementar n° 72/2008 (Lei Orgânica e Estatuto do\nMinistério Público do Ceará), bem como a autoridade com\npoderes delegados, abaixo subscrito, no uso de suas atribuições\nlegais e tendo em vista o que consta no Processo n°\n31.00165633/2026-37,\nCONSIDERANDO a Portaria n° 8651/2026/SERH, datada de\n04 de novembro de 2026;\nRESOLVE REVOGAR com efeito retroativo a 28 de outubro\nde 2026, a Portaria n° 2587/2026/SEGE, datada de 27/03/2026,\nque concedeu à Promotora de Justiça LARA DOURADO\nMAPURUNGA PEREIRA, titular da 3ª Promotoria de Justiça\nde Itapajé, exercer suas atividades ministeriais em regime de\nteletrabalho\nRegistre-se. Publique-se. Cumpra-se\nFortaleza, aos 19 de novembro de 2026.\nMÔNICA KALINE BARBOSA DE OLIVEIRA NOBRE\nSECRETÁRIO(A) GERAL AUXILIAR",
+  "titulo": "Portaria Nº 10184/2026/SEGE",
+  "tipo": "Portaria",
+  "numero": "10184/2026/SEGE",
+  "data_ato": "2026-11-19",
+  "abas": [
+   "lara"
+  ],
+  "data": "2026-11-23",
+  "edicao": 2383,
+  "edicao_id": 2795
+ },
+ {
+  "ato_id": "276245",
+  "grupo": "ATOS DA SECRETARIA GERAL",
+  "texto": "Portaria Nº 10231/2026/SEGE\nFortaleza, 23 de novembro de 2026\nO PROCURADOR-GERAL DE JUSTIÇA DO ESTADO DO\nCEARÁ,  ou seu substituto legal na forma da Lei\nComplementar n° 72/2008 (Lei Orgânica e Estatuto do\nMinistério Público do Ceará), bem como a autoridade com\npoderes delegados, abaixo subscrito, no uso de suas atribuições\nlegais e tendo em vista o que consta no Processo n°\n31.00166557/2026-18\nRESOLVE DESIGNAR O PROMOTOR DE JUSTIÇA ALAN\nMOITINHO FERRAZ, titular da 10ª Promotoria de Justiça de\nCaucaia, para, sem prejuízo de suas atribuições, representar o\nMinistério Público junto à 7ª Promotoria de Justiça de Caucaia,\na partir de 30/11/2026 a 08/12/2026, em face das férias do\nPromotor de Justiça titular ANTONIO MONTEIRO MAIA\nJUNIOR, com ônus para a Procuradoria-Geral de Justiça.\nRegistre-se. Publique-se. Cumpra-se\nFortaleza, aos 23 de novembro de 2026.\nMÔNICA KALINE BARBOSA DE OLIVEIRA NOBRE\nSECRETÁRIO(A) GERAL AUXILIAR",
+  "titulo": "Portaria Nº 10231/2026/SEGE",
+  "tipo": "Portaria",
+  "numero": "10231/2026/SEGE",
+  "data_ato": "2026-11-23",
+  "regional_caucaia": false,
+  "abas": [
+   "caucaia"
+  ],
+  "data": "2026-11-23",
+  "edicao": 2383,
+  "edicao_id": 2795
+ },
+ {
+  "ato_id": "276109",
+  "grupo": "ATOS DA SECRETARIA DE GESTÃO DE PESSOAS",
+  "texto": "Portaria Nº 9338/2026/SERH\nFortaleza, 25 de novembro de 2026\nSecretaria de Gestão de Pessoas\nPortaria nº 9338/2026\nO PROCURADOR-GERAL DE JUSTIÇA DO ESTADO DO\nCEARÁ, ou seu substituto legal na forma da Lei Complementar\nn° 72/2008 (Lei Orgânica e Estatuto do Ministério Público do\nEstado do Ceará), bem como a autoridade com poderes\ndelegados, abaixo subscrito, no uso de suas atribuições legais;\nCONSIDERANDO o  teor do Processo de Gestão\nAdministrativa n° 31.00158956/2026-90.\nRESOLVE DESIGNAR a Servidora AMANDA RÉGIA\nSANTOS DA SILVA, Assessor Jurídico Especial II, matrícula\nfuncional n° 22012517, lotada na 48ª Procuradoria de Justiça,\npara participar do evento CARAVANA MPCE QUIXADÁ, a\nser realizado em Quixadá/CE, no período de 23/11/2026 a\n25/11/2026, com saída no dia 25/11/2026 e retorno no dia\n25/11/2026, concedendo:\nÀ servidora AMANDA RÉGIA SANTOS DA SILVA o\npagamento de 01 diária, no valor unitário de R$ 415,00,\ndescontando o Auxilio Alimentação de R$ 77,23 do total de\ndiárias, totalizando o montante individual de R$ 337,77\ndevendo a despesa correr por conta de verba própria da\nProcuradoria-Geral de Justiça.\nRegistre-se. Publique-se. Cumpra-se.\nFortaleza, aos 23 de Novembro de 2026.\nFrancisco Diassis Alves Leitão\nSubprocurador-Geral de Justiça de Administração",
+  "titulo": "Portaria Nº 9338/2026/SERH",
+  "tipo": "Portaria",
+  "numero": "9338/2026/SERH",
+  "data_ato": "2026-11-25",
+  "diarias": [
+   {
+    "destino": "Quixadá/CE",
+    "inicio": "2026-11-23",
+    "fim": "2026-11-25",
+    "saida": "2026-11-25",
+    "retorno": "2026-11-25",
+    "revogacao": false,
+    "pessoa": "Amanda Régia Santos da Silva",
+    "qtd": 1,
+    "valor_unitario": 415.0,
+    "valor_total": 337.77
+   }
+  ],
+  "abas": [
+   "diarias"
+  ],
+  "data": "2026-11-23",
+  "edicao": 2383,
+  "edicao_id": 2795
+ },
+ {
+  "ato_id": "276111",
+  "grupo": "ATOS DA SECRETARIA DE GESTÃO DE PESSOAS",
+  "texto": "Portaria Nº 9339/2026/SERH\nFortaleza, 10 de novembro de 2026\nSecretaria de Gestão de Pessoas\nPortaria nº 9339/2026\nO PROCURADOR-GERAL DE JUSTIÇA DO ESTADO DO\nCEARÁ, ou seu substituto legal na forma da Lei Complementar\nn° 72/2008 (Lei Orgânica e Estatuto do Ministério Público do\nEstado do Ceará), bem como a autoridade com poderes\ndelegados, abaixo subscrito, no uso de suas atribuições legais;\nCONSIDERANDO o  teor do Processo de Gestão\nAdministrativa n° 31.00162454/2026-25.\nRESOLVE CONCEDER ao Servidor ANTONIO RODRIGO\nMUNIZ MIRA, Assessor Jurídico I, matrícula funcional n°\n22042610, lotado na Promotoria de Justiça de Coreaú, o\npagamento de 01 diária, no valor unitário de R$ 415,00,\ndescontando o Auxilio Alimentação de R$ 77,23 do total de\ndiárias, totalizando o montante individual de R$ 337,77, em\nvirtude do Deslocamento para prestar serviço a vinculada de\nMoraújo, realizado em Moraújo/CE, no dia 10/11/2026,\ndevendo a despesa correr por conta de verba própria da\nProcuradoria-Geral de Justiça.\nRegistre-se. Publique-se. Cumpra-se.\nFortaleza, aos 23 de Novembro de 2026.\nFrancisco Diassis Alves Leitão\nSubprocurador-Geral de Justiça de Administração",
+  "titulo": "Portaria Nº 9339/2026/SERH",
+  "tipo": "Portaria",
+  "numero": "9339/2026/SERH",
+  "data_ato": "2026-11-10",
+  "diarias": [
+   {
+    "destino": "Moraújo/CE",
+    "inicio": "2026-11-10",
+    "fim": "2026-11-10",
+    "saida": "",
+    "retorno": "",
+    "revogacao": false,
+    "pessoa": "Antonio Rodrigo Muniz Mira",
+    "qtd": 1,
+    "valor_unitario": 415.0,
+    "valor_total": 337.77
+   }
+  ],
+  "abas": [
+   "diarias"
+  ],
+  "data": "2026-11-23",
+  "edicao": 2383,
+  "edicao_id": 2795
+ },
+ {
+  "ato_id": "276118",
+  "grupo": "ATOS DA SECRETARIA DE GESTÃO DE PESSOAS",
+  "texto": "Portaria Nº 9340/2026/SERH\nFortaleza, 23 de novembro de 2026\nSecretaria de Gestão de Pessoas\nPortaria nº 9340/2026\nO PROCURADOR-GERAL DE JUSTIÇA DO ESTADO DO\nCEARÁ, ou seu substituto legal na forma da Lei Complementar\nn° 72/2008 (Lei Orgânica e Estatuto do Ministério Público do\nEstado do Ceará), bem como a autoridade com poderes\ndelegados, abaixo subscrito, no uso de suas atribuições legais;\nCONSIDERANDO o  teor do Processo de Gestão\nAdministrativa n° 31.00164610/2026-13.\nRESOLVE DESIGNAR Dr. RAFAEL DE PAULA PESSOA\nMORAIS, Promotor de Justiça, matrícula funcional n°\n21704318, titular da 152ª Promotoria de Justiça de Fortaleza,\npara participar do evento Caravana do MP, a ser realizado em\nQuixadá/CE, no período de 23/11/2026 a 24/11/2026, com\nsaída no dia 23/11/2026 e retorno no dia 24/11/2026,\nconcedendo:\nAo membro RAFAEL DE PAULA PESSOA MORAIS o\npagamento de 02 diárias, cada uma no valor unitário de R$\n1.325,11, totalizando o montante individual de R$ 2.650,21,\ndevendo a despesa correr por conta de verba própria da\nProcuradoria-Geral de Justiça.\nRegistre-se. Publique-se. Cumpra-se.\nFortaleza, aos 23 de Novembro de 2026.\nFrancisco Diassis Alves Leitão\nSubprocurador-Geral de Justiça de Administração",
+  "titulo": "Portaria Nº 9340/2026/SERH",
+  "tipo": "Portaria",
+  "numero": "9340/2026/SERH",
+  "data_ato": "2026-11-23",
+  "diarias": [
+   {
+    "destino": "Quixadá/CE",
+    "inicio": "2026-11-23",
+    "fim": "2026-11-24",
+    "saida": "2026-11-23",
+    "retorno": "2026-11-24",
+    "revogacao": false,
+    "pessoa": "Rafael de Paula Pessoa Morais",
+    "qtd": 2,
+    "valor_unitario": 1325.11,
+    "valor_total": 2650.21
+   }
+  ],
+  "abas": [
+   "diarias"
+  ],
+  "data": "2026-11-23",
+  "edicao": 2383,
+  "edicao_id": 2795
+ },
+ {
+  "ato_id": "276123",
+  "grupo": "ATOS DA SECRETARIA DE GESTÃO DE PESSOAS",
+  "texto": "Portaria Nº 9342/2026/SERH\nFortaleza, 17 de novembro de 2026\nSecretaria de Gestão de Pessoas\nPortaria nº 9342/2026\nO PROCURADOR-GERAL DE JUSTIÇA DO ESTADO DO\nCEARÁ, ou seu substituto legal na forma da Lei Complementar\nn° 72/2008 (Lei Orgânica e Estatuto do Ministério Público do\nEstado do Ceará), bem como a autoridade com poderes\ndelegados, abaixo subscrito, no uso de suas atribuições legais;\nCONSIDERANDO o  teor do Processo de Gestão\nAdministrativa n° 31.00164872/2026-20.\nRESOLVE CONCEDER à Dra. MARIA CAROLINA DE\nPAULA SANTOS STEINDORFER, Promotora de Justiça,\nmatrícula funcional n° 21710512, titular da 151ª Promotoria de\nJustiça de Fortaleza, o pagamento de 01 diária, no valor unitário\nde R$ 1.325,11, em virtude do evento INTEGRASEG -\nProtocolo Seguro, realizado em Russas/CE, no dia 17/11/2026,\ndevendo a despesa correr por conta de verba própria da\nProcuradoria-Geral de Justiça.\nRegistre-se. Publique-se. Cumpra-se.\nFortaleza, aos 23 de Novembro de 2026.\nFrancisco Diassis Alves Leitão\nSubprocurador-Geral de Justiça de Administração",
+  "titulo": "Portaria Nº 9342/2026/SERH",
+  "tipo": "Portaria",
+  "numero": "9342/2026/SERH",
+  "data_ato": "2026-11-17",
+  "diarias": [
+   {
+    "destino": "Russas/CE",
+    "inicio": "2026-11-17",
+    "fim": "2026-11-17",
+    "saida": "",
+    "retorno": "",
+    "revogacao": false,
+    "pessoa": "Dra. MARIA CAROLINA DE PAULA SANTOS STEINDORFER",
+    "qtd": 1,
+    "valor_unitario": 1325.11,
+    "valor_total": 1325.11
+   }
+  ],
+  "abas": [
+   "diarias"
+  ],
+  "data": "2026-11-23",
+  "edicao": 2383,
+  "edicao_id": 2795
+ },
+ {
+  "ato_id": "276130",
+  "grupo": "ATOS DA SECRETARIA DE GESTÃO DE PESSOAS",
+  "texto": "Portaria Nº 9343/2026/SERH\nFortaleza, 16 de novembro de 2026\nSecretaria de Gestão de Pessoas\nPortaria nº 9343/2026\nO PROCURADOR-GERAL DE JUSTIÇA DO ESTADO DO\nCEARÁ, ou seu substituto legal na forma da Lei Complementar\nn° 72/2008 (Lei Orgânica e Estatuto do Ministério Público do\nEstado do Ceará), bem como a autoridade com poderes\ndelegados, abaixo subscrito, no uso de suas atribuições legais;\nCONSIDERANDO o  teor do Processo de Gestão\nAdministrativa n° 31.00164928/2026-60.\nRESOLVE CONCEDER  à Servidora MARCIA DE\nOLIVEIRA TEIXEIRA, Soldado da Policia Militar, matrícula\nfuncional n° 21434914, lotada na Assistência Militar do\nMinistério Público, o pagamento de 01 diária, no valor unitário\nde R$ 415,00, descontando o Auxilio Alimentação de R$ 77,23\ndo total de diárias, totalizando o montante individual de R$\n337,77, em virtude das Ações de inteligência na cidade de\nCruz-Ce, realizado em Cruz/CE, no dia 16/11/2026, devendo a\ndespesa correr por conta de verba própria da Procuradoria-\nGeral de Justiça.\nRegistre-se. Publique-se. Cumpra-se.\nFortaleza, aos 23 de Novembro de 2026.\nFrancisco Diassis Alves Leitão\nSubprocurador-Geral de Justiça de Administração",
+  "titulo": "Portaria Nº 9343/2026/SERH",
+  "tipo": "Portaria",
+  "numero": "9343/2026/SERH",
+  "data_ato": "2026-11-16",
+  "diarias": [
+   {
+    "destino": "Cruz/CE",
+    "inicio": "2026-11-16",
+    "fim": "2026-11-16",
+    "saida": "",
+    "retorno": "",
+    "revogacao": false,
+    "pessoa": "Marcia de Oliveira Teixeira",
+    "qtd": 1,
+    "valor_unitario": 415.0,
+    "valor_total": 337.77
+   }
+  ],
+  "abas": [
+   "diarias"
+  ],
+  "data": "2026-11-23",
+  "edicao": 2383,
+  "edicao_id": 2795
+ },
+ {
+  "ato_id": "276135",
+  "grupo": "ATOS DA SECRETARIA DE GESTÃO DE PESSOAS",
+  "texto": "Portaria Nº 9344/2026/SERH\nFortaleza, 16 de novembro de 2026\nSecretaria de Gestão de Pessoas\nPortaria nº 9344/2026\nO PROCURADOR-GERAL DE JUSTIÇA DO ESTADO DO\nCEARÁ, ou seu substituto legal na forma da Lei Complementar\nn° 72/2008 (Lei Orgânica e Estatuto do Ministério Público do\nEstado do Ceará), bem como a autoridade com poderes\ndelegados, abaixo subscrito, no uso de suas atribuições legais;\nCONSIDERANDO o  teor do Processo de Gestão\nAdministrativa n° 31.00164945/2026-86.\nRESOLVE CONCEDER ao Servidor JEAN MARCEL DE\nMORAIS PEREIRA, Cabo da Policia Militar  , matrícula\nfuncional n° 21435015, lotado na Assistência Militar do\nMinistério Público, o pagamento de 01 diária, no valor unitário\nde R$ 415,00, descontando o Auxilio Alimentação de R$ 77,23\ndo total de diárias, totalizando o montante individual de R$\n337,77, em virtude das Ações de inteligência no município de\nCruz/CE, realizado em Cruz/CE, no dia 16/11/2026, devendo a\ndespesa correr por conta de verba própria da Procuradoria-\nGeral de Justiça.\nRegistre-se. Publique-se. Cumpra-se.\nFortaleza, aos 23 de Novembro de 2026.\nFrancisco Diassis Alves Leitão\nSubprocurador-Geral de Justiça de Administração",
+  "titulo": "Portaria Nº 9344/2026/SERH",
+  "tipo": "Portaria",
+  "numero": "9344/2026/SERH",
+  "data_ato": "2026-11-16",
+  "diarias": [
+   {
+    "destino": "Cruz/CE",
+    "inicio": "2026-11-16",
+    "fim": "2026-11-16",
+    "saida": "",
+    "retorno": "",
+    "revogacao": false,
+    "pessoa": "Jean Marcel de Morais Pereira",
+    "qtd": 1,
+    "valor_unitario": 415.0,
+    "valor_total": 337.77
+   }
+  ],
+  "abas": [
+   "diarias"
+  ],
+  "data": "2026-11-23",
+  "edicao": 2383,
+  "edicao_id": 2795
+ },
+ {
+  "ato_id": "276152",
+  "grupo": "ATOS DA SECRETARIA DE GESTÃO DE PESSOAS",
+  "texto": "Portaria Nº 9345/2026/SERH\nFortaleza, 13 de novembro de 2026\nSecretaria de Gestão de Pessoas\nPortaria nº 9345/2026\nO PROCURADOR-GERAL DE JUSTIÇA DO ESTADO DO\nCEARÁ, ou seu substituto legal na forma da Lei Complementar\nn° 72/2008 (Lei Orgânica e Estatuto do Ministério Público do\nEstado do Ceará), bem como a autoridade com poderes\ndelegados, abaixo subscrito, no uso de suas atribuições legais;\nCONSIDERANDO o  teor do Processo de Gestão\nAdministrativa n° 31.00165034/2026-11.\nRESOLVE CONCEDER  à  Servidora JAMILLE\nCAVALCANTE COSTA FEITOSA, Técnico Ministerial,\nmatrícula funcional n° 21841110, lotada na 2ª Promotoria de\nJustiça de Quixadá, o pagamento de 01 diária, no valor unitário\nde R$ 415,00, descontando o Auxilio Alimentação de R$ 77,23\ndo total de diárias, totalizando o montante individual de R$\n337,77, em virtude do Atendimentos na Promotoria Vinculada\nde Ibaretama, realizado em Ibaretama/CE, no dia 13/11/2026,\ndevendo a despesa correr por conta de verba própria da\nProcuradoria-Geral de Justiça.\nRegistre-se. Publique-se. Cumpra-se.\nFortaleza, aos 23 de Novembro de 2026.\nFrancisco Diassis Alves Leitão\nSubprocurador-Geral de Justiça de Administração",
+  "titulo": "Portaria Nº 9345/2026/SERH",
+  "tipo": "Portaria",
+  "numero": "9345/2026/SERH",
+  "data_ato": "2026-11-13",
+  "diarias": [
+   {
+    "destino": "Ibaretama/CE",
+    "inicio": "2026-11-13",
+    "fim": "2026-11-13",
+    "saida": "",
+    "retorno": "",
+    "revogacao": false,
+    "pessoa": "Jamille Cavalcante Costa Feitosa",
+    "qtd": 1,
+    "valor_unitario": 415.0,
+    "valor_total": 337.77
+   }
+  ],
+  "abas": [
+   "diarias"
+  ],
+  "data": "2026-11-23",
+  "edicao": 2383,
+  "edicao_id": 2795
+ },
+ {
+  "ato_id": "276165",
+  "grupo": "ATOS DA SECRETARIA DE GESTÃO DE PESSOAS",
+  "texto": "Portaria Nº 9346/2026/SERH\nFortaleza, 16 de novembro de 2026\nSecretaria de Gestão de Pessoas\nPortaria nº 9346/2026\nO PROCURADOR-GERAL DE JUSTIÇA DO ESTADO DO\nCEARÁ, ou seu substituto legal na forma da Lei Complementar\nn° 72/2008 (Lei Orgânica e Estatuto do Ministério Público do\nEstado do Ceará), bem como a autoridade com poderes\ndelegados, abaixo subscrito, no uso de suas atribuições legais;\nCONSIDERANDO o  teor do Processo de Gestão\nAdministrativa n° 31.00165217/2026-17.\nRESOLVE CONCEDER ao Servidor ANTONIO AUGUSTO\nROCHA PONTES FILHO, Assessor Jurídico I, matrícula\nfuncional n° 22012410, lotado no Núcleo de Investigação\nCriminal, o pagamento de 02 diárias, cada uma no valor\nunitário de R$ 415,00, totalizando R$ 830,00, descontando o\nAuxilio Alimentação de R$ 154,47 do total de diárias,\ntotalizando o montante individual de R$ 675,53, em virtude da\nOperação Táxi Driver, realizado em Tianguá/CE, no período de\n16/11/2026 a 17/11/2026, com saída no dia 16/11/2026 e\nretorno no dia 17/11/2026, devendo a despesa correr por conta\nde verba própria da Procuradoria-Geral de Justiça.\nRegistre-se. Publique-se. Cumpra-se.\nFortaleza, aos 23 de Novembro de 2026.\nFrancisco Diassis Alves Leitão\nSubprocurador-Geral de Justiça de Administração",
+  "titulo": "Portaria Nº 9346/2026/SERH",
+  "tipo": "Portaria",
+  "numero": "9346/2026/SERH",
+  "data_ato": "2026-11-16",
+  "diarias": [
+   {
+    "destino": "Tianguá/CE",
+    "inicio": "2026-11-16",
+    "fim": "2026-11-17",
+    "saida": "2026-11-16",
+    "retorno": "2026-11-17",
+    "revogacao": false,
+    "pessoa": "Antonio Augusto Rocha Pontes Filho",
+    "qtd": 2,
+    "valor_unitario": 415.0,
+    "valor_total": 830.0
+   }
+  ],
+  "abas": [
+   "diarias"
+  ],
+  "data": "2026-11-23",
+  "edicao": 2383,
+  "edicao_id": 2795
+ },
+ {
+  "ato_id": "276177",
+  "grupo": "ATOS DA SECRETARIA DE GESTÃO DE PESSOAS",
+  "texto": "Portaria Nº 9347/2026/SERH\nFortaleza, 23 de outubro de 2026\nSecretaria de Gestão de Pessoas\nPortaria nº 9347/2026\nO PROCURADOR-GERAL DE JUSTIÇA DO ESTADO DO\nCEARÁ, ou seu substituto legal na forma da Lei Complementar\nn° 72/2008 (Lei Orgânica e Estatuto do Ministério Público do\nEstado do Ceará), bem como a autoridade com poderes\ndelegados, abaixo subscrito, no uso de suas atribuições legais;\nCONSIDERANDO o  teor do Processo de Gestão\nAdministrativa n° 31.00165228/2026-11.\nRESOLVE CONCEDER à Dra. CHRISTIANE VALÉRIA\nCARNEIRO DE OLIVEIRA, Promotora de Justiça, matrícula\nfuncional n° 21714313, titular da 2ª Promotoria de Justiça de\nItapajé, o pagamento de 01 diária, no valor unitário de R$\n1.258,85, em virtude do evento V ENCONTRO REGIONAL\nDA CGMP, realizado em Caucaia/CE, no dia 23/10/2026,\ndevendo a despesa correr por conta de verba própria da\nProcuradoria-Geral de Justiça.\nRegistre-se. Publique-se. Cumpra-se.\nFortaleza, aos 23 de Novembro de 2026.\nFrancisco Diassis Alves Leitão\nSubprocurador-Geral de Justiça de Administração",
+  "titulo": "Portaria Nº 9347/2026/SERH",
+  "tipo": "Portaria",
+  "numero": "9347/2026/SERH",
+  "data_ato": "2026-10-23",
+  "diarias": [
+   {
+    "destino": "Caucaia/CE",
+    "inicio": "2026-10-23",
+    "fim": "2026-10-23",
+    "saida": "",
+    "retorno": "",
+    "revogacao": false,
+    "pessoa": "Dra. CHRISTIANE VALÉRIA CARNEIRO DE OLIVEIRA",
+    "qtd": 1,
+    "valor_unitario": 1258.85,
+    "valor_total": 1258.85
+   }
+  ],
+  "abas": [
+   "diarias"
+  ],
+  "data": "2026-11-23",
+  "edicao": 2383,
+  "edicao_id": 2795
+ },
+ {
+  "ato_id": "276178",
+  "grupo": "ATOS DA SECRETARIA DE GESTÃO DE PESSOAS",
+  "texto": "Portaria Nº 9348/2026/SERH\nFortaleza, 23 de novembro de 2026\nSecretaria de Gestão de Pessoas\nPortaria nº 9348/2026\nO PROCURADOR-GERAL DE JUSTIÇA DO ESTADO DO\nCEARÁ, ou seu substituto legal na forma da Lei Complementar\nn° 72/2008 (Lei Orgânica e Estatuto do Ministério Público do\nEstado do Ceará), bem como a autoridade com poderes\ndelegados, abaixo subscrito, no uso de suas atribuições legais;\nCONSIDERANDO o  teor do Processo de Gestão\nAdministrativa n° 31.00165269/2026-68.\nRESOLVE DESIGNAR o Servidor FRANCISCO FABIO DE\nALMEIDA MIRANDA NETO, Assessor Jurídico Especial II,\nmatrícula funcional n° 22043617, lotado na Corregedoria-Geral\ndo Ministério Público, para participar do evento Caravana\nMPCE em Quixadá, a ser realizado em Quixadá/CE, no período\nde 23/11/2026 a 24/11/2026, com saída no dia 23/11/2026 e\nretorno no dia 24/11/2026, concedendo:\nAo servidor FRANCISCO FABIO DE ALMEIDA MIRANDA\nNETO o pagamento de 02 diárias, cada uma no valor unitário\nde R$ 415,00, totalizando R$ 830,00, descontando o Auxilio\nAlimentação de R$ 154,47 do total de diárias, totalizando o\nmontante individual de R$ 675,53, devendo a despesa correr\npor conta de verba própria da Procuradoria-Geral de Justiça.\nRegistre-se. Publique-se. Cumpra-se.\nFortaleza, aos 23 de Novembro de 2026.\nFrancisco Diassis Alves Leitão\nSubprocurador-Geral de Justiça de Administração",
+  "titulo": "Portaria Nº 9348/2026/SERH",
+  "tipo": "Portaria",
+  "numero": "9348/2026/SERH",
+  "data_ato": "2026-11-23",
+  "diarias": [
+   {
+    "destino": "Quixadá/CE",
+    "inicio": "2026-11-23",
+    "fim": "2026-11-24",
+    "saida": "2026-11-23",
+    "retorno": "2026-11-24",
+    "revogacao": false,
+    "pessoa": "Francisco Fabio de Almeida Miranda Neto",
+    "qtd": 2,
+    "valor_unitario": 415.0,
+    "valor_total": 830.0
+   }
+  ],
+  "abas": [
+   "diarias"
+  ],
+  "data": "2026-11-23",
+  "edicao": 2383,
+  "edicao_id": 2795
+ },
+ {
+  "ato_id": "276179",
+  "grupo": "ATOS DA SECRETARIA DE GESTÃO DE PESSOAS",
+  "texto": "Portaria Nº 9349/2026/SERH\nFortaleza, 26 de outubro de 2026\nSecretaria de Gestão de Pessoas\nPortaria nº 9349/2026\nO PROCURADOR-GERAL DE JUSTIÇA DO ESTADO DO\nCEARÁ, ou seu substituto legal na forma da Lei Complementar\nn° 72/2008 (Lei Orgânica e Estatuto do Ministério Público do\nEstado do Ceará), bem como a autoridade com poderes\ndelegados, abaixo subscrito, no uso de suas atribuições legais;\nCONSIDERANDO o  teor do Processo de Gestão\nAdministrativa n° 31.00165295/2026-45.\nRESOLVE CONCEDER ao Dr. DANIEL FORMIGA PORTO,\nPromotor de Justiça, matrícula funcional n° 21709514, titular\nda 11ª Promotoria de Justiça de Maracanaú, o pagamento de 02\ndiárias, cada uma no valor unitário de R$ 1.325,11, totalizando\no montante individual de R$ 2.650,21, em virtude da Palestra\nno programa INTEGRASEG, do GAESP, realizado em\nJuazeiro do Norte/CE, no dia 27/10/2026, com saída no dia\n26/10/2026 e retorno no dia 27/10/2026, devendo a despesa\ncorrer por conta de verba própria da Procuradoria-Geral de\nJustiça.\nRegistre-se. Publique-se. Cumpra-se.\nFortaleza, aos 23 de Novembro de 2026.\nFrancisco Diassis Alves Leitão\nSubprocurador-Geral de Justiça de Administração",
+  "titulo": "Portaria Nº 9349/2026/SERH",
+  "tipo": "Portaria",
+  "numero": "9349/2026/SERH",
+  "data_ato": "2026-10-26",
+  "diarias": [
+   {
+    "destino": "Juazeiro do Norte/CE",
+    "inicio": "2026-10-27",
+    "fim": "2026-10-27",
+    "saida": "2026-10-26",
+    "retorno": "2026-10-27",
+    "revogacao": false,
+    "pessoa": "Daniel Formiga Porto",
+    "qtd": 2,
+    "valor_unitario": 1325.11,
+    "valor_total": 2650.21
+   }
+  ],
+  "abas": [
+   "diarias"
+  ],
+  "data": "2026-11-23",
+  "edicao": 2383,
+  "edicao_id": 2795
+ },
+ {
+  "ato_id": "276180",
+  "grupo": "ATOS DA SECRETARIA DE GESTÃO DE PESSOAS",
+  "texto": "Portaria Nº 9350/2026/SERH\nFortaleza, 17 de novembro de 2026\nSecretaria de Gestão de Pessoas\nPortaria nº 9350/2026\nO PROCURADOR-GERAL DE JUSTIÇA DO ESTADO DO\nCEARÁ, ou seu substituto legal na forma da Lei Complementar\nn° 72/2008 (Lei Orgânica e Estatuto do Ministério Público do\nEstado do Ceará), bem como a autoridade com poderes\ndelegados, abaixo subscrito, no uso de suas atribuições legais;\nCONSIDERANDO o  teor do Processo de Gestão\nAdministrativa n° 31.00165297/2026-88.\nRESOLVE CONCEDER ao Servidor RAYLSON DE\nALENCAR ALBUQUERQUE, Sargento da Policia Militar,\nmatrícula funcional n° 21429619, lotado na Assistência Militar\ndo Ministério Público, o pagamento de 02 diárias, cada uma no\nvalor unitário de R$ 415,00, totalizando R$ 830,00,\ndescontando o Auxilio Alimentação de R$ 154,47 do total de\ndiárias, totalizando o montante individual de R$ 675,53, ao\nServidor MARDEM JONAS SIMOES BARBOSA, Sargento da\nPolicia Militar, matrícula funcional n° 21611913, lotado na\nAssistência Militar do Ministério Público, o pagamento de 02\ndiárias, cada uma no valor unitário de R$ 415,00, totalizando\nR$ 830,00, descontando o Auxilio Alimentação de R$ 154,47\ndo total de diárias, totalizando o montante individual de R$\n675,53, perfazendo o valor total das verbas indenizatórias em\nR$ 1.351,06, em virtude do evento Diligência / Confirmação de\nendereço, realizado em Itapipoca/CE, no período de 17/11/2026\na 18/11/2026, com saída no dia 17/11/2026 e retorno no dia\n18/11/2026, devendo a despesa correr por conta de verba\nprópria da Procuradoria-Geral de Justiça.\nRegistre-se. Publique-se. Cumpra-se.\nFortaleza, aos 23 de Novembro de 2026.\nFrancisco Diassis Alves Leitão\nSubprocurador-Geral de Justiça de Administração",
+  "titulo": "Portaria Nº 9350/2026/SERH",
+  "tipo": "Portaria",
+  "numero": "9350/2026/SERH",
+  "data_ato": "2026-11-17",
+  "diarias": [
+   {
+    "destino": "Itapipoca/CE",
+    "inicio": "2026-11-17",
+    "fim": "2026-11-18",
+    "saida": "2026-11-17",
+    "retorno": "2026-11-18",
+    "revogacao": false,
+    "pessoa": "Raylson de Alencar Albuquerque",
+    "qtd": 2,
+    "valor_unitario": 415.0,
+    "valor_total": 830.0
+   }
+  ],
+  "abas": [
+   "diarias"
+  ],
+  "data": "2026-11-23",
+  "edicao": 2383,
+  "edicao_id": 2795
+ },
+ {
+  "ato_id": "276189",
+  "grupo": "ATOS DA SECRETARIA DE GESTÃO DE PESSOAS",
+  "texto": "Portaria Nº 9356/2026/SERH\nFortaleza, 30 de novembro de 2026\nSecretaria de Gestão de Pessoas\nPortaria nº 9356/2026\nO PROCURADOR-GERAL DE JUSTIÇA DO ESTADO DO\nCEARÁ, ou seu substituto legal na forma da Lei Complementar\nn° 72/2008 (Lei Orgânica e Estatuto do Ministério Público do\nEstado do Ceará), bem como a autoridade com poderes\ndelegados, abaixo subscrito, no uso de suas atribuições legais;\nCONSIDERANDO o  teor do Processo de Gestão\nAdministrativa n° 31.00165360/2026-36.\nRESOLVE DESIGNAR a Servidora MAGNOLIA MARIA\nSOARES MENESES, Assistente Social, matrícula funcional n°\n21432113, lotada no Núcleo Descentralizados de Apoio à Área-\nFim de Sobral, para participar do evento Inspeção em\nInstituição de Longa Permanência para Idosos - ILPI, a ser\nrealizado em Marco/CE, no dia 30/11/2026, concedendo:\nÀ servidora MAGNOLIA MARIA SOARES MENESES o\npagamento de 01 diária, no valor unitário de R$ 415,00,\ndescontando o Auxilio Alimentação de R$ 77,23 do total de\ndiárias, totalizando o montante individual de R$ 337,77,\ndevendo a despesa correr por conta de verba própria da\nProcuradoria-Geral de Justiça.\nRegistre-se. Publique-se. Cumpra-se.\nFortaleza, aos 23 de Novembro de 2026.\nFrancisco Diassis Alves Leitão\nSubprocurador-Geral de Justiça de Administração",
+  "titulo": "Portaria Nº 9356/2026/SERH",
+  "tipo": "Portaria",
+  "numero": "9356/2026/SERH",
+  "data_ato": "2026-11-30",
+  "diarias": [
+   {
+    "destino": "Marco/CE",
+    "inicio": "2026-11-30",
+    "fim": "2026-11-30",
+    "saida": "",
+    "retorno": "",
+    "revogacao": false,
+    "pessoa": "Magnolia Maria Soares Meneses",
+    "qtd": 1,
+    "valor_unitario": 415.0,
+    "valor_total": 337.77
+   }
+  ],
+  "abas": [
+   "diarias"
+  ],
+  "data": "2026-11-23",
+  "edicao": 2383,
+  "edicao_id": 2795
+ },
+ {
+  "ato_id": "276193",
+  "grupo": "ATOS DA SECRETARIA DE GESTÃO DE PESSOAS",
+  "texto": "Portaria Nº 9357/2026/SERH\nFortaleza, 18 de novembro de 2026\nSecretaria de Gestão de Pessoas\nPortaria nº 9357/2026\nO PROCURADOR-GERAL DE JUSTIÇA DO ESTADO DO\nCEARÁ, ou seu substituto legal na forma da Lei Complementar\nn° 72/2008 (Lei Orgânica e Estatuto do Ministério Público do\nEstado do Ceará), bem como a autoridade com poderes\ndelegados, abaixo subscrito, no uso de suas atribuições legais;\nCONSIDERANDO o  teor do Processo de Gestão\nAdministrativa n° 31.00165361/2026-09.\nRESOLVE CONCEDER à Servidora MIRELLE FEITOSA\nMOURA, Assessor Jurídico  I, matrícula funcional n°\n21692611, lotada na 5ª Promotoria de Justiça de Tauá, o\npagamento de 01 diária, no valor unitário de R$ 415,00,\ndescontando o Auxilio Alimentação de R$ 77,23 do total de\ndiárias, totalizando o montante individual de R$ 337,77, em\nvirtude do Deslocamento à PJ Vinculada de Arneiroz, realizado\nem Arneiroz/CE, no dia 18/11/2026, devendo a despesa correr\npor conta de verba própria da Procuradoria-Geral de Justiça.\nRegistre-se. Publique-se. Cumpra-se.\nFortaleza, aos 23 de Novembro de 2026.\nFrancisco Diassis Alves Leitão\nSubprocurador-Geral de Justiça de Administração",
+  "titulo": "Portaria Nº 9357/2026/SERH",
+  "tipo": "Portaria",
+  "numero": "9357/2026/SERH",
+  "data_ato": "2026-11-18",
+  "diarias": [
+   {
+    "destino": "Arneiroz/CE",
+    "inicio": "2026-11-18",
+    "fim": "2026-11-18",
+    "saida": "",
+    "retorno": "",
+    "revogacao": false,
+    "pessoa": "Mirelle Feitosa Moura",
+    "qtd": 1,
+    "valor_unitario": 415.0,
+    "valor_total": 337.77
+   }
+  ],
+  "abas": [
+   "diarias"
+  ],
+  "data": "2026-11-23",
+  "edicao": 2383,
+  "edicao_id": 2795
+ },
+ {
+  "ato_id": "276194",
+  "grupo": "ATOS DA SECRETARIA DE GESTÃO DE PESSOAS",
+  "texto": "Portaria Nº 9358/2026/SERH\nFortaleza, 12 de novembro de 2026\nSecretaria de Gestão de Pessoas\nPortaria nº 9358/2026\nO PROCURADOR-GERAL DE JUSTIÇA DO ESTADO DO\nCEARÁ, ou seu substituto legal na forma da Lei Complementar\nn° 72/2008 (Lei Orgânica e Estatuto do Ministério Público do\nEstado do Ceará), bem como a autoridade com poderes\ndelegados, abaixo subscrito, no uso de suas atribuições legais;\nCONSIDERANDO o  teor do Processo de Gestão\nAdministrativa n° 31.00165379/2026-08.\nRESOLVE CONCEDER à Servidora PATRICIA SILVA\nMESQUITA, Assessor Jurídico I, matrícula funcional n°\n22041916, lotada na Promotoria de Justiça de Tamboril, o\npagamento de 02 diárias, cada uma no valor unitário de R$\n415,00, totalizando R$ 830,00, descontando o Auxilio\nAlimentação de R$ 154,47 do total de diárias, totalizando o\nmontante individual de R$ 675,53, em virtude do Auxílio na\nCustódia, realizado em Crateús/CE, no período de 12/11/2026 a\n13/11/2026, com saída no dia 12/11/2026 e retorno no dia\n13/11/2026, devendo a despesa correr por conta de verba\nprópria da Procuradoria-Geral de Justiça.\nRegistre-se. Publique-se. Cumpra-se.\nFortaleza, aos 23 de Novembro de 2026.\nFrancisco Diassis Alves Leitão\nSubprocurador-Geral de Justiça de Administração",
+  "titulo": "Portaria Nº 9358/2026/SERH",
+  "tipo": "Portaria",
+  "numero": "9358/2026/SERH",
+  "data_ato": "2026-11-12",
+  "diarias": [
+   {
+    "destino": "Crateús/CE",
+    "inicio": "2026-11-12",
+    "fim": "2026-11-13",
+    "saida": "2026-11-12",
+    "retorno": "2026-11-13",
+    "revogacao": false,
+    "pessoa": "Patricia Silva Mesquita",
+    "qtd": 2,
+    "valor_unitario": 415.0,
+    "valor_total": 830.0
+   }
+  ],
+  "abas": [
+   "diarias"
+  ],
+  "data": "2026-11-23",
+  "edicao": 2383,
+  "edicao_id": 2795
+ },
+ {
+  "ato_id": "276195",
+  "grupo": "ATOS DA SECRETARIA DE GESTÃO DE PESSOAS",
+  "texto": "Portaria Nº 9360/2026/SERH\nFortaleza, 16 de novembro de 2026\nSecretaria de Gestão de Pessoas\nPortaria nº 9360/2026\nO PROCURADOR-GERAL DE JUSTIÇA DO ESTADO DO\nCEARÁ, ou seu substituto legal na forma da Lei Complementar\nn° 72/2008 (Lei Orgânica e Estatuto do Ministério Público do\nEstado do Ceará), bem como a autoridade com poderes\ndelegados, abaixo subscrito, no uso de suas atribuições legais;\nCONSIDERANDO o  teor do Processo de Gestão\nAdministrativa n° 31.00165380/2026-78.\nRESOLVE CONCEDER à Servidora PATRICIA SILVA\nMESQUITA, Assessor Jurídico I, matrícula funcional n°\n22041916, lotada na Promotoria de Justiça de Tamboril, o\npagamento de 01 diária, no valor unitário de R$ 415,00,\ndescontando o Auxilio Alimentação de R$ 77,23 do total de\ndiárias, totalizando o montante individual de R$ 337,77, em\nvirtude do Auxílio na Custódia, realizado em Crateús/CE, no\ndia 16/11/2026, devendo a despesa correr por conta de verba\nprópria da Procuradoria-Geral de Justiça.\nRegistre-se. Publique-se. Cumpra-se.\nFortaleza, aos 23 de Novembro de 2026.\nFrancisco Diassis Alves Leitão\nSubprocurador-Geral de Justiça de Administração",
+  "titulo": "Portaria Nº 9360/2026/SERH",
+  "tipo": "Portaria",
+  "numero": "9360/2026/SERH",
+  "data_ato": "2026-11-16",
+  "diarias": [
+   {
+    "destino": "Crateús/CE",
+    "inicio": "2026-11-16",
+    "fim": "2026-11-16",
+    "saida": "",
+    "retorno": "",
+    "revogacao": false,
+    "pessoa": "Patricia Silva Mesquita",
+    "qtd": 1,
+    "valor_unitario": 415.0,
+    "valor_total": 337.77
+   }
+  ],
+  "abas": [
+   "diarias"
+  ],
+  "data": "2026-11-23",
+  "edicao": 2383,
+  "edicao_id": 2795
+ },
+ {
+  "ato_id": "276199",
+  "grupo": "ATOS DA SECRETARIA DE GESTÃO DE PESSOAS",
+  "texto": "Portaria Nº 9362/2026/SERH\nFortaleza, 16 de novembro de 2026\nSecretaria de Gestão de Pessoas\nPortaria nº 9362/2026\nO PROCURADOR-GERAL DE JUSTIÇA DO ESTADO DO\nCEARÁ, ou seu substituto legal na forma da Lei Complementar\nn° 72/2008 (Lei Orgânica e Estatuto do Ministério Público do\nEstado do Ceará), bem como a autoridade com poderes\ndelegados, abaixo subscrito, no uso de suas atribuições legais;\nCONSIDERANDO o  teor do Processo de Gestão\nAdministrativa n° 31.00165394/2026-88.\nRESOLVE CONCEDER ao Servidor FRANCISCO\nWALDERLEI DA SILVA MAIA, Assessor Jurídico  I,\nmatrícula funcional n° 21802115, lotado na 2ª Promotoria de\nJustiça de Maracanaú, o pagamento de 01 diária, no valor\nunitário de R$ 415,00, descontando o Auxilio Alimentação de\nR$ 77,23 do total de diárias, totalizando o montante individual\nde R$ 337,77, em virtude da Fiscalização Consumerista,\nrealizado em Aquiraz/CE, no dia 16/11/2026, devendo a\ndespesa correr por conta de verba própria da Procuradoria-\nGeral de Justiça.\nRegistre-se. Publique-se. Cumpra-se.\nFortaleza, aos 23 de Novembro de 2026.\nFrancisco Diassis Alves Leitão\nSubprocurador-Geral de Justiça de Administração",
+  "titulo": "Portaria Nº 9362/2026/SERH",
+  "tipo": "Portaria",
+  "numero": "9362/2026/SERH",
+  "data_ato": "2026-11-16",
+  "diarias": [
+   {
+    "destino": "Aquiraz/CE",
+    "inicio": "2026-11-16",
+    "fim": "2026-11-16",
+    "saida": "",
+    "retorno": "",
+    "revogacao": false,
+    "pessoa": "Francisco Walderlei da Silva Maia",
+    "qtd": 1,
+    "valor_unitario": 415.0,
+    "valor_total": 337.77
+   }
+  ],
+  "abas": [
+   "diarias"
+  ],
+  "data": "2026-11-23",
+  "edicao": 2383,
+  "edicao_id": 2795
+ }
+]

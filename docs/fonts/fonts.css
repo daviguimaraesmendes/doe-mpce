@@ -1,0 +1,35 @@
+@font-face{
+  font-family: "Montserrat";
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+  src: url("./mont-400-RPWLZ765.woff2") format("woff2");
+}
+@font-face{
+  font-family: "Montserrat";
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+  src: url("./mont-500-Y3UXMM35.woff2") format("woff2");
+}
+@font-face{
+  font-family: "Montserrat";
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+  src: url("./mont-600-E5ZN4ML7.woff2") format("woff2");
+}
+@font-face{
+  font-family: "Montserrat";
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+  src: url("./mont-700-BOSEGA45.woff2") format("woff2");
+}
+@font-face{
+  font-family: "Montserrat";
+  font-weight: 800;
+  font-style: normal;
+  font-display: swap;
+  src: url("./mont-800-KSBUXZY4.woff2") format("woff2");
+}

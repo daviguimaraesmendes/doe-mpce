@@ -1,0 +1,58 @@
+name: Coleta diária do DOE-MPCE
+
+on:
+  schedule:
+    - cron: "30 10 * * *"   # 07h30 em Fortaleza (UTC-3)
+  workflow_dispatch:
+    inputs:
+      desde:
+        description: "Data inicial AAAA-MM-DD (vazio = últimos 7 dias)"
+        required: false
+      ate:
+        description: "Data final AAAA-MM-DD (vazio = hoje)"
+        required: false
+      refazer:
+        description: "Reprocessar edições já registradas"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: coleta
+  cancel-in-progress: false
+
+jobs:
+  coleta:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: requirements.txt
+      - run: pip install -r requirements.txt
+      - name: Coletar
+        run: |
+          args=""
+          [ -n "${{ inputs.desde }}" ] && args="$args --desde ${{ inputs.desde }}"
+          [ -n "${{ inputs.ate }}" ] && args="$args --ate ${{ inputs.ate }}"
+          [ "${{ inputs.refazer }}" = "true" ] && args="$args --refazer"
+          python src/coletar.py $args
+      - name: Gerar site
+        run: python src/site.py
+      - name: Gravar no repositório
+        run: |
+          git config user.name "doe-mpce-bot"
+          git config user.email "doe-mpce-bot@users.noreply.github.com"
+          git add data docs
+          if git diff --cached --quiet; then echo "Sem novidades."; else
+            git commit -m "Coleta DOE-MPCE $(date -u +%F)"
+            git pull --rebase origin "${GITHUB_REF_NAME}" || true
+            git push
+          fi

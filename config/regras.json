@@ -1,0 +1,14 @@
+{
+  "lara": {"nomes": ["Lara Dourado Mapurunga Pereira", "Lara Dourado Mapurunga"]},
+  "normativos": {
+    "tipos": ["ato normativo", "resolução", "resolucao", "instrução normativa", "instrucao normativa", "provimento", "regulamento", "regimento", "súmula", "sumula", "orientação", "orientacao"],
+    "no_titulo": ["ato normativo"]
+  },
+  "caucaia": {"acao": ["respond", "designa", "represent", "substitui", "acumul", "auxili", "remoç", "lotad"]},
+  "colegio": {"no_titulo": ["colegio de procuradores"]},
+  "editais": {
+    "assunto": "\\b(remocao|promocao)\\b",
+    "excluir": "arquivamento|cientifica|notificacao|notificar|inquerito|procedimento|noticia de fato|pic\\b",
+    "abertura": "abertura|abre-se|inscric|fica aberto|ficam abertas|periodo de inscri"
+  }
+}

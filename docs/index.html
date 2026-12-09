@@ -1,0 +1,186 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Monitor DOE-MPCE</title>
+<link rel="stylesheet" href="fonts/fonts.css">
+<style>
+:root{--ink:#063226;--ink-soft:#0b4a37;--accent:#9f624e;--accent-strong:#83503f;--paper:#fff;--tint:#f5f6f3;--text:#22271f;--soft:#55605a;--line:rgba(6,50,38,.16);--card:#fff}
+@media (prefers-color-scheme:dark){:root{--ink:#d9ecd9;--ink-soft:#bcd9c4;--accent:#cf8a72;--accent-strong:#e0a58e;--paper:#0a1e16;--tint:#102820;--text:#eaeee7;--soft:#a9b6ac;--line:rgba(217,236,217,.14);--card:#0f2820}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--text);font:400 15px/1.55 Montserrat,system-ui,sans-serif}
+header{padding:28px 24px 0;max-width:1100px;margin:0 auto}
+h1{font-size:22px;font-weight:700;color:var(--ink);margin:0 0 2px;letter-spacing:-.01em}
+.sub{color:var(--soft);font-size:13px;margin:0 0 18px}
+nav{display:flex;gap:2px;overflow-x:auto;border-bottom:1px solid var(--line);max-width:1100px;margin:0 auto;padding:0 24px}
+nav button{background:none;border:0;border-bottom:2px solid transparent;padding:10px 14px;font:500 14px Montserrat,sans-serif;color:var(--soft);cursor:pointer;white-space:nowrap}
+nav button:hover{color:var(--ink)}
+nav button[aria-selected=true]{color:var(--ink);border-bottom-color:var(--accent);font-weight:600}
+nav .n{font-size:11px;background:var(--tint);color:var(--soft);border-radius:9px;padding:1px 7px;margin-left:6px}
+main{max-width:1100px;margin:0 auto;padding:20px 24px 60px}
+.desc{color:var(--soft);font-size:13px;margin:0 0 14px}
+.barra{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-bottom:14px}
+input,select{font:400 14px Montserrat,sans-serif;padding:8px 10px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--text)}
+input[type=search]{flex:1;min-width:200px}
+label.chk{font-size:13px;color:var(--soft);display:flex;gap:6px;align-items:center}
+.cont{font-size:13px;color:var(--soft);margin:0 0 10px}
+.item{border:1px solid var(--line);border-radius:10px;background:var(--card);padding:12px 14px;margin-bottom:10px}
+.item h3{margin:0 0 4px;font-size:14px;font-weight:600;color:var(--ink)}
+.meta{font-size:12px;color:var(--soft);display:flex;flex-wrap:wrap;gap:4px 14px}
+.tag{font-size:11px;font-weight:600;color:var(--accent-strong);border-bottom:1px solid var(--accent);text-transform:uppercase;letter-spacing:.04em}
+.tag.ok{color:var(--ink-soft);border-color:var(--ink-soft)}
+details{margin-top:8px}summary{cursor:pointer;font-size:13px;color:var(--accent-strong);font-weight:500}
+pre{white-space:pre-wrap;font:400 13px/1.55 Montserrat,sans-serif;margin:8px 0 0;color:var(--text)}
+a{color:var(--accent-strong)}
+mark{background:rgba(159,98,78,.25);color:inherit;border-radius:2px}
+table{width:100%;border-collapse:collapse;font-size:13px}
+th,td{text-align:left;padding:8px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-weight:600;color:var(--ink);cursor:pointer;white-space:nowrap;background:var(--tint)}
+td.num,th.num{text-align:right}
+.tabwrap{overflow-x:auto;border:1px solid var(--line);border-radius:10px;background:var(--card);margin-bottom:22px}
+h2{font-size:15px;color:var(--ink);margin:20px 0 8px}
+.vazio{color:var(--soft);padding:30px 0;text-align:center}
+.seg{display:inline-flex;border:1px solid var(--line);border-radius:8px;overflow:hidden}
+.seg button{font:500 13px Montserrat,sans-serif;background:var(--card);color:var(--soft);border:0;padding:7px 12px;cursor:pointer}
+.seg button[aria-pressed=true]{background:var(--ink);color:var(--paper)}
+footer{max-width:1100px;margin:0 auto;padding:0 24px 30px;color:var(--soft);font-size:12px}
+@media(max-width:600px){header,main,nav,footer{padding-left:14px;padding-right:14px}}
+</style>
+</head>
+<body>
+<header>
+  <h1>Monitor do Diário Oficial do MPCE</h1>
+  <p class="sub" id="sub"></p>
+</header>
+<nav id="abas" role="tablist"></nav>
+<main id="painel"></main>
+<footer>Fonte: <a href="https://consultaexternadoe.mpce.mp.br/" target="_blank" rel="noopener">Diário Oficial Eletrônico do MPCE</a>. Extração automática do PDF de cada edição; confira sempre o ato no original (link em cada item).</footer>
+<script src="dados.js"></script>
+<script>
+const D = window.DADOS || {abas:{},atos:{},edicoes:{}};
+const BASE = "https://consultaexternadoe.mpce.mp.br";
+const ABAS = [
+  ["lara","Lara Dourado Mapurunga","Todas as publicações em que consta o nome de Lara Dourado Mapurunga Pereira."],
+  ["normativos","Atos normativos","Atos normativos, resoluções, instruções normativas, provimentos, regulamentos, regimentos, súmulas e orientações publicados."],
+  ["diarias","Diárias","Concessões de diárias: quem recebeu, quantas, para onde e em que data."],
+  ["caucaia","Respondências – Caucaia","Designações, respondências e substituições que envolvem a Regional de Caucaia / Promotorias de Caucaia."],
+  ["colegio","Colégio de Procuradores","Publicações do Colégio de Procuradores de Justiça (atos, resoluções, pautas, editais, extratos)."],
+  ["editais","Editais de remoção e promoção","Editais de remoção e de promoção. Abertos = inscrições abertas (mantêm o selo até você conferir o prazo no edital)."],
+];
+const $ = (s,e=document)=>e.querySelector(s);
+const fmt = d => d ? d.split("-").reverse().join("/") : "";
+const norm = s => (s||"").normalize("NFD").replace(/[̀-ͯ]/g,"").toLowerCase();
+const esc = s => (s||"").replace(/[&<>]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;"}[c]));
+const brl = v => v==null ? "" : v.toLocaleString("pt-BR",{style:"currency",currency:"BRL"});
+const link = a => `${BASE}/download?data=${a.data}&edicao=${a.edicao_id}`;
+const lista = ab => (D.abas[ab]||[]).map(k=>D.atos[k]);
+const estado = {aba: location.hash.slice(1) || "lara", q:"", de:"", ate:"", extra:{}, ordem:{}};
+
+$("#sub").textContent = D.edicoes && D.edicoes.total
+  ? `${D.edicoes.total} edições (${fmt(D.edicoes.primeira)} a ${fmt(D.edicoes.ultima)}) · atualizado em ${D.gerado_em}`
+  : "Ainda sem dados.";
+
+function nav(){
+  $("#abas").innerHTML = ABAS.map(([id,t])=>`<button role="tab" aria-selected="${id===estado.aba}" data-id="${id}">${t}<span class="n">${(D.abas[id]||[]).length}</span></button>`).join("");
+  document.querySelectorAll("#abas button").forEach(b=>b.onclick=()=>{estado.aba=b.dataset.id;estado.q="";estado.extra={};location.hash=estado.aba;render();});
+}
+
+function filtra(itens){
+  const q = norm(estado.q);
+  return itens.filter(a=>{
+    if (estado.de && a.data < estado.de) return false;
+    if (estado.ate && a.data > estado.ate) return false;
+    if (q && !norm(a.titulo+" "+a.tipo+" "+a.texto+" "+(a.diarias?a.diarias.map(d=>d.pessoa+" "+d.destino).join(" "):"")).includes(q)) return false;
+    return true;
+  });
+}
+
+function destaca(txt){
+  let h = esc(txt);
+  const q = estado.q.trim();
+  if (q.length>2){ const re=new RegExp(q.replace(/[.*+?^${}()|[\]\\]/g,"\\$&"),"gi"); h=h.replace(re,m=>`<mark>${m}</mark>`); }
+  return h;
+}
+
+function card(a){
+  const tags = [];
+  if (estado.aba==="editais") tags.push(`<span class="tag ${a.edital_aberto?"ok":""}">${a.edital_tipo}${a.edital_aberto?" · aberto":""}</span>`);
+  if (estado.aba==="caucaia" && a.regional_caucaia) tags.push(`<span class="tag">Regional de Caucaia</span>`);
+  return `<article class="item"><h3>${esc(a.titulo)}</h3>
+  <div class="meta"><span>Edição ${fmt(a.data)} (nº ${a.edicao})</span>${a.data_ato&&a.data_ato!==a.data?`<span>Ato de ${fmt(a.data_ato)}</span>`:""}<span>${esc((a.grupo||"").replace(/^ATOS? (DA|DO) /i,"").toLowerCase().replace(/^./,c=>c.toUpperCase()))}</span>${tags.join("")}<a href="${link(a)}" target="_blank" rel="noopener">PDF da edição</a></div>
+  <details><summary>Ver texto</summary><pre>${destaca(a.texto)}</pre></details></article>`;
+}
+
+function barra(extra=""){
+  return `<div class="barra"><input type="search" id="q" placeholder="Buscar no texto…" value="${esc(estado.q)}">
+  <label class="chk">de <input type="date" id="de" value="${estado.de}"></label>
+  <label class="chk">até <input type="date" id="ate" value="${estado.ate}"></label>${extra}</div>`;
+}
+
+function ligaBarra(){
+  $("#q").oninput = e=>{estado.q=e.target.value; clearTimeout(window._t); window._t=setTimeout(()=>{render(true)},180);};
+  $("#de").onchange = e=>{estado.de=e.target.value;render();};
+  $("#ate").onchange = e=>{estado.ate=e.target.value;render();};
+}
+
+function render(manterFoco){
+  nav();
+  const [id,,desc] = ABAS.find(a=>a[0]===estado.aba) || ABAS[0];
+  const p = $("#painel");
+  if (id==="diarias") return renderDiarias(p,desc,manterFoco);
+  let extra="";
+  if (id==="editais") extra=`<label class="chk"><input type="checkbox" id="so-abertos" ${estado.extra.abertos?"checked":""}> só abertos</label>`;
+  if (id==="caucaia") extra=`<label class="chk"><input type="checkbox" id="so-regional" ${estado.extra.regional?"checked":""}> só “Regional de Caucaia”</label>`;
+  let itens = filtra(lista(id));
+  if (id==="editais" && estado.extra.abertos) itens = itens.filter(a=>a.edital_aberto);
+  if (id==="caucaia" && estado.extra.regional) itens = itens.filter(a=>a.regional_caucaia);
+  p.innerHTML = `<p class="desc">${desc}</p>${barra(extra)}<p class="cont">${itens.length} resultado(s)</p>` +
+    (itens.slice(0,300).map(card).join("") || `<p class="vazio">Nada encontrado.</p>`) +
+    (itens.length>300?`<p class="cont">Mostrando os 300 mais recentes; refine a busca.</p>`:"");
+  ligaBarra();
+  const sa=$("#so-abertos"); if(sa) sa.onchange=e=>{estado.extra.abertos=e.target.checked;render();};
+  const sr=$("#so-regional"); if(sr) sr.onchange=e=>{estado.extra.regional=e.target.checked;render();};
+  if (manterFoco){const q=$("#q");q.focus();q.setSelectionRange(q.value.length,q.value.length);}
+}
+
+function renderDiarias(p,desc,manterFoco){
+  const modo = estado.extra.modo || "resumo";
+  const atos = filtra(lista("diarias"));
+  const itens = atos.flatMap(a=>a.diarias.map(d=>({a,d})));
+  const validos = itens.filter(x=>!x.d.revogacao);
+  const porPessoa = {};
+  for (const {a,d} of validos){
+    const k=d.pessoa||"(não identificado)";
+    const r = porPessoa[k] ||= {pessoa:k,diarias:0,atos:0,valor:0,destinos:new Set(),ultima:""};
+    r.diarias+=d.qtd; r.atos++; r.valor+=(d.valor_total||0);
+    if (d.destino) r.destinos.add(d.destino);
+    if ((d.inicio||a.data)>r.ultima) r.ultima=d.inicio||a.data;
+  }
+  const resumo = Object.values(porPessoa);
+  const o = estado.ordem.diarias || ["diarias",-1];
+  resumo.sort((x,y)=>{const a=x[o[0]],b=y[o[0]];return (typeof a==="string"?a.localeCompare(b):a-b)*o[1];});
+  const tot = validos.reduce((s,x)=>s+x.d.qtd,0);
+  const seg = `<span class="seg"><button data-m="resumo" aria-pressed="${modo==="resumo"}">Por pessoa</button><button data-m="lista" aria-pressed="${modo==="lista"}">Lançamentos</button></span>`;
+  let corpo;
+  if (modo==="resumo"){
+    corpo = `<div class="tabwrap"><table><thead><tr>
+      <th data-o="pessoa">Pessoa</th><th class="num" data-o="diarias">Diárias</th><th class="num" data-o="atos">Portarias</th><th>Destinos</th><th data-o="ultima">Última viagem</th><th class="num" data-o="valor">Valor</th></tr></thead><tbody>` +
+      resumo.map(r=>`<tr><td>${esc(r.pessoa)}</td><td class="num">${r.diarias}</td><td class="num">${r.atos}</td><td>${esc([...r.destinos].join("; "))}</td><td>${fmt(r.ultima)}</td><td class="num">${r.valor?brl(r.valor):""}</td></tr>`).join("") +
+      `</tbody></table></div>`;
+  } else {
+    corpo = `<div class="tabwrap"><table><thead><tr><th>Pessoa</th><th class="num">Diárias</th><th>Destino</th><th>Data</th><th class="num">Valor</th><th>Ato</th></tr></thead><tbody>` +
+      itens.slice(0,1500).map(({a,d})=>`<tr><td>${esc(d.pessoa||"(não identificado)")}${d.revogacao?` <span class="tag">revogação/devolução</span>`:""}</td><td class="num">${d.qtd}</td><td>${esc(d.destino)}</td><td>${fmt(d.inicio)}${d.fim&&d.fim!==d.inicio?" a "+fmt(d.fim):""}</td><td class="num">${d.valor_total?brl(d.valor_total):""}</td><td><a href="${link(a)}" target="_blank" rel="noopener">${esc(a.numero||a.titulo)}</a><br><small>${fmt(a.data)}</small></td></tr>`).join("") +
+      `</tbody></table></div>`;
+  }
+  p.innerHTML = `<p class="desc">${desc}</p>${barra(seg)}<p class="cont">${validos.length} concessões, ${tot} diárias, ${resumo.length} pessoas${itens.length>validos.length?` (${itens.length-validos.length} revogações/devoluções fora da soma)`:""}</p>${corpo}`;
+  ligaBarra();
+  p.querySelectorAll(".seg button").forEach(b=>b.onclick=()=>{estado.extra.modo=b.dataset.m;render();});
+  p.querySelectorAll("th[data-o]").forEach(th=>th.onclick=()=>{const k=th.dataset.o;const c=estado.ordem.diarias||["diarias",-1];estado.ordem.diarias=[k,c[0]===k?-c[1]:(k==="pessoa"?1:-1)];render();});
+  if (manterFoco){const q=$("#q");q.focus();q.setSelectionRange(q.value.length,q.value.length);}
+}
+render();
+</script>
+</body>
+</html>
