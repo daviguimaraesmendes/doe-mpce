@@ -152,6 +152,36 @@ def extrai_diarias(flat):
     return [{**comum, "pessoa": nome_proprio(pessoa) if len(pessoa) < 80 else "", "qtd": corrige_qtd(qtd, unit, total), "valor_unitario": unit, "valor_total": total}]
 
 
+RE_LIC_TOPO = r"licita|contrata[cç]ao direta|contrato n|registro de precos|pregao|adjudica|homologa|termo aditivo|concorrencia"
+RE_MODALIDADE = [
+    (r"inexigibilidade", "Inexigibilidade"), (r"dispensa", "Dispensa"), (r"preg[aã]o", "Pregão"),
+    (r"concorr[eê]ncia", "Concorrência"), (r"registro de pre[cç]os", "Registro de preços"),
+    (r"homologa", "Homologação"), (r"adjudica", "Adjudicação"), (r"termo aditivo", "Termo aditivo"), (r"contrato", "Contrato"),
+]
+
+
+def extrai_licitacao(texto, flat):
+    topo = sem_acento(texto[:900]).lower()
+    if not re.search(RE_LIC_TOPO, topo):
+        return None
+    modalidade = next((n for r, n in RE_MODALIDADE if re.search(sem_acento(r), topo)), "Licitação")
+
+    def campo(rot, fim):
+        m = re.search(rot + r"\s*:?\s*(.+?)\s*(?=" + fim + r")", flat, re.I)
+        return m.group(1).strip()[:400] if m else ""
+
+    valor = re.search(r"VALOR(?: TOTAL)?(?: DA CONTRATA[ÇC][ÃA]O| DO CONTRATO| ESTIMADO| GLOBAL)?\s*:?\s*R\$\s*([\d.,]+)", flat, re.I)
+    return {
+        "modalidade": modalidade,
+        "pga": (re.search(r"PGA\s*N[ºo°]?\s*:?\s*([\d.\-]+)", flat) or [None, ""])[1],
+        "interessado": campo("INTERESSADO", "OBJETO|FUNDAMENTO|CONTRATANTE|CONTRATADO"),
+        "objeto": campo("OBJETO(?: E FINALIDADE)?", "CONTRATANTE|CONTRATADO|VALOR|FUNDAMENTO|FORNECEDOR"),
+        "contratado": campo("CONTRATAD[OA]", "VALOR|FUNDAMENTO|VIG[EÊ]NCIA|OBJETO"),
+        "fundamento": campo("FUNDAMENTO(?: DA| DO)?(?: DISPENSA| INEXIGIBILIDADE)?(?: DE LICITA[ÇC][ÃA]O)?", "AUTORIZO|Fortaleza|$"),
+        "valor": brl(valor.group(1)) if valor else None,
+    }
+
+
 def classifica(ato):
     """Acrescenta metadados e a lista de abas (`abas`) a que o ato pertence."""
     texto = ato["texto"]
@@ -191,6 +221,12 @@ def classifica(ato):
         abas.append("editais")
         ato["edital_aberto"] = bool(re.search(REGRAS["editais"]["abertura"], sem_acento(flat[:1500]), re.I))
         ato["edital_tipo"] = "Remoção" if re.search("remocao", topo, re.I) else "Promoção"
+
+    if tl not in ("portaria", "edital") and not tl.startswith(("portaria", "edital", "resolu")):
+        lic = extrai_licitacao(texto, flat)
+        if lic:
+            ato["licitacao"] = lic
+            abas.append("licitacoes")
 
     ato["abas"] = abas
     return ato

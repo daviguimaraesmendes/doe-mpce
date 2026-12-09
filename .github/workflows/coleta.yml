@@ -46,6 +46,13 @@ jobs:
           python src/coletar.py $args
       - name: Gerar site
         run: python src/site.py
+      - name: Briefing por e-mail
+        env:
+          SMTP_USER: ${{ secrets.SMTP_USER }}
+          SMTP_PASS: ${{ secrets.SMTP_PASS }}
+          BRIEFING_TO: ${{ secrets.BRIEFING_TO }}
+          SITE_URL: ${{ vars.SITE_URL }}
+        run: python src/briefing.py
       - name: Gravar no repositório
         run: |
           git config user.name "doe-mpce-bot"

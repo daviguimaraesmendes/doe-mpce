@@ -4,7 +4,7 @@ from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
 RAIZ = Path(__file__).parent.parent
-ABAS = ["lara", "normativos", "diarias", "caucaia", "colegio", "editais"]
+ABAS = ["lara", "normativos", "diarias", "caucaia", "colegio", "editais", "licitacoes"]
 
 
 def main():

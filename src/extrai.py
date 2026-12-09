@@ -3,6 +3,7 @@ import re
 import pymupdf
 
 TOPO, BASE = 45, 744  # corta cabecalho e rodape de cada pagina
+RE_CAB = re.compile(r"^.{0,40}(?:feira|sábado|domingo|\d{4}| de)\s+Ministério Público do Estado do Ceará\s*$", re.M)
 RE_INI = re.compile(r"Inicio do ato:\s*(\d+)")
 RE_FIM = re.compile(r"Final do ato:\s*(\d+)")
 RE_GRUPO = re.compile(r"^(ATOS? (?:DA|DO|DAS|DOS)\b.+|ESCOLA SUPERIOR DO MINIST.+)$")
@@ -17,7 +18,9 @@ def texto_colunas(pdf_path):
             for x0, x1 in ((0, w / 2), (w / 2, w)):
                 t = pag.get_text("text", clip=pymupdf.Rect(x0, TOPO, x1, BASE), sort=True)
                 partes.append(t)
-    return "\n".join(partes)
+    texto = "\n".join(partes)
+    # cabecalho corrente que vaza em algumas paginas ("... 07 de dezembro de   Ministerio Publico do Estado do Ceara")
+    return RE_CAB.sub("", texto)
 
 
 def segmenta(texto):
