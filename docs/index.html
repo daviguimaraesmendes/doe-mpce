@@ -51,7 +51,7 @@ h2{font-size:15px;color:var(--ink);margin:20px 0 8px}
 .seg button{font:500 13px Montserrat,sans-serif;background:var(--card);color:var(--soft);border:0;padding:7px 12px;cursor:pointer}
 .seg button[aria-pressed=true]{background:var(--ink);color:var(--paper)}
 
-nav{position:sticky;top:0;z-index:5;background:var(--paper);scroll-snap-type:x proximity;-webkit-overflow-scrolling:touch}
+nav{position:sticky;top:0;z-index:5;background:var(--paper);scrollbar-width:thin;scrollbar-color:var(--line) transparent;scroll-snap-type:x proximity;-webkit-overflow-scrolling:touch}
 nav button{scroll-snap-align:start;min-height:44px}
 input,select,button{font-size:16px}
 body{padding-left:env(safe-area-inset-left);padding-right:env(safe-area-inset-right)}
@@ -75,6 +75,7 @@ body{padding-left:env(safe-area-inset-left);padding-right:env(safe-area-inset-ri
   details summary{padding:6px 0;min-height:32px}
 }
 
+nav::-webkit-scrollbar{height:6px;background:transparent}nav::-webkit-scrollbar-thumb{background:var(--line);border-radius:3px}
 footer{max-width:1100px;margin:0 auto;padding:0 24px 30px;color:var(--soft);font-size:12px}
 @media(max-width:600px){header,main,nav,footer{padding-left:14px;padding-right:14px}}
 </style>
@@ -224,7 +225,7 @@ function renderLicitacoes(p,desc,manterFoco){
 }
 
 const num = a => (a.numero||"").replace(/\/(SERH|SEGEP|SEGE)$/i,"") || a.titulo;
-const FILTRO_DIARIAS = {diarias:d=>d.na_aba, diarias_pgj:d=>d.pgj, diarias_esporte:()=>true};
+const FILTRO_DIARIAS = {diarias:d=>d.na_aba ?? d.membro ?? true, diarias_pgj:d=>d.pgj, diarias_esporte:()=>true};
 
 function renderDiarias(p,desc,manterFoco,id){
   const modo = estado.extra.modo || (id==="diarias" ? "resumo" : "lista");
