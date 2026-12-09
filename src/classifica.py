@@ -154,7 +154,7 @@ def extrai_diarias(flat):
 
 RE_LIC_TOPO = r"licita|contrata[cç]ao direta|contrato n|registro de precos|pregao|adjudica|homologa|termo aditivo|concorrencia"
 RE_MODALIDADE = [
-    (r"inexigibilidade", "Inexigibilidade"), (r"dispensa", "Dispensa"), (r"preg[aã]o", "Pregão"),
+    (r"aditivo", "Aditivo"), (r"inexigibilidade", "Inexigibilidade"), (r"dispensa", "Dispensa"), (r"preg[aã]o", "Pregão"),
     (r"concorr[eê]ncia", "Concorrência"), (r"registro de pre[cç]os", "Registro de preços"),
     (r"homologa", "Homologação"), (r"adjudica", "Adjudicação"), (r"termo aditivo", "Termo aditivo"), (r"contrato", "Contrato"),
 ]
@@ -162,7 +162,7 @@ RE_MODALIDADE = [
 
 def extrai_licitacao(texto, flat):
     topo = sem_acento(texto[:900]).lower()
-    if not re.search(RE_LIC_TOPO, topo):
+    if not re.search(RE_LIC_TOPO, topo) or re.search(r"cooperacao tecnica|convenio|estagio|cessao de uso", topo[:400]):
         return None
     modalidade = next((n for r, n in RE_MODALIDADE if re.search(sem_acento(r), topo)), "Licitação")
 
@@ -171,12 +171,22 @@ def extrai_licitacao(texto, flat):
         return m.group(1).strip()[:400] if m else ""
 
     valor = re.search(r"VALOR(?: TOTAL)?(?: DA CONTRATA[ÇC][ÃA]O| DO CONTRATO| ESTIMADO| GLOBAL)?\s*:?\s*R\$\s*([\d.,]+)", flat, re.I)
+    contratado = campo("CONTRATAD[OA]", "VALOR|FUNDAMENTO|VIG[EÊ]NCIA|OBJETO")
+    if not contratado:
+        m = re.search(r"\bE\s+(?:A\s+)?EMPRESA\s+(.+?)(?:\.\s|\s+O MINIST)", flat[:700])
+        contratado = m.group(1).strip() if m else ""
+    objeto = campo("OBJETO(?: E FINALIDADE)?", "CONTRATANTE|CONTRATADO|VALOR|FUNDAMENTO|FORNECEDOR")
+    if not objeto:
+        m = re.search(r"tem por objeto\s+(.+?\.)\s", flat)
+        objeto = m.group(1)[:400] if m else ""
+    if not valor:
+        valor = re.search(r"valor\s+(?:global|total|do aditivo|estimado)[^R]{0,60}R\$\s*([\d.,]+)", flat, re.I)
     return {
         "modalidade": modalidade,
         "pga": (re.search(r"PGA\s*N[ºo°]?\s*:?\s*([\d.\-]+)", flat) or [None, ""])[1],
         "interessado": campo("INTERESSADO", "OBJETO|FUNDAMENTO|CONTRATANTE|CONTRATADO"),
-        "objeto": campo("OBJETO(?: E FINALIDADE)?", "CONTRATANTE|CONTRATADO|VALOR|FUNDAMENTO|FORNECEDOR"),
-        "contratado": campo("CONTRATAD[OA]", "VALOR|FUNDAMENTO|VIG[EÊ]NCIA|OBJETO"),
+        "objeto": objeto,
+        "contratado": contratado,
         "fundamento": campo("FUNDAMENTO(?: DA| DO)?(?: DISPENSA| INEXIGIBILIDADE)?(?: DE LICITA[ÇC][ÃA]O)?", "AUTORIZO|Fortaleza|$"),
         "valor": brl(valor.group(1)) if valor else None,
     }
@@ -222,7 +232,7 @@ def classifica(ato):
         ato["edital_aberto"] = bool(re.search(REGRAS["editais"]["abertura"], sem_acento(flat[:1500]), re.I))
         ato["edital_tipo"] = "Remoção" if re.search("remocao", topo, re.I) else "Promoção"
 
-    if tl not in ("portaria", "edital") and not tl.startswith(("portaria", "edital", "resolu")):
+    if tl.startswith(("extrato", "aviso", "homologa", "resultado", "ata", "reaviso", "tomada", "pregao", "preg")):
         lic = extrai_licitacao(texto, flat)
         if lic:
             ato["licitacao"] = lic

@@ -18,7 +18,6 @@ ATOS = RAIZ / "data" / "atos"
 CACHE = RAIZ / ".cache"
 ESTADO = RAIZ / "data" / "estado.json"
 UA = "Mozilla/5.0 (compatible; doe-mpce-monitor/1.0)"
-MAX_TEXTO = 9000
 
 
 def get(url, tentativas=4):
@@ -48,7 +47,6 @@ def processa(d, ed):
     uteis = []
     for a in atos:
         if a["abas"]:
-            a["texto"] = a["texto"][:MAX_TEXTO]
             a.update(data=d.isoformat(), edicao=ed["edicao"], edicao_id=ed["id"])
             uteis.append(a)
     ATOS.mkdir(parents=True, exist_ok=True)

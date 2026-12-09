@@ -1,5 +1,53 @@
 [
  {
+  "ato_id": "279449",
+  "grupo": "ATOS DA PROCURADORIA GERAL DE JUSTIÇA",
+  "texto": "Extrato\nFortaleza, 7 de dezembro de 2026\nE X T R A T O  T E R M O D E D E F E R I M E N T O D A\nC O N T R A T A Ç Ã O D I R E T A\nPGA Nº: 09.2026.00038801-0\nINTERESSADO: SECRETARIA DE ADMINISTRAÇÃO\nOBJETO E FINALIDADE: Contratação direta da empresa\nBLACKOUT PERSIANAS E SERVICOS LTDA., por\ndispensa de licitação, para o fornecimento e instalação de\ncortinas motorizadas, incluindo todos os acessórios de\nmontagem, destinadas à composição e adequada ambientação\ndos espaços institucionais da Procuradoria-Geral de Justiça do\nCeará.\nCONTRATANTE: Procuradoria-Geral de Justiça do Estado do\nCeará - CNPJ Nº 06.928.790/0001-56\nCONTRATADO: BLACKOUT PERSIANAS E SERVICOS\nLTDA. - CNPJ n°: 70.225.923/0001-27\nVALOR TOTAL DA CONTRATAÇÃO: R$ 5.922,14 (cinco\nmil, novecentos e vinte e dois reais e quatorze centavos).\nFUNDAMENTO DA DISPENSA DE LICITAÇÃO: Art. 75,\ninciso II, da Lei Nº 14.133/2021.\nAUTORIZO A DISPENSA DE LICITAÇÃO NOS TERMOS\nDO ART. 72, INCISO VIII, DA LEI Nº 14.133/2021.\nFortaleza, 07 de dezembro de 2026\nHERBET GONÇALVES SANTOS\nPROCURADOR-GERAL DE JUSTIÇA\nPROCURADORIA-GERAL DE JUSTIÇA DO ESTADO DO\nCEARÁ",
+  "titulo": "Extrato",
+  "tipo": "Extrato",
+  "numero": "",
+  "data_ato": "2026-12-07",
+  "licitacao": {
+   "modalidade": "Dispensa",
+   "pga": "09.2026.00038801-0",
+   "interessado": "SECRETARIA DE ADMINISTRAÇÃO",
+   "objeto": "Contratação direta da empresa BLACKOUT PERSIANAS E SERVICOS LTDA., por dispensa de licitação, para o fornecimento e instalação de cortinas motorizadas, incluindo todos os acessórios de montagem, destinadas à composição e adequada ambientação dos espaços institucionais da Procuradoria-Geral de Justiça do Ceará.",
+   "contratado": "BLACKOUT PERSIANAS E SERVICOS LTDA. - CNPJ n°: 70.225.923/0001-27",
+   "fundamento": "Art. 75, inciso II, da Lei Nº 14.133/2021.",
+   "valor": 5922.14
+  },
+  "abas": [
+   "licitacoes"
+  ],
+  "data": "2026-12-07",
+  "edicao": 2393,
+  "edicao_id": 2806
+ },
+ {
+  "ato_id": "279448",
+  "grupo": "ATOS DA PROCURADORIA GERAL DE JUSTIÇA",
+  "texto": "Extrato\nFortaleza, 7 de dezembro de 2026\nE X T R A T O  T E R M O D E D E F E R I M E N T O D A\nC O N T R A T A Ç Ã O D I R E T A\nPGA Nº 09.2026.00040138-5\nINTERESSADO: ESCOLA SUPERIOR DO MINISTÉRIO\nP Ú B L I C O  E  C E N T R O  D E  E S T U D O S  E\nA P E R F E I Ç O A M E N T O  F U N C I O N A L .\nOBJETO E FINALIDADE: Contratação direta da profissional\nVALERIA DIEZ SCARANCE FERNANDES, por\ninexigibilidade de licitação, para a realização de palestra in\ncompany com o tema: “Da Tortura à Violência Psicológica:\nDesafios e Prova”, a ser realizada no dia 17 de dezembro de\n2026, na sede do Ministério Público do Estado do Ceará, carga\nhorária de 1 hora/aula.\nCONTRATANTE: Procuradoria-Geral de Justiça do Estado do\nCeará - CNPJ Nº 06.928.790/0001-56\nCONTRATADO: VALERIA DIEZ SCARANCE\nFERNANDES. - CPF nº 184.094.398-08 VALOR TOTAL DA\nCONTRATAÇÃO: R$ 4.500,00 (quatro mil e quinhentos reais)\nFUNDAMENTO DA INEXIGIBILIDADE DE LICITAÇÃO:\nArt. 74, inciso III, alínea “F” da Lei nº 14.133/2021.\nAUTORIZO A INEXIGIBILIDADE DE LICITAÇÃO, NOS\nTERMOS DO ART. 72 INCISO VIII DA LEI Nº 14.133/2021.\nFortaleza, 07 de dezembro de 2026.\nHERBET GONÇALVES SANTOS\nPROCURADOR-GERAL DE JUSTIÇA\nPROCURADORIA-GERAL DE JUSTIÇA DO ESTADO DO\nCEARÁ.",
+  "titulo": "Extrato",
+  "tipo": "Extrato",
+  "numero": "",
+  "data_ato": "2026-12-07",
+  "licitacao": {
+   "modalidade": "Inexigibilidade",
+   "pga": "09.2026.00040138-5",
+   "interessado": "ESCOLA SUPERIOR DO MINISTÉRIO P Ú B L I C O E C E N T R O D E E S T U D O S E A P E R F E I Ç O A M E N T O F U N C I O N A L .",
+   "objeto": "Contratação direta da profissional VALERIA DIEZ SCARANCE FERNANDES, por inexigibilidade de licitação, para a realização de palestra in company com o tema: “Da Tortura à Violência Psicológica: Desafios e Prova”, a ser realizada no dia 17 de dezembro de 2026, na sede do Ministério Público do Estado do Ceará, carga horária de 1 hora/aula.",
+   "contratado": "VALERIA DIEZ SCARANCE FERNANDES. - CPF nº 184.094.398-08",
+   "fundamento": "Art. 74, inciso III, alínea “F” da Lei nº 14.133/2021.",
+   "valor": 4500.0
+  },
+  "abas": [
+   "licitacoes"
+  ],
+  "data": "2026-12-07",
+  "edicao": 2393,
+  "edicao_id": 2806
+ },
+ {
   "ato_id": "279230",
   "grupo": "ATOS DA SECRETARIA DE GESTÃO DE PESSOAS",
   "texto": "Portaria Nº 0676/2026/SEGEP\nFortaleza, 4 de dezembro de 2026\nO PROCURADOR-GERAL DE JUSTIÇA DO ESTADO DO\nCEARÁ, ou seu substituto legal na forma da Lei Complementar\nnº 72/2008 (Lei Orgânica e Estatuto do Ministério Público do\nEstado do Ceará), bem como a autoridade com poderes\ndelegados, abaixo subscrito, no uso de suas atribuições legais;\nCONSIDERANDO o teor do Ticket nº 31.00171802/2026-23,\nque informa da impossibilidade de comparecimento do servidor\nabaixo identificado ao evento Caravana do MPCE e\ntreinamento  e capacitação da equipe da Unidade\nDescentralizada do DECON de Quixadá por motivo de luto,\nbem como o conteúdo do PGA nº 09.2026.00041323-7.\nRESOLVE REVOGAR PARCIALMENTE A PORTARIA Nº\n9097/2026, referente ao Ticket nº 31.00162051/2026-42 –\nSYDLE-MP/CE, com a consequente devolução das diárias, no\nvalor R$ 3.377,65, no que diz respeito à designação do\nServidor(a) SIDNEY FERNANDES COUTINHO, Técnico\nMinisterial, matrícula funcional nº 168157-1-3, lotado(a) no(a)\nSecretaria Executiva do Programa Estadual de Proteção e\nDefesa do Consumidor, para participar da Caravana do MPCE e\ntreinamento  e capacitação da equipe da Unidade\nDescentralizada do DECON de Quixadá, a ser realizado em\nQuixadá/CE, no período de 23/11/2026 a 26/11/2026, com\nsaída no dia 22/11/2026 e retorno no dia 26/11/2026, a qual\nconcedeu-lhe o pagamento de 5 diária(s).\nRegistre-se. Publique-se. Cumpra-se.\nEm Fortaleza, aos 04 de dezembro de 2026\nFrancisco Diassis Alves Leitão\nSubprocurador-Geral de Justiça de Administração",
@@ -15,7 +63,7 @@
     "saida": "2026-11-22",
     "retorno": "2026-11-26",
     "revogacao": true,
-    "pessoa": "",
+    "pessoa": "Sidney Fernandes Coutinho",
     "qtd": 5,
     "valor_unitario": null,
     "valor_total": null

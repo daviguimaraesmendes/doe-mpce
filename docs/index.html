@@ -2,7 +2,8 @@
 <html lang="pt-BR">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#063226">
 <meta name="robots" content="noindex,nofollow">
 <title>Monitor DOE-MPCE</title>
 <link rel="stylesheet" href="fonts/fonts.css">
@@ -32,6 +33,7 @@ label.chk{font-size:13px;color:var(--soft);display:flex;gap:6px;align-items:cent
 .tag{font-size:11px;font-weight:600;color:var(--accent-strong);border-bottom:1px solid var(--accent);text-transform:uppercase;letter-spacing:.04em}
 .tag.ok{color:var(--ink-soft);border-color:var(--ink-soft)}
 details{margin-top:8px}summary{cursor:pointer;font-size:13px;color:var(--accent-strong);font-weight:500}
+details.txt summary{font-weight:600}
 pre{white-space:pre-wrap;font:400 13px/1.55 Montserrat,sans-serif;margin:8px 0 0;color:var(--text)}
 a{color:var(--accent-strong)}
 mark{background:rgba(159,98,78,.25);color:inherit;border-radius:2px}
@@ -45,6 +47,31 @@ h2{font-size:15px;color:var(--ink);margin:20px 0 8px}
 .seg{display:inline-flex;border:1px solid var(--line);border-radius:8px;overflow:hidden}
 .seg button{font:500 13px Montserrat,sans-serif;background:var(--card);color:var(--soft);border:0;padding:7px 12px;cursor:pointer}
 .seg button[aria-pressed=true]{background:var(--ink);color:var(--paper)}
+
+nav{position:sticky;top:0;z-index:5;background:var(--paper);scroll-snap-type:x proximity;-webkit-overflow-scrolling:touch}
+nav button{scroll-snap-align:start;min-height:44px}
+input,select,button{font-size:16px}
+body{padding-left:env(safe-area-inset-left);padding-right:env(safe-area-inset-right)}
+.ordena{display:flex;gap:8px;align-items:center}
+.ordena button{min-height:40px;border:1px solid var(--line);background:var(--card);color:var(--text);border-radius:8px;padding:0 12px}
+@media(max-width:700px){
+  header{padding-top:18px}h1{font-size:19px}
+  .barra{flex-direction:column;align-items:stretch}
+  .barra input,.barra select,.barra .seg,.barra .ordena{width:100%}
+  .barra label.chk{justify-content:space-between}
+  .barra label.chk input[type=date]{flex:1;margin-left:8px}
+  .seg button{flex:1;min-height:44px}
+  .tabwrap{border:0;background:none;overflow:visible}
+  table.cards,table.cards tbody,table.cards tr,table.cards td{display:block;width:100%}
+  table.cards thead{display:none}
+  table.cards tr{border:1px solid var(--line);border-radius:10px;background:var(--card);padding:8px 12px;margin-bottom:10px}
+  table.cards td{border:0;padding:3px 0;text-align:left!important;display:flex;gap:10px;justify-content:space-between}
+  table.cards td::before{content:attr(data-label);color:var(--soft);font-size:12px;flex:0 0 38%}
+  table.cards td>*{flex:1;text-align:right}
+  .item{padding:12px}
+  details summary{padding:6px 0;min-height:32px}
+}
+
 footer{max-width:1100px;margin:0 auto;padding:0 24px 30px;color:var(--soft);font-size:12px}
 @media(max-width:600px){header,main,nav,footer{padding-left:14px;padding-right:14px}}
 </style>
@@ -67,6 +94,7 @@ const ABAS = [
   ["diarias","Diárias","Concessões de diárias: quem recebeu, quantas, para onde e em que data."],
   ["caucaia","Respondências – Caucaia","Designações, respondências e substituições que envolvem a Regional de Caucaia / Promotorias de Caucaia."],
   ["colegio","Colégio de Procuradores","Publicações do Colégio de Procuradores de Justiça (atos, resoluções, pautas, editais, extratos)."],
+  ["licitacoes","Licitações","Contratações autorizadas e extratos publicados (dispensa, inexigibilidade, pregão, contratos, homologações). Ordene por data, valor, modalidade ou contratado."],
   ["editais","Editais de remoção e promoção","Editais de remoção e de promoção. Abertos = inscrições abertas (mantêm o selo até você conferir o prazo no edital)."],
 ];
 const $ = (s,e=document)=>e.querySelector(s);
@@ -85,6 +113,7 @@ $("#sub").textContent = D.edicoes && D.edicoes.total
 function nav(){
   $("#abas").innerHTML = ABAS.map(([id,t])=>`<button role="tab" aria-selected="${id===estado.aba}" data-id="${id}">${t}<span class="n">${(D.abas[id]||[]).length}</span></button>`).join("");
   document.querySelectorAll("#abas button").forEach(b=>b.onclick=()=>{estado.aba=b.dataset.id;estado.q="";estado.extra={};location.hash=estado.aba;render();});
+  const sel=document.querySelector('#abas [aria-selected=true]'); if(sel&&sel.scrollIntoView) sel.scrollIntoView({inline:"center",block:"nearest"});
 }
 
 function filtra(itens){
@@ -104,13 +133,25 @@ function destaca(txt){
   return h;
 }
 
+function textoBloco(a,rotulo="Ver todo o texto"){
+  const k=a.edicao_id+"-"+a.ato_id;
+  return `<details class="txt" data-k="${k}"><summary>${rotulo}</summary><pre>${destaca(a.texto)}</pre></details>`;
+}
+document.addEventListener("toggle",ev=>{
+  const d=ev.target; if(!d.classList||!d.classList.contains("txt")||!d.open) return;
+  const a=D.atos[d.dataset.k]; if(!a||!a.truncado||a.carregado) return;
+  const pre=d.querySelector("pre"); pre.textContent+="\n\n(carregando texto completo…)";
+  const fim=()=>{const t=(window.TXT||{})[a.ato_id]; if(t){a.texto=t;a.carregado=true;pre.innerHTML=destaca(t);} else pre.textContent+="\n(não foi possível carregar o texto completo; abra o PDF da edição)";};
+  const sc=document.createElement("script"); sc.src="textos/"+a.edicao_id+".js"; sc.onload=fim; sc.onerror=fim; document.head.appendChild(sc);
+},true);
+
 function card(a){
   const tags = [];
   if (estado.aba==="editais") tags.push(`<span class="tag ${a.edital_aberto?"ok":""}">${a.edital_tipo}${a.edital_aberto?" · aberto":""}</span>`);
   if (estado.aba==="caucaia" && a.regional_caucaia) tags.push(`<span class="tag">Regional de Caucaia</span>`);
   return `<article class="item"><h3>${esc(a.titulo)}</h3>
   <div class="meta"><span>Edição ${fmt(a.data)} (nº ${a.edicao})</span>${a.data_ato&&a.data_ato!==a.data?`<span>Ato de ${fmt(a.data_ato)}</span>`:""}<span>${esc((a.grupo||"").replace(/^ATOS? (DA|DO) /i,"").toLowerCase().replace(/^./,c=>c.toUpperCase()))}</span>${tags.join("")}<a href="${link(a)}" target="_blank" rel="noopener">PDF da edição</a></div>
-  <details><summary>Ver texto</summary><pre>${destaca(a.texto)}</pre></details></article>`;
+  ${textoBloco(a)}</article>`;
 }
 
 function barra(extra=""){
@@ -130,6 +171,7 @@ function render(manterFoco){
   const [id,,desc] = ABAS.find(a=>a[0]===estado.aba) || ABAS[0];
   const p = $("#painel");
   if (id==="diarias") return renderDiarias(p,desc,manterFoco);
+  if (id==="licitacoes") return renderLicitacoes(p,desc,manterFoco);
   let extra="";
   if (id==="editais") extra=`<label class="chk"><input type="checkbox" id="so-abertos" ${estado.extra.abertos?"checked":""}> só abertos</label>`;
   if (id==="caucaia") extra=`<label class="chk"><input type="checkbox" id="so-regional" ${estado.extra.regional?"checked":""}> só “Regional de Caucaia”</label>`;
@@ -142,6 +184,30 @@ function render(manterFoco){
   ligaBarra();
   const sa=$("#so-abertos"); if(sa) sa.onchange=e=>{estado.extra.abertos=e.target.checked;render();};
   const sr=$("#so-regional"); if(sr) sr.onchange=e=>{estado.extra.regional=e.target.checked;render();};
+  if (manterFoco){const q=$("#q");q.focus();q.setSelectionRange(q.value.length,q.value.length);}
+}
+
+
+function renderLicitacoes(p,desc,manterFoco){
+  const campos={data:"Data",valor:"Valor",modalidade:"Modalidade",contratado:"Contratado"};
+  const o = estado.ordem.lic || ["data",-1];
+  const mods=[...new Set(lista("licitacoes").map(a=>a.licitacao.modalidade))].sort();
+  const fm=estado.extra.mod||"";
+  let itens = filtra(lista("licitacoes")).filter(a=>!fm||a.licitacao.modalidade===fm);
+  const val=a=>o[0]==="data"?a.data+a.ato_id:o[0]==="valor"?(a.licitacao.valor??-1):(a.licitacao[o[0]]||"").toLowerCase();
+  itens.sort((x,y)=>{const a=val(x),b=val(y);return (a<b?-1:a>b?1:0)*o[1];});
+  const tot=itens.reduce((s,a)=>s+(a.licitacao.valor||0),0);
+  const extra=`<select id="mod" aria-label="Modalidade"><option value="">Todas as modalidades</option>${mods.map(m=>`<option ${m===fm?"selected":""}>${m}</option>`).join("")}</select>
+   <span class="ordena"><select id="ord" aria-label="Ordenar por">${Object.entries(campos).map(([k,v])=>`<option value="${k}" ${k===o[0]?"selected":""}>Ordenar: ${v}</option>`).join("")}</select><button id="dir" aria-label="Inverter ordem">${o[1]<0?"↓":"↑"}</button></span>`;
+  const seta=k=>o[0]===k?(o[1]<0?" ↓":" ↑"):"";
+  p.innerHTML=`<p class="desc">${desc}</p>${barra(extra)}<p class="cont">${itens.length} registros · soma dos valores ${brl(tot)}</p>
+  <div class="tabwrap"><table class="cards"><thead><tr><th data-o="data">Data${seta("data")}</th><th data-o="modalidade">Modalidade${seta("modalidade")}</th><th data-o="contratado">Contratado${seta("contratado")}</th><th>Objeto</th><th class="num" data-o="valor">Valor${seta("valor")}</th><th>Ato</th></tr></thead><tbody>`+
+  itens.slice(0,1500).map(a=>{const l=a.licitacao;return `<tr><td data-label="Data"><span>${fmt(a.data)}</span></td><td data-label="Modalidade"><span>${esc(l.modalidade)}</span></td><td data-label="Contratado"><span>${esc(l.contratado||l.interessado||"—")}</span></td><td data-label="Objeto"><span>${esc((l.objeto||a.titulo).slice(0,260))}${(l.objeto||"").length>260?"…":""}</span></td><td class="num" data-label="Valor"><span><b>${l.valor!=null?brl(l.valor):"—"}</b></span></td><td data-label="Ato"><span><a href="${link(a)}" target="_blank" rel="noopener">PDF</a>${l.pga?`<br><small>PGA ${esc(l.pga)}</small>`:""}${textoBloco(a)}</span></td></tr>`}).join("")+`</tbody></table></div>${itens.length?"":`<p class="vazio">Nada encontrado.</p>`}`;
+  ligaBarra();
+  $("#mod").onchange=e=>{estado.extra.mod=e.target.value;render();};
+  $("#ord").onchange=e=>{estado.ordem.lic=[e.target.value,e.target.value==="data"||e.target.value==="valor"?-1:1];render();};
+  $("#dir").onclick=()=>{estado.ordem.lic=[o[0],-o[1]];render();};
+  p.querySelectorAll("th[data-o]").forEach(th=>th.onclick=()=>{const k=th.dataset.o;estado.ordem.lic=[k,o[0]===k?-o[1]:(k==="data"||k==="valor"?-1:1)];render();});
   if (manterFoco){const q=$("#q");q.focus();q.setSelectionRange(q.value.length,q.value.length);}
 }
 
@@ -165,13 +231,13 @@ function renderDiarias(p,desc,manterFoco){
   const seg = `<span class="seg"><button data-m="resumo" aria-pressed="${modo==="resumo"}">Por pessoa</button><button data-m="lista" aria-pressed="${modo==="lista"}">Lançamentos</button></span>`;
   let corpo;
   if (modo==="resumo"){
-    corpo = `<div class="tabwrap"><table><thead><tr>
+    corpo = `<div class="tabwrap"><table class="cards"><thead><tr>
       <th data-o="pessoa">Pessoa</th><th class="num" data-o="diarias">Diárias</th><th class="num" data-o="atos">Portarias</th><th>Destinos</th><th data-o="ultima">Última viagem</th><th class="num" data-o="valor">Valor</th></tr></thead><tbody>` +
-      resumo.map(r=>`<tr><td>${esc(r.pessoa)}</td><td class="num">${r.diarias}</td><td class="num">${r.atos}</td><td>${esc([...r.destinos].join("; "))}</td><td>${fmt(r.ultima)}</td><td class="num">${r.valor?brl(r.valor):""}</td></tr>`).join("") +
+      resumo.map(r=>`<tr><td data-label="Pessoa"><b>${esc(r.pessoa)}</b></td><td class="num" data-label="Diárias"><span>${r.diarias}</span></td><td class="num" data-label="Portarias"><span>${r.atos}</span></td><td data-label="Destinos"><span>${esc([...r.destinos].join("; "))}</span></td><td data-label="Última viagem"><span>${fmt(r.ultima)}</span></td><td class="num" data-label="Valor"><span>${r.valor?brl(r.valor):""}</span></td></tr>`).join("") +
       `</tbody></table></div>`;
   } else {
-    corpo = `<div class="tabwrap"><table><thead><tr><th>Pessoa</th><th class="num">Diárias</th><th>Destino</th><th>Data</th><th class="num">Valor</th><th>Ato</th></tr></thead><tbody>` +
-      itens.slice(0,1500).map(({a,d})=>`<tr><td>${esc(d.pessoa||"(não identificado)")}${d.revogacao?` <span class="tag">revogação/devolução</span>`:""}</td><td class="num">${d.qtd}</td><td>${esc(d.destino)}</td><td>${fmt(d.inicio)}${d.fim&&d.fim!==d.inicio?" a "+fmt(d.fim):""}</td><td class="num">${d.valor_total?brl(d.valor_total):""}</td><td><a href="${link(a)}" target="_blank" rel="noopener">${esc(a.numero||a.titulo)}</a><br><small>${fmt(a.data)}</small></td></tr>`).join("") +
+    corpo = `<div class="tabwrap"><table class="cards"><thead><tr><th>Pessoa</th><th class="num">Diárias</th><th>Destino</th><th>Data</th><th class="num">Valor</th><th>Ato</th></tr></thead><tbody>` +
+      itens.slice(0,1500).map(({a,d})=>`<tr><td data-label="Pessoa"><span><b>${esc(d.pessoa||"(não identificado)")}</b>${d.revogacao?` <span class="tag">revogação/devolução</span>`:""}</span></td><td class="num" data-label="Diárias"><span>${d.qtd}</span></td><td data-label="Destino"><span>${esc(d.destino)}</span></td><td data-label="Data"><span>${fmt(d.inicio)}${d.fim&&d.fim!==d.inicio?" a "+fmt(d.fim):""}</span></td><td class="num" data-label="Valor"><span>${d.valor_total?brl(d.valor_total):""}</span></td><td data-label="Ato"><span><a href="${link(a)}" target="_blank" rel="noopener">${esc(a.numero||a.titulo)}</a><br><small>${fmt(a.data)}</small>${textoBloco(a)}</span></td></tr>`).join("") +
       `</tbody></table></div>`;
   }
   p.innerHTML = `<p class="desc">${desc}</p>${barra(seg)}<p class="cont">${validos.length} concessões, ${tot} diárias, ${resumo.length} pessoas${itens.length>validos.length?` (${itens.length-validos.length} revogações/devoluções fora da soma)`:""}</p>${corpo}`;

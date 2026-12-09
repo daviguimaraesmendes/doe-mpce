@@ -17,6 +17,22 @@ def main():
             atos[k] = a
             for ab in a["abas"]:
                 abas[ab].append(k)
+    # atos so de diarias (a maioria) vao com texto resumido; o completo carrega sob demanda (docs/textos/<edicao>.js)
+    textos = {}
+    for k, a in atos.items():
+        if a["abas"] == ["diarias"] and len(a["texto"]) > 450:
+            textos.setdefault(a["edicao_id"], {})[a["ato_id"]] = a["texto"]
+            a["texto_completo"] = a["texto"]
+    pasta = RAIZ / "docs" / "textos"
+    pasta.mkdir(exist_ok=True)
+    for f in pasta.glob("*.js"):
+        f.unlink()
+    for ed, tx in textos.items():
+        (pasta / f"{ed}.js").write_text("window.TXT=Object.assign(window.TXT||{}," + json.dumps(tx, ensure_ascii=False, separators=(",", ":")) + ");\n")
+    for a in atos.values():
+        if a.pop("texto_completo", None):
+            a["texto"] = a["texto"][:450].rsplit(" ", 1)[0] + " …"
+            a["truncado"] = True
     for ab in ABAS:
         abas[ab].sort(key=lambda k: (atos[k]["data"], atos[k]["ato_id"]), reverse=True)
     est = json.loads((RAIZ / "data" / "estado.json").read_text()) if (RAIZ / "data" / "estado.json").exists() else {"edicoes": {}}
