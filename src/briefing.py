@@ -46,11 +46,11 @@ def monta(novos, atos):
         if not linhas:
             return
         L.append(f"\n{titulo}")
-        H.append(f"<h3 style='margin:18px 0 6px;color:#063226;font-size:15px'>{escape(titulo)}</h3><ul style='margin:0;padding-left:18px'>")
+        H.append(f"<h3 style='margin:18px 0 6px;color:#8e1414;font-size:15px'>{escape(titulo)}</h3><ul style='margin:0;padding-left:18px'>")
         for txt, url in linhas:
             L.append(f"- {txt}" + (f" ({url})" if url else ""))
             li = escape(txt)
-            H.append(f"<li style='margin:4px 0'>{li}" + (f" <a style='color:#83503f' href='{url}'>PDF</a>" if url else "") + "</li>")
+            H.append(f"<li style='margin:4px 0'>{li}" + (f" <a style='color:#a51d1d' href='{url}'>PDF</a>" if url else "") + "</li>")
         H.append("</ul>")
 
     def pdf(a):
@@ -84,7 +84,7 @@ def monta(novos, atos):
     assunto = f"DOE-MPCE {periodo}: {resumo}"
     rodape = f"\n\nSite completo: {SITE}" if SITE else ""
     texto = f"Briefing do Diário Oficial do MPCE – {periodo}\n{len(novos)} edição(ões) nova(s), {len(atos)} atos classificados.{''.join(l + chr(10) for l in L)}{rodape}\n"
-    html = f"<div style='font:14px/1.5 Arial,sans-serif;color:#22271f;max-width:640px'><h2 style='color:#063226;margin:0'>Diário Oficial do MPCE</h2><p style='color:#55605a;margin:2px 0 0'>{periodo} · {len(novos)} edição(ões) nova(s)</p>{''.join(H) or '<p>Sem novidades nas abas monitoradas.</p>'}" + (f"<p style='margin-top:20px'><a style='color:#83503f' href='{SITE}'>Abrir o site completo</a></p>" if SITE else "") + "</div>"
+    html = f"<div style='font:14px/1.5 Arial,sans-serif;color:#2a1d1d;max-width:640px'><h2 style='color:#8e1414;margin:0'>Diário Oficial do MPCE</h2><p style='color:#6e5656;margin:2px 0 0'>{periodo} · {len(novos)} edição(ões) nova(s)</p>{''.join(H) or '<p>Sem novidades nas abas monitoradas.</p>'}" + (f"<p style='margin-top:20px'><a style='color:#a51d1d' href='{SITE}'>Abrir o site completo</a></p>" if SITE else "") + "</div>"
     return assunto, texto, html
 
 
