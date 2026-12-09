@@ -83,22 +83,39 @@ def monta(novos, atos):
 def main():
     if not ESTADO.exists():
         return
+    if "--marcar" in sys.argv:  # carga historica: marca tudo como ja reportado, sem enviar
+        est = json.loads(ESTADO.read_text())["edicoes"]
+        MARCA.write_text(json.dumps({"enviadas": sorted(est)}, indent=1))
+        print(f"{len(est)} edições marcadas como já reportadas.")
+        return
     novos, atos = carrega_novos()
+    teste = "--teste" in sys.argv
+    if teste:  # so a edicao mais recente, enviada apenas ao remetente, sem marcar
+        ultima = max(novos or json.loads(ESTADO.read_text())["edicoes"], key=lambda k: int(k))
+        e = json.loads(ESTADO.read_text())["edicoes"][ultima]
+        novos = {ultima: e}
+        f = RAIZ / "data" / "atos" / f"{e['data']}-{e['edicao']}.json"
+        atos = json.loads(f.read_text()) if f.exists() else []
     if not novos:
         print("Nenhuma edição nova para reportar.")
         return
     assunto, texto, html = monta(novos, atos)
+    if teste:
+        assunto = "[TESTE] " + assunto
     user, senha = os.environ.get("SMTP_USER"), os.environ.get("SMTP_PASS")
     if "--simular" in sys.argv or not (user and senha):
         print(("[simulação] " if "--simular" in sys.argv else "[sem SMTP_USER/SMTP_PASS: não enviado] ") + assunto + "\n" + texto)
         return
     m = EmailMessage()
-    m["Subject"], m["From"], m["To"] = assunto, f"Monitor DOE-MPCE <{user}>", os.environ.get("BRIEFING_TO", user)
+    m["Subject"], m["From"], m["To"] = assunto, f"Monitor DOE-MPCE <{user}>", (user if teste else os.environ.get("BRIEFING_TO", user))
     m.set_content(texto)
     m.add_alternative(html, subtype="html")
     with smtplib.SMTP_SSL("smtp.gmail.com", 465, timeout=60) as s:
         s.login(user, senha)
         s.send_message(m)
+    if teste:
+        print("Briefing de TESTE enviado ao remetente:", assunto)
+        return
     ja = set(json.loads(MARCA.read_text())["enviadas"]) if MARCA.exists() else set()
     MARCA.write_text(json.dumps({"enviadas": sorted(ja | set(novos))}, indent=1))
     print("Briefing enviado:", assunto)
