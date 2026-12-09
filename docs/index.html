@@ -88,7 +88,7 @@ footer{max-width:1100px;margin:0 auto;padding:0 24px 30px;color:var(--soft);font
 <nav id="abas" role="tablist"></nav>
 <main id="painel"></main>
 <footer>Fonte: <a href="https://consultaexternadoe.mpce.mp.br/" target="_blank" rel="noopener">Diário Oficial Eletrônico do MPCE</a>. Extração automática do PDF de cada edição; confira sempre o ato no original (link em cada item).</footer>
-<script src="dados.js"></script>
+<script>document.write('<script src="dados.js?v='+Math.floor(Date.now()/60000)+'"><\/script>')</script>
 <script>
 const D = window.DADOS || {abas:{},atos:{},edicoes:{}};
 const BASE = "https://consultaexternadoe.mpce.mp.br";
@@ -150,7 +150,7 @@ document.addEventListener("toggle",ev=>{
   const a=D.atos[d.dataset.k]; if(!a||!a.truncado||a.carregado) return;
   const pre=d.querySelector("pre"); pre.textContent+="\n\n(carregando texto completo…)";
   const fim=()=>{const t=(window.TXT||{})[a.ato_id]; if(t){a.texto=t;a.carregado=true;pre.innerHTML=destaca(t);} else pre.textContent+="\n(não foi possível carregar o texto completo; abra o PDF da edição)";};
-  const sc=document.createElement("script"); sc.src="textos/"+a.edicao_id+".js"; sc.onload=fim; sc.onerror=fim; document.head.appendChild(sc);
+  const sc=document.createElement("script"); sc.src="textos/"+a.edicao_id+".js?v="+encodeURIComponent(D.gerado_em||""); sc.onload=fim; sc.onerror=fim; document.head.appendChild(sc);
 },true);
 
 function card(a){
