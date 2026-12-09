@@ -16,9 +16,9 @@ on:
         type: boolean
         default: false
       briefing:
-        description: "Briefing: enviar (padrão), marcar (carga histórica: não envia) ou teste (envia só ao remetente)"
+        description: "Briefing: enviar (padrão), marcar (carga histórica: não envia), teste (só ao remetente) ou teste-destinatario (última edição ao BRIEFING_TO, sem marcar)"
         type: choice
-        options: [enviar, marcar, teste]
+        options: [enviar, marcar, teste, teste-destinatario]
         default: enviar
 
 permissions:
@@ -61,6 +61,7 @@ jobs:
           case "${{ inputs.briefing }}" in
             marcar) python src/briefing.py --marcar ;;
             teste) python src/briefing.py --teste ;;
+            teste-destinatario) python src/briefing.py --teste-destinatario ;;
             *) python src/briefing.py ;;
           esac
       - name: Gravar no repositório

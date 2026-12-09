@@ -56,19 +56,27 @@ RE_CONCEDER = re.compile(
     r"CONCED\w+\s+(?:(?:à|ao|aos|às|a)\s+)?(?P<pessoa>.+?),\s*(?:matr|T[ée]cnic|Analista|Assessor|Promotor|Procurador|Servidor|lotad|CPF|portador|ocupante|[A-Za-zÀ-ú ]+,\s*matr)",
     re.S,
 )
-RE_QTD = re.compile(r"pagamento\s+de\s+(\d+|um|uma|dois|duas|tr[êe]s|quatro|cinco)\s+di[áa]rias?", re.I)
+Q = r"(\d+(?:,\d+)?|um|uma|dois|duas|tr[êe]s|quatro|cinco)"
+RE_QTD = re.compile(r"pagamento\s+de\s+" + Q + r"\s+di[áa]rias?", re.I)
 RE_DEST = re.compile(r"\bem\s+((?:[A-ZÀ-Ú][\wÀ-ú'’\-]*\s?(?:d[aeo]s?\s)?)+)\s*/\s*([A-Z]{2})\b")
 RE_PERIODO = re.compile(r"per[íi]odo\s+de\s+(\d{2}/\d{2}/\d{4})\s+a\s+(\d{2}/\d{2}/\d{4})")
 RE_SAIDA = re.compile(r"sa[íi]da\s+no\s+dia\s+(\d{2}/\d{2}/\d{4})")
 RE_RET = re.compile(r"retorno\s+no\s+dia\s+(\d{2}/\d{2}/\d{4})")
 RE_DIA = re.compile(r"\bno\s+dia\s+(\d{2}/\d{2}/\d{4})")
 RE_DESIGNOU = re.compile(r"designou\s+(?:o|a)\s+(?:DR\.?|DRA\.?|Dr\.?|Dra\.?)?\s*(?:Servidor(?:a)?\s+|Promotor(?:a)?(?: de Justiça)?\s+)?(?P<p>[A-ZÀ-Ú][A-ZÀ-Ú ]{5,}?),")
-RE_UNIT = re.compile(r"valor\s+unit[áa]rio\s+de\s+R\$\s*([\d.,]+)")
+RE_UNIT = re.compile(r"valor\s+(?:unit[áa]rio\s+)?de\s+R\$\s*([\d.,]+)")
+RE_BRUTO = re.compile(r"totalizando\s+R\$\s*([\d.,]+)")
+RE_LIQ = re.compile(r"montante\s+individual\s+de\s+R\$\s*([\d.,]+)")
 RE_TOTAL = re.compile(r"(?:totalizando(?:\s+o\s+montante\s+individual\s+de)?|montante\s+individual\s+de)\s+R\$\s*([\d.,]+)")
 NUM = {"um": 1, "uma": 1, "dois": 2, "duas": 2, "três": 3, "tres": 3, "quatro": 4, "cinco": 5}
 RE_TITULO_PESSOA = re.compile(
     r"^(?:Servidor(?:a|\(a\))?|Promotor(?:a)?(?:\(a\))?(?: de Justiça)?|Procurador(?:a)?(?:\(a\))?(?: de Justiça)?|Dr\.?a?|Sr\.?a?)\s+"
 )
+# quem recebe: marcador de pessoa seguido do nome em maiusculas, logo antes de "o pagamento de N diarias"
+MARCA_MEMBRO = r"Dr\(a\)\.?|Dra?\.|DRA?\.|membr[oa](?:\(a\))?|Promotora?(?:\(a\))? de Justi[çc]a|PROMOTORA? DE JUSTI[ÇC]A|Procuradora?(?:\(a\))? de Justi[çc]a|PROCURADORA? DE JUSTI[ÇC]A"
+MARCA_SERV = r"[Ss]ervidor(?:a|\(a\))?|SERVIDORA?"
+RE_PESSOA = re.compile(r"(?:(?P<m>" + MARCA_MEMBRO + r")|(?P<s>" + MARCA_SERV + r"))\s+(?P<p>[A-ZÀ-Ú][A-ZÀ-Ú'’\-]+(?:\s+[A-ZÀ-Ú'’\-]+)+)")
+RE_CARGO_MEMBRO = r"\s*,?\s*(?:Promotora?|Procuradora?)(?:\(a\))?[- ](?:de\s+Justi[çc]a|Geral)"
 
 
 def dmy(s):
@@ -88,14 +96,12 @@ def nome_proprio(n):
     return re.sub(r"\b(De|Da|Do|Das|Dos|E)\b", lambda m: m.group(1).lower(), n)
 
 
-RE_BENEF = re.compile(
-    r"(?P<p>[A-ZÀ-Ú][A-ZÀ-Ú'’\- ]{5,}?)\s*,?\s+(?:o|a)\s+pagamento\s+de\s+(?P<q>\d+|um|uma|dois|duas|tr[êe]s|quatro|cinco)\s+di[áa]rias?"
-)
-
-
 def _qtd(q):
     q = q.lower()
-    return int(q) if q.isdigit() else NUM.get(q, 0)
+    if q[0].isdigit():
+        v = float(q.replace(",", "."))
+        return int(v) if v == int(v) else v
+    return NUM.get(q, 0)
 
 
 def corrige_qtd(qtd, unit, total):
@@ -105,15 +111,46 @@ def corrige_qtd(qtd, unit, total):
     return qtd
 
 
+def eh_membro(flat, nome, marca_membro):
+    """Promotor/Procurador de Justica: marcador de membro ou cargo logo depois do nome em alguma mencao do ato."""
+    if marca_membro:
+        return True
+    return bool(re.search(re.escape(nome) + RE_CARGO_MEMBRO, flat, re.I))
+
+
+def valores(trecho, qtd):
+    un, br, lq = RE_UNIT.search(trecho), RE_BRUTO.search(trecho), RE_LIQ.search(trecho)
+    unit = brl(un.group(1)) if un else None
+    total = brl(br.group(1)) if br else (round(unit * qtd, 2) if unit and qtd else (brl(lq.group(1)) if lq else None))
+    liquido = brl(lq.group(1)) if lq else None
+    return unit, total, liquido
+
+
+RE_EVENTO = re.compile(
+    r"(?:em virtude d[oae]s?|para participar d[oae]s?|em raz[ãa]o d[oae]s?|para)\s+(?:evento\s+)?(?P<e>.{3,160}?),?\s+(?:a ser\s+)?realizad|evento\s+(?P<e2>.{3,160}?),?\s+(?:a ser\s+)?realizad"
+)
+
+
+def evento_de(flat):
+    m = RE_EVENTO.search(resolve_de(flat)) if "pagamento" in flat else None
+    e = (m.group("e") or m.group("e2")) if m else ""
+    return re.sub(r"&[lr]dquo;|&quot;|[“”\"]", "", e).strip(" ,")
+
+
+def resolve_de(flat):
+    i = flat.find("RESOLVE")
+    return flat[i:] if i >= 0 else flat
+
+
 def extrai_diarias(flat):
     """Lista de concessoes de diarias do ato (um registro por beneficiario)."""
-    if not RE_QTD.search(flat):
+    pags = list(RE_QTD.finditer(flat))
+    if not pags:
         return []
     revoga = bool(re.search(r"REVOGAR|devolu[çc][ãa]o das di[áa]rias|ANULAR|TORNAR SEM EFEITO", flat))
     d = RE_DEST.search(flat)
     per = RE_PERIODO.search(flat)
     sa, rt, dia = RE_SAIDA.search(flat), RE_RET.search(flat), RE_DIA.search(flat)
-    u, t = RE_UNIT.search(flat), RE_TOTAL.search(flat)
     comum = {
         "destino": f"{d.group(1).strip()}/{d.group(2)}" if d else "",
         "inicio": dmy(per.group(1)) if per else (dmy(dia.group(1)) if dia else (dmy(sa.group(1)) if sa else "")),
@@ -121,25 +158,28 @@ def extrai_diarias(flat):
         "saida": dmy(sa.group(1)) if sa else "",
         "retorno": dmy(rt.group(1)) if rt else "",
         "revogacao": revoga,
+        "evento": evento_de(flat),
     }
-    benef = [(RE_TITULO_PESSOA.sub("", m.group("p")).strip(), _qtd(m.group("q")), m.start()) for m in RE_BENEF.finditer(flat)]
-    if not revoga and benef:
-        regs = []
-        for idx, (nome, qtd, pos) in enumerate(benef):
-            fim = benef[idx + 1][2] if idx + 1 < len(benef) else len(flat)
-            trecho = flat[pos:fim]
-            un = RE_UNIT.search(trecho)
-            tt = RE_TOTAL.search(trecho)
-            unit = brl(un.group(1)) if un else None
-            total = brl(tt.group(1)) if tt else (round(unit * qtd, 2) if unit and qtd else None)
-            regs.append({**comum, "pessoa": nome_proprio(nome[-80:]), "qtd": corrige_qtd(qtd, unit, total), "valor_unitario": unit, "valor_total": total})
-        return regs
+    if not revoga:
+        regs, ini = [], max(flat.find("RESOLVE"), 0)
+        for i, mq in enumerate(pags):
+            pessoas = list(RE_PESSOA.finditer(flat, ini, mq.start()))
+            fim = pags[i + 1].start() if i + 1 < len(pags) else len(flat)
+            if pessoas:
+                mp = pessoas[-1]
+                nome = mp.group("p").strip()
+                qtd = _qtd(mq.group(1))
+                unit, total, liquido = valores(flat[mq.start():fim], qtd)
+                regs.append({**comum, "pessoa": nome_proprio(nome[-80:]), "membro": eh_membro(flat, nome, mp.group("m")),
+                             "qtd": corrige_qtd(qtd, unit, total), "valor_unitario": unit, "valor_total": total, "valor_liquido": liquido})
+            ini = mq.end()
+        if regs:
+            return regs
     # revogacao/devolucao, ou texto fora do padrao: um registro so
-    mq = RE_QTD.search(flat)
-    qtd = _qtd(mq.group(1))
+    qtd = _qtd(pags[0].group(1))
     pessoa = ""
     mp = RE_CONCEDER.search(flat)
-    if mp:
+    if mp and not revoga:
         pessoa = RE_TITULO_PESSOA.sub("", mp.group("pessoa")).strip()
     elif RE_DESIGNOU.search(flat):
         pessoa = RE_DESIGNOU.search(flat).group("p").strip()
@@ -147,9 +187,10 @@ def extrai_diarias(flat):
         mp = re.search(r"\b(?:Dra?\.|DRA?\.|Servidor(?:a|\(a\))?|membr[ao])\s+([A-ZÀ-Ú][A-ZÀ-Ú'’\- ]{5,}?)(?=,|\s+[oa]\s+pagamento)", flat)
         if mp:
             pessoa = mp.group(1).strip()
-    unit = brl(u.group(1)) if u else None
-    total = brl(t.group(1)) if t else (round(unit * qtd, 2) if unit and qtd else None)
-    return [{**comum, "pessoa": nome_proprio(pessoa) if len(pessoa) < 80 else "", "qtd": corrige_qtd(qtd, unit, total), "valor_unitario": unit, "valor_total": total}]
+    pessoa = pessoa if len(pessoa) < 80 else ""
+    unit, total, liquido = valores(flat, qtd)
+    return [{**comum, "pessoa": nome_proprio(pessoa), "membro": bool(pessoa) and eh_membro(flat, pessoa, None),
+             "qtd": corrige_qtd(qtd, unit, total), "valor_unitario": unit, "valor_total": total, "valor_liquido": liquido}]
 
 
 RE_LIC_TOPO = r"licita|contrata[cç]ao direta|contrato n|registro de precos|pregao|adjudica|homologa|termo aditivo|concorrencia"
@@ -191,6 +232,29 @@ def extrai_licitacao(texto, flat):
         "valor": brl(valor.group(1)) if valor else None,
     }
 
+RE_DESIG_DESTINO = re.compile(
+    r"DESIGNAR\b.{0,600}?\bpara,?\s*(?:sem preju[íi]zo (?:de suas|das suas) atribui[çc][õo]es,?\s*)?(?P<d>.+?)(?=,\s*(?:a partir|no dia|nos dias|no per[íi]odo|em face|com [ôo]nus|sem [ôo]nus|funcionando|pelo per[íi]odo|at[ée] |enquanto|durante|bem como)|\.\s*Registre|$)",
+    re.S,
+)
+RE_REVOGADA = re.compile(r"(?:Portaria|PORTARIA)s?\s*n[º°o.]*\s*(\d[\d./]*(?:/[A-Z]+)?)")
+
+
+def designacao_grupo(flat):
+    """Destino da designacao quando e um grupo de atuacao/orgao (nucleo, CAO, GAECO, comissao...); senao None."""
+    m = RE_DESIG_DESTINO.search(flat[flat.find("RESOLVE"):] if "RESOLVE" in flat else flat)
+    if not m:
+        return None
+    dest = re.sub(r"\s+", " ", m.group("d")).strip(" ,.")[:300]
+    R = REGRAS["designacoes"]
+    if re.search(R["excluir_destino"], dest, re.I) or not re.search(R["destino"], dest):
+        return None
+    return dest
+
+
+def pessoas_designadas(flat):
+    m = re.search(r"DESIGNAR\s+(?:(?:O\(A\)|OS|AS|O|A|o\(a\)|os|as|o|a)\s+)?(?:Dr\(a\)\.|Dra?\.)?\s*(?:(?:PROMOTOR|PROCURADOR)(?:ES|AS|A)?(?:\(A\))? DE JUSTI[ÇC]A|(?:Promotor|Procurador)(?:es|as|a)?(?:\(a\))? de Justi[çc]a|[Ss]ervidor(?:es|as|a|\(a\))?)?\s*(.+?)(?:,\s*(?:titular|Promotor|Procurador|matr|lotad|Assessor|T[ée]cnic|Analista)|,?\s+para\b)", flat)
+    return nome_proprio(re.sub(r"\s+", " ", m.group(1)).strip())[:300] if m else ""
+
 
 def classifica(ato):
     """Acrescenta metadados e a lista de abas (`abas`) a que o ato pertence."""
@@ -211,12 +275,38 @@ def classifica(ato):
 
     di = extrai_diarias(flat)
     if di:
+        extras = {letras(n) for n in REGRAS["diarias"]["incluir_servidores"]}
+        pgj = {letras(n) for n in REGRAS["pgj"]["nomes"]}
+        esporte = bool(re.search(REGRAS["esportes"]["termos"], resolve_de(flat), re.I))
+        for d in di:
+            d["pgj"] = letras(d["pessoa"]) in pgj
+            d["na_aba"] = d["membro"] or letras(d["pessoa"]) in extras
         ato["diarias"] = di
-        abas.append("diarias")
+        if any(d["na_aba"] for d in di):
+            abas.append("diarias")
+        if any(d["pgj"] for d in di):
+            abas.append("diarias_pgj")
+        if esporte:
+            abas.append("diarias_esporte")
 
-    if tem(lt, "caucaia") and any(re.search(p, flat, re.I) for p in REGRAS["caucaia"]["acao"]):
+    grupo = letras(ato.get("grupo", ""))
+    da_sege = tem(grupo, REGRAS["caucaia"]["grupo"]) and tl.startswith(REGRAS["caucaia"]["tipo"])
+    if da_sege and tem(lt, "caucaia") and any(re.search(p, flat, re.I) for p in REGRAS["caucaia"]["acao"]):
         abas.append("caucaia")
         ato["regional_caucaia"] = tem(lt, "regional de caucaia")
+
+    resolve = flat[flat.find("RESOLVE"):] if "RESOLVE" in flat else flat
+    if tem(grupo, REGRAS["revogacoes"]["grupo"]) and tl.startswith("portaria") and re.search(r"^RESOLVE,?\s*(?:" + REGRAS["revogacoes"]["acao"] + ")", resolve, re.I):
+        abas.append("revogacoes")
+        alvo = RE_REVOGADA.search(resolve)
+        ato["revogada"] = alvo.group(1).rstrip(".") if alvo else ""
+        ato["revogacao_tipo"] = "Torna sem efeito" if re.search(r"SEM EFEITO|INSUBSISTENTE", resolve[:60], re.I) else ("Revoga parcialmente" if re.search(r"parcialmente", resolve[:60], re.I) else "Revoga")
+
+    if any(tem(grupo, g) for g in REGRAS["designacoes"]["grupos"]) and re.search(r"^RESOLVE,?\s*DESIGNAR", resolve, re.I):
+        dest = designacao_grupo(flat)
+        if dest:
+            abas.append("designacoes")
+            ato["designacao"] = {"destino": dest, "pessoas": pessoas_designadas(resolve)}
 
     if (
         tem(letras(ato.get("grupo", "")), "colegio de procuradores")

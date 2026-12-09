@@ -91,8 +91,12 @@ const BASE = "https://consultaexternadoe.mpce.mp.br";
 const ABAS = [
   ["lara","Lara Dourado Mapurunga","Todas as publicações em que consta o nome de Lara Dourado Mapurunga Pereira."],
   ["normativos","Atos normativos","Atos normativos, resoluções, instruções normativas, provimentos, regulamentos, regimentos, súmulas e orientações publicados."],
-  ["diarias","Diárias","Concessões de diárias: quem recebeu, quantas, para onde e em que data."],
-  ["caucaia","Respondências – Caucaia","Designações, respondências e substituições que envolvem a Regional de Caucaia / Promotorias de Caucaia."],
+  ["diarias","Diárias","Diárias concedidas a Procuradores e Promotores de Justiça (e às servidoras incluídas em config/regras.json): quem recebeu, quantas, para onde, por qual portaria."],
+  ["diarias_pgj","Diárias do PGJ","Diárias concedidas ao Procurador-Geral de Justiça."],
+  ["diarias_esporte","Diárias – eventos esportivos","Diárias ligadas a eventos esportivos (jogos, campeonatos, operações em estádios), de membros e servidores."],
+  ["caucaia","Respondências – Caucaia","Portarias da Secretaria-Geral com designações, respondências e substituições que envolvem Caucaia / Regional de Caucaia."],
+  ["revogacoes","Revogações – SEGE","Portarias da Secretaria-Geral que revogam ou tornam sem efeito portarias anteriores."],
+  ["designacoes","Designações para grupos e órgãos","Designações da Secretaria-Geral e da PGJ para grupos de atuação, núcleos, centros de apoio, comissões, conselhos e demais órgãos (GAECO, GAESF, NUAVV, DECON etc.)."],
   ["colegio","Colégio de Procuradores","Publicações do Colégio de Procuradores de Justiça (atos, resoluções, pautas, editais, extratos)."],
   ["licitacoes","Licitações","Contratações autorizadas e extratos publicados (dispensa, inexigibilidade, pregão, contratos, homologações). Ordene por data, valor, modalidade ou contratado."],
   ["editais","Editais de remoção e promoção","Editais de remoção e de promoção. Abertos = inscrições abertas (mantêm o selo até você conferir o prazo no edital)."],
@@ -104,7 +108,7 @@ const esc = s => (s||"").replace(/[&<>]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;"
 const brl = v => v==null ? "" : v.toLocaleString("pt-BR",{style:"currency",currency:"BRL"});
 const link = a => `${BASE}/download?data=${a.data}&edicao=${a.edicao_id}`;
 const lista = ab => (D.abas[ab]||[]).map(k=>D.atos[k]);
-const estado = {aba: location.hash.slice(1) || "lara", q:"", de:"", ate:"", extra:{}, ordem:{}};
+const estado = {aba: ABAS.some(a=>a[0]===location.hash.slice(1)) ? location.hash.slice(1) : "lara", q:"", de:"", ate:"", extra:{}, ordem:{}};
 
 $("#sub").textContent = D.edicoes && D.edicoes.total
   ? `${D.edicoes.total} edições (${fmt(D.edicoes.primeira)} a ${fmt(D.edicoes.ultima)}) · atualizado em ${D.gerado_em}`
@@ -121,7 +125,7 @@ function filtra(itens){
   return itens.filter(a=>{
     if (estado.de && a.data < estado.de) return false;
     if (estado.ate && a.data > estado.ate) return false;
-    if (q && !norm(a.titulo+" "+a.tipo+" "+a.texto+" "+(a.diarias?a.diarias.map(d=>d.pessoa+" "+d.destino).join(" "):"")).includes(q)) return false;
+    if (q && !norm(a.titulo+" "+a.tipo+" "+a.texto+" "+(a.diarias?a.diarias.map(d=>d.pessoa+" "+d.destino+" "+(d.evento||"")).join(" "):"")+" "+(a.designacao?a.designacao.pessoas+" "+a.designacao.destino:"")).includes(q)) return false;
     return true;
   });
 }
@@ -149,6 +153,7 @@ function card(a){
   const tags = [];
   if (estado.aba==="editais") tags.push(`<span class="tag ${a.edital_aberto?"ok":""}">${a.edital_tipo}${a.edital_aberto?" · aberto":""}</span>`);
   if (estado.aba==="caucaia" && a.regional_caucaia) tags.push(`<span class="tag">Regional de Caucaia</span>`);
+  if (estado.aba==="revogacoes") tags.push(`<span class="tag">${esc(a.revogacao_tipo)}${a.revogada?" · Portaria nº "+esc(a.revogada.replace(/\/$/,"")):""}</span>`);
   return `<article class="item"><h3>${esc(a.titulo)}</h3>
   <div class="meta"><span>Edição ${fmt(a.data)} (nº ${a.edicao})</span>${a.data_ato&&a.data_ato!==a.data?`<span>Ato de ${fmt(a.data_ato)}</span>`:""}<span>${esc((a.grupo||"").replace(/^ATOS? (DA|DO) /i,"").toLowerCase().replace(/^./,c=>c.toUpperCase()))}</span>${tags.join("")}<a href="${link(a)}" target="_blank" rel="noopener">PDF da edição</a></div>
   ${textoBloco(a)}</article>`;
@@ -170,12 +175,15 @@ function render(manterFoco){
   nav();
   const [id,,desc] = ABAS.find(a=>a[0]===estado.aba) || ABAS[0];
   const p = $("#painel");
-  if (id==="diarias") return renderDiarias(p,desc,manterFoco);
+  if (id.startsWith("diarias")) return renderDiarias(p,desc,manterFoco,id);
+  if (id==="designacoes") return renderDesignacoes(p,desc,manterFoco);
   if (id==="licitacoes") return renderLicitacoes(p,desc,manterFoco);
   let extra="";
   if (id==="editais") extra=`<label class="chk"><input type="checkbox" id="so-abertos" ${estado.extra.abertos?"checked":""}> só abertos</label>`;
   if (id==="caucaia") extra=`<label class="chk"><input type="checkbox" id="so-regional" ${estado.extra.regional?"checked":""}> só “Regional de Caucaia”</label>`;
+  if (id==="revogacoes") extra=`<select id="rtipo" aria-label="Tipo"><option value="">Todos os tipos</option>${["Torna sem efeito","Revoga","Revoga parcialmente"].map(t=>`<option ${t===estado.extra.rtipo?"selected":""}>${t}</option>`).join("")}</select>`;
   let itens = filtra(lista(id));
+  if (id==="revogacoes" && estado.extra.rtipo) itens = itens.filter(a=>a.revogacao_tipo===estado.extra.rtipo);
   if (id==="editais" && estado.extra.abertos) itens = itens.filter(a=>a.edital_aberto);
   if (id==="caucaia" && estado.extra.regional) itens = itens.filter(a=>a.regional_caucaia);
   p.innerHTML = `<p class="desc">${desc}</p>${barra(extra)}<p class="cont">${itens.length} resultado(s)</p>` +
@@ -183,6 +191,7 @@ function render(manterFoco){
     (itens.length>300?`<p class="cont">Mostrando os 300 mais recentes; refine a busca.</p>`:"");
   ligaBarra();
   const sa=$("#so-abertos"); if(sa) sa.onchange=e=>{estado.extra.abertos=e.target.checked;render();};
+  const rt=$("#rtipo"); if(rt) rt.onchange=e=>{estado.extra.rtipo=e.target.value;render();};
   const sr=$("#so-regional"); if(sr) sr.onchange=e=>{estado.extra.regional=e.target.checked;render();};
   if (manterFoco){const q=$("#q");q.focus();q.setSelectionRange(q.value.length,q.value.length);}
 }
@@ -211,39 +220,54 @@ function renderLicitacoes(p,desc,manterFoco){
   if (manterFoco){const q=$("#q");q.focus();q.setSelectionRange(q.value.length,q.value.length);}
 }
 
-function renderDiarias(p,desc,manterFoco){
-  const modo = estado.extra.modo || "resumo";
-  const atos = filtra(lista("diarias"));
-  const itens = atos.flatMap(a=>a.diarias.map(d=>({a,d})));
+const num = a => (a.numero||"").replace(/\/(SERH|SEGEP|SEGE)$/i,"") || a.titulo;
+const FILTRO_DIARIAS = {diarias:d=>d.na_aba, diarias_pgj:d=>d.pgj, diarias_esporte:()=>true};
+
+function renderDiarias(p,desc,manterFoco,id){
+  const modo = estado.extra.modo || (id==="diarias" ? "resumo" : "lista");
+  const atos = filtra(lista(id));
+  const itens = atos.flatMap(a=>a.diarias.filter(FILTRO_DIARIAS[id]).map(d=>({a,d})));
   const validos = itens.filter(x=>!x.d.revogacao);
   const porPessoa = {};
   for (const {a,d} of validos){
     const k=d.pessoa||"(não identificado)";
-    const r = porPessoa[k] ||= {pessoa:k,diarias:0,atos:0,valor:0,destinos:new Set(),ultima:""};
+    const r = porPessoa[k] ||= {pessoa:k,diarias:0,atos:0,valor:0,destinos:new Set(),portarias:[],ultima:""};
     r.diarias+=d.qtd; r.atos++; r.valor+=(d.valor_total||0);
     if (d.destino) r.destinos.add(d.destino);
+    r.portarias.push(a);
     if ((d.inicio||a.data)>r.ultima) r.ultima=d.inicio||a.data;
   }
   const resumo = Object.values(porPessoa);
-  const o = estado.ordem.diarias || ["diarias",-1];
+  const o = estado.ordem[id] || ["diarias",-1];
   resumo.sort((x,y)=>{const a=x[o[0]],b=y[o[0]];return (typeof a==="string"?a.localeCompare(b):a-b)*o[1];});
+  const n = v => (+v).toLocaleString("pt-BR");
   const tot = validos.reduce((s,x)=>s+x.d.qtd,0);
   const seg = `<span class="seg"><button data-m="resumo" aria-pressed="${modo==="resumo"}">Por pessoa</button><button data-m="lista" aria-pressed="${modo==="lista"}">Lançamentos</button></span>`;
+  const portLink = a => `<a href="${link(a)}" target="_blank" rel="noopener">nº ${esc(num(a))}</a>`;
   let corpo;
   if (modo==="resumo"){
     corpo = `<div class="tabwrap"><table class="cards"><thead><tr>
-      <th data-o="pessoa">Pessoa</th><th class="num" data-o="diarias">Diárias</th><th class="num" data-o="atos">Portarias</th><th>Destinos</th><th data-o="ultima">Última viagem</th><th class="num" data-o="valor">Valor</th></tr></thead><tbody>` +
-      resumo.map(r=>`<tr><td data-label="Pessoa"><b>${esc(r.pessoa)}</b></td><td class="num" data-label="Diárias"><span>${r.diarias}</span></td><td class="num" data-label="Portarias"><span>${r.atos}</span></td><td data-label="Destinos"><span>${esc([...r.destinos].join("; "))}</span></td><td data-label="Última viagem"><span>${fmt(r.ultima)}</span></td><td class="num" data-label="Valor"><span>${r.valor?brl(r.valor):""}</span></td></tr>`).join("") +
+      <th data-o="pessoa">Pessoa</th><th class="num" data-o="diarias">Diárias</th><th data-o="atos">Portarias concessivas</th><th>Destinos</th><th data-o="ultima">Última viagem</th><th class="num" data-o="valor">Valor</th></tr></thead><tbody>` +
+      resumo.map(r=>`<tr><td data-label="Pessoa"><b>${esc(r.pessoa)}</b></td><td class="num" data-label="Diárias"><span>${n(r.diarias)}</span></td><td data-label="Portarias"><span>${r.atos}: ${r.portarias.map(portLink).join(", ")}</span></td><td data-label="Destinos"><span>${esc([...r.destinos].join("; "))}</span></td><td data-label="Última viagem"><span>${fmt(r.ultima)}</span></td><td class="num" data-label="Valor"><span>${r.valor?brl(r.valor):""}</span></td></tr>`).join("") +
       `</tbody></table></div>`;
   } else {
-    corpo = `<div class="tabwrap"><table class="cards"><thead><tr><th>Pessoa</th><th class="num">Diárias</th><th>Destino</th><th>Data</th><th class="num">Valor</th><th>Ato</th></tr></thead><tbody>` +
-      itens.slice(0,1500).map(({a,d})=>`<tr><td data-label="Pessoa"><span><b>${esc(d.pessoa||"(não identificado)")}</b>${d.revogacao?` <span class="tag">revogação/devolução</span>`:""}</span></td><td class="num" data-label="Diárias"><span>${d.qtd}</span></td><td data-label="Destino"><span>${esc(d.destino)}</span></td><td data-label="Data"><span>${fmt(d.inicio)}${d.fim&&d.fim!==d.inicio?" a "+fmt(d.fim):""}</span></td><td class="num" data-label="Valor"><span>${d.valor_total?brl(d.valor_total):""}</span></td><td data-label="Ato"><span><a href="${link(a)}" target="_blank" rel="noopener">${esc(a.numero||a.titulo)}</a><br><small>${fmt(a.data)}</small>${textoBloco(a)}</span></td></tr>`).join("") +
+    corpo = `<div class="tabwrap"><table class="cards"><thead><tr><th class="num">#</th><th>Portaria</th><th>Pessoa</th><th class="num">Diárias</th><th>Destino e motivo</th><th>Data</th><th class="num">Valor</th></tr></thead><tbody>` +
+      itens.slice(0,1500).map(({a,d},i)=>`<tr><td class="num" data-label="#"><span>${i+1}</span></td><td data-label="Portaria"><span>${portLink(a)}<br><small>publicada em ${fmt(a.data)}</small>${textoBloco(a)}</span></td><td data-label="Pessoa"><span><b>${esc(d.pessoa||"(não identificado)")}</b>${d.revogacao?` <span class="tag">revogação/devolução</span>`:""}</span></td><td class="num" data-label="Diárias"><span>${n(d.qtd)}</span></td><td data-label="Destino"><span>${esc(d.destino)}${d.evento?`<br><small>${esc(d.evento)}</small>`:""}</span></td><td data-label="Data"><span>${fmt(d.inicio)}${d.fim&&d.fim!==d.inicio?" a "+fmt(d.fim):""}</span></td><td class="num" data-label="Valor"><span>${d.valor_total?brl(d.valor_total):""}</span></td></tr>`).join("") +
       `</tbody></table></div>`;
   }
-  p.innerHTML = `<p class="desc">${desc}</p>${barra(seg)}<p class="cont">${validos.length} concessões, ${tot} diárias, ${resumo.length} pessoas${itens.length>validos.length?` (${itens.length-validos.length} revogações/devoluções fora da soma)`:""}</p>${corpo}`;
+  p.innerHTML = `<p class="desc">${desc}</p>${barra(seg)}<p class="cont">${validos.length} concessões, ${n(tot)} diárias, ${resumo.length} pessoa(s)${itens.length>validos.length?` (${itens.length-validos.length} revogações/devoluções fora da soma)`:""}</p>${itens.length?corpo:`<p class="vazio">Nada encontrado.</p>`}`;
   ligaBarra();
   p.querySelectorAll(".seg button").forEach(b=>b.onclick=()=>{estado.extra.modo=b.dataset.m;render();});
-  p.querySelectorAll("th[data-o]").forEach(th=>th.onclick=()=>{const k=th.dataset.o;const c=estado.ordem.diarias||["diarias",-1];estado.ordem.diarias=[k,c[0]===k?-c[1]:(k==="pessoa"?1:-1)];render();});
+  p.querySelectorAll("th[data-o]").forEach(th=>th.onclick=()=>{const k=th.dataset.o;const c=estado.ordem[id]||["diarias",-1];estado.ordem[id]=[k,c[0]===k?-c[1]:(k==="pessoa"?1:-1)];render();});
+  if (manterFoco){const q=$("#q");q.focus();q.setSelectionRange(q.value.length,q.value.length);}
+}
+
+function renderDesignacoes(p,desc,manterFoco){
+  const itens = filtra(lista("designacoes"));
+  p.innerHTML = `<p class="desc">${desc}</p>${barra()}<p class="cont">${itens.length} designação(ões)</p>` + (itens.length ? `<div class="tabwrap"><table class="cards"><thead><tr><th>Data</th><th>Designado(s)</th><th>Grupo / órgão</th><th>Portaria</th></tr></thead><tbody>` +
+    itens.slice(0,1500).map(a=>`<tr><td data-label="Data"><span>${fmt(a.data)}</span></td><td data-label="Designado(s)"><span><b>${esc(a.designacao.pessoas)}</b></span></td><td data-label="Grupo / órgão"><span>${destaca(a.designacao.destino)}</span></td><td data-label="Portaria"><span><a href="${link(a)}" target="_blank" rel="noopener">nº ${esc(num(a))}</a>${textoBloco(a)}</span></td></tr>`).join("") +
+    `</tbody></table></div>` : `<p class="vazio">Nada encontrado.</p>`);
+  ligaBarra();
   if (manterFoco){const q=$("#q");q.focus();q.setSelectionRange(q.value.length,q.value.length);}
 }
 render();

@@ -26,7 +26,7 @@ def texto_colunas(pdf_path):
 def segmenta(texto):
     """Devolve lista de dicts {ato_id, grupo, texto}. Grupo = ultimo cabecalho 'ATOS DA/DO ...'."""
     linhas = [l.strip() for l in texto.splitlines()]
-    atos, grupo, atual, buf, cab = [], "", None, [], []
+    atos, grupo, grupo_ato, atual, buf = [], "", "", None, []
     for l in linhas:
         if not l:
             continue
@@ -42,9 +42,6 @@ def segmenta(texto):
             atual, buf = None, []
             continue
         if atual is None:
-            cab.append(l)
-            if RE_GRUPO.match(l) or (cab[-2:-1] and RE_GRUPO.match(cab[-2]) and l.isupper()):
-                pass
             # cabecalho de grupo pode quebrar em 2 linhas
             if RE_GRUPO.match(l):
                 grupo = l
@@ -52,4 +49,6 @@ def segmenta(texto):
                 grupo = grupo + " " + l
             continue
         buf.append(l)
+    if atual is not None and buf:  # ultimo ato da edicao sem marcador de fim
+        atos.append({"ato_id": atual, "grupo": grupo_ato, "texto": "\n".join(buf)})
     return atos

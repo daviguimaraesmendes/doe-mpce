@@ -1,14 +1,76 @@
 {
-  "lara": {"nomes": ["Lara Dourado Mapurunga Pereira", "Lara Dourado Mapurunga"]},
-  "normativos": {
-    "tipos": ["ato normativo", "resolução", "resolucao", "instrução normativa", "instrucao normativa", "provimento", "regulamento", "regimento", "súmula", "sumula", "orientação", "orientacao"],
-    "no_titulo": ["ato normativo"]
+  "lara": {
+    "nomes": [
+      "Lara Dourado Mapurunga Pereira",
+      "Lara Dourado Mapurunga"
+    ]
   },
-  "caucaia": {"acao": ["respond", "designa", "represent", "substitui", "acumul", "auxili", "remoç", "lotad"]},
-  "colegio": {"no_titulo": ["colegio de procuradores"]},
+  "normativos": {
+    "tipos": [
+      "ato normativo",
+      "resolução",
+      "resolucao",
+      "instrução normativa",
+      "instrucao normativa",
+      "provimento",
+      "regulamento",
+      "regimento",
+      "súmula",
+      "sumula",
+      "orientação",
+      "orientacao"
+    ],
+    "no_titulo": [
+      "ato normativo"
+    ]
+  },
+  "caucaia": {
+    "acao": [
+      "respond",
+      "designa",
+      "represent",
+      "substitui",
+      "acumul",
+      "auxili",
+      "remoç",
+      "lotad"
+    ],
+    "grupo": "secretaria geral",
+    "tipo": "portaria"
+  },
+  "colegio": {
+    "no_titulo": [
+      "colegio de procuradores"
+    ]
+  },
   "editais": {
     "assunto": "\\b(remocao|promocao)\\b",
     "excluir": "arquivamento|cientifica|notificacao|notificar|inquerito|procedimento|noticia de fato|pic\\b",
     "abertura": "abertura|abre-se|inscric|fica aberto|ficam abertas|periodo de inscri"
+  },
+  "revogacoes": {
+    "grupo": "secretaria geral",
+    "acao": "REVOGAR|TORNAR SEM EFEITO|TORNAR INSUBSISTENTE|ANULAR"
+  },
+  "designacoes": {
+    "grupos": [
+      "secretaria geral",
+      "procuradoria geral de justica"
+    ],
+    "destino": "N[úu]cleo|NÚCLEO|Grupo|GRUPO|Centro de Apoio|CENTRO DE APOIO|\\bCAO[A-Z]*\\b|Coordena|COORDENA|Comiss[ãa]o|COMISS[ÃA]O|Comit[êe]|COMIT[ÊE]|Assessoria|ASSESSORIA|Gabinete|GABINETE|For[çc]a[- ]Tarefa|Conselho|CONSELHO|Escola Superior|Ouvidoria|Corregedoria|Secretaria|SECRETARIA|Observat[óo]rio|Programa|Projeto|Procon|DECON|\\b[A-Z]{4,8}\\b",
+    "excluir_destino": "(?:Promotoria|Procuradoria) de Justi[çc]a|J[úu]ri|plant[ãa]o|Processo n|Processos n|Inqu[ée]rito|audi[êe]ncia|Zona Eleitoral|elei[çc]|A[çc][ãa]o (?:Penal|Civil)|Processo|Sess[ãa]o"
+  },
+  "diarias": {
+    "incluir_servidores": [
+      "Alane Gonçalves Pinto"
+    ]
+  },
+  "pgj": {
+    "nomes": [
+      "Herbet Gonçalves Santos"
+    ]
+  },
+  "esportes": {
+    "termos": "esport|desport|torcedor|NUDETOR|futebol|est[áa]dio|Castel[ãa]o|Arena |partida|jogos? |campeonato|copa do (?:brasil|nordeste|mundo)|copa am[ée]rica|libertadores|sul-americana|s[ée]rie [abcd]\\b|cl[áa]ssico|torneio|olimp[íi]ada|maratona|corrida de rua|competi[çc][ãa]o esportiva|(?-i:\\b[A-ZÀ-Ú]{3,}(?:/[A-Z]{2})?\\s+[Xx]\\s+[A-ZÀ-Ú]{3,})"
   }
 }

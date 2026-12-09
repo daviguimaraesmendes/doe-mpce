@@ -4,7 +4,8 @@ from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
 RAIZ = Path(__file__).parent.parent
-ABAS = ["lara", "normativos", "diarias", "caucaia", "colegio", "editais", "licitacoes"]
+ABAS = ["lara", "normativos", "diarias", "diarias_pgj", "diarias_esporte", "caucaia", "revogacoes", "designacoes", "colegio", "editais", "licitacoes"]
+SO_DIARIAS = {"diarias", "diarias_pgj", "diarias_esporte"}
 
 
 def main():
@@ -16,11 +17,12 @@ def main():
                 continue
             atos[k] = a
             for ab in a["abas"]:
-                abas[ab].append(k)
+                if ab in abas:
+                    abas[ab].append(k)
     # atos so de diarias (a maioria) vao com texto resumido; o completo carrega sob demanda (docs/textos/<edicao>.js)
     textos = {}
     for k, a in atos.items():
-        if a["abas"] == ["diarias"] and len(a["texto"]) > 450:
+        if a["abas"] and set(a["abas"]) <= SO_DIARIAS and len(a["texto"]) > 450:
             textos.setdefault(a["edicao_id"], {})[a["ato_id"]] = a["texto"]
             a["texto_completo"] = a["texto"]
     pasta = RAIZ / "docs" / "textos"
