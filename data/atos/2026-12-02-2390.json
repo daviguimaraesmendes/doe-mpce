@@ -1,57 +1,230 @@
 [
  {
-  "ato_id": "278002",
-  "grupo": "ATOS DA SECRETARIA DE GESTÃO DE PESSOAS",
-  "texto": "Portaria Nº 9610/2026/SERH\nFortaleza, 17 de novembro de 2026\nSecretaria de Gestão de Pessoas\nPortaria nº 9610/2026\nO PROCURADOR-GERAL DE JUSTIÇA DO ESTADO DO\nCEARÁ, ou seu substituto legal na forma da Lei Complementar\nn° 72/2008 (Lei Orgânica e Estatuto do Ministério Público do\nEstado do Ceará), bem como a autoridade com poderes\ndelegados, abaixo subscrito, no uso de suas atribuições legais;\nCONSIDERANDO o  teor do Processo de Gestão\nAdministrativa n° 31.00165410/2026-44.\nRESOLVE CONCEDER ao Servidor FRANCISCO\nWALDERLEI DA SILVA MAIA, Assessor Jurídico  I,\nmatrícula funcional n° 21802115, lotado na 2ª Promotoria de\nJustiça de Maracanaú, o pagamento de 01 diária, no valor\nunitário de R$ 415,00, descontando o Auxilio Alimentação de\nR$ 77,23 do total de diárias, totalizando o montante individual\nde R$ 337,77, em virtude do evento Fiscalização Consumerista,\nrealizado em Aquiraz/CE, no dia 17/11/2026, devendo a\ndespesa correr por conta de verba própria da Procuradoria-\nGeral de Justiça.\nRegistre-se. Publique-se. Cumpra-se.\nFortaleza, aos 02 de Dezembro de 2026.\nFrancisco Diassis Alves Leitão\nSubprocurador-Geral de Justiça de Administração",
-  "titulo": "Portaria Nº 9610/2026/SERH",
-  "tipo": "Portaria",
-  "numero": "9610/2026/SERH",
-  "data_ato": "2026-11-17",
-  "diarias": [
-   {
-    "destino": "Aquiraz/CE",
-    "inicio": "2026-11-17",
-    "fim": "2026-11-17",
-    "saida": "",
-    "retorno": "",
-    "revogacao": false,
-    "pessoa": "Francisco Walderlei da Silva Maia",
-    "qtd": 1,
-    "valor_unitario": 415.0,
-    "valor_total": 337.77
-   }
-  ],
+  "ato_id": "278192",
+  "grupo": "ATOS DA PROCURADORIA GERAL DE JUSTIÇA",
+  "texto": "Extrato\nFortaleza, 2 de dezembro de 2026\nEXTRATO 3º ADITIVO AO CONTRATO Nº 102/2024/PGJ,\nCELEBRADO ENTRE O MINISTÉRIO PÚBLICO DO\nESTADO DO CEARÁ, POR MEIO DA PROCURADORIA-\nGERAL DE JUSTIÇA, E A EMPRESA N MAYARA DO\nCARMO DE OLIVEIRA - ME.\nO MINISTÉRIO PÚBLICO DO ESTADO DO CEARÁ, por\nmeio da PROCURADORIA-GERAL DE JUSTIÇA, com sede\nna Av. General Afonso Albuquerque Lima, 130, Cambeba,\nFortaleza/CE, CEP 60822-325, inscrita no CNPJ nº\n06.928.790/0001-56, neste ato representado pelo Procurador-\nGeral de Justiça, Herbet Gonçalves Santos, brasileiro, casado,\nresidente e domiciliado nesta capital, e a empresa N MAYARA\nDO CARMO DE OLIVEIRA   - ME, CNPJ  N.º\n19.295.403/0001-33, situada na Rua Jose Matias dos Santos, n°\n244-A – Prefeito José Walter, CEP: 60751500, Fortaleza/CE,\nrepresentada neste ato por Najara Mayara do Carmo de\nOliveira, brasileira, empresária, casada, qualificada nos autos,\nresolvem firmar o presente aditamento ao contrato em epígrafe,\nconforme os autos do PGA nº 09.2026.00019560-6, de acordo\ncom as seguintes cláusulas e condições:\nCLÁUSULA PRIMEIRA – DA FUNDAMENTAÇÃO\n1.1. A presente alteração está amparada no art. 107 da Lei nº\n14.133/2021, bem como na cláusula sétima do contrato em\nepígrafe.\nCLÁUSULA SEGUNDA – DA RENOVAÇÃO DO PRAZO\nDE VIGÊNCIA\n2.1. O presente aditivo tem por objeto renovar o prazo de\nvigência contratual por mais 12 (doze) meses, a contar de\n02/12/2026.\nCLÁUSULA TERCEIRA – DA JUSTIFICATIVA\n3.1 O contrato em epígrafe vem sendo executado de forma\nadequada e atende a uma necessidade contínua e indispensável\npara o funcionamento das atividades do órgão. Tais materiais\nsão essenciais para garantir condições mínimas de higiene,\nconservação e segurança dos ambientes institucionais, não\nsendo possível a interrupção do fornecimento. Diante disso,\njustifica-se a renovação do contrato por mais 12 (doze) meses,\nmantendo-se as condições vigentes.\nCLÁUSULA QUARTA – DA DOTAÇÃO ORÇAMENTÁRIA\n4.1. O objeto deste termo aditivo será pago por conta da\nseguinte dotação orçamentária:\nP     G         J                                                  -\n15000000.001.01.03.091.515.20154.0.1.5.00.9.100000.3.3.90.\n30.15.2.1.0000.\nF    R   M   M     P                                   -\n15200005.005.01.03.122.421.20157.1.1.7.59.1.200070.3.3.90.3\n0.15.2.1.0000.\nCLÁUSULA QUINTA – CONDIÇÕES GERAIS\n5.1. Permanecem em pleno vigor todas as demais cláusulas e\ncondições do contrato ora aditado, e, por estarem assim justos e\ncontratados, assinam o presente instrumento.\nFortaleza, 02 de dezembro de 2026.\nHERBET GONÇALVES SANTOS\nPROCURADOR-GERAL DE JUSTIÇA\nPROCURADORIA-GERAL DE JUSTIÇA DO ESTADO DO\nCEARÁ\n(CONTRATANTE)\nN MAYARA DO CARMO DE OLIVEIRA - ME\n(CONTRATADA)",
+  "titulo": "Extrato",
+  "tipo": "Extrato",
+  "numero": "",
+  "data_ato": "2026-12-02",
+  "licitacao": {
+   "modalidade": "Aditivo",
+   "pga": "",
+   "interessado": "",
+   "objeto": "renovar o prazo de vigência contratual por mais 12 (doze) meses, a contar de 02/12/2026. CLÁUSULA TERCEIRA – DA JUSTIFICATIVA 3.1 O contrato em epígrafe vem sendo executado de forma adequada e atende a uma necessidade contínua e indispensável para o funcionamento das atividades do órgão. Tais materiais são essenciais para garantir condições mínimas de higiene, conservação e segurança dos ambientes",
+   "contratado": "N MAYARA DO CARMO DE OLIVEIRA - ME",
+   "fundamento": "",
+   "valor": null
+  },
   "abas": [
-   "diarias"
+   "licitacoes"
   ],
   "data": "2026-12-02",
   "edicao": 2390,
   "edicao_id": 2803
  },
  {
-  "ato_id": "278015",
-  "grupo": "ATOS DA SECRETARIA DE GESTÃO DE PESSOAS",
-  "texto": "Portaria Nº 9615/2026/SERH\nFortaleza, 18 de novembro de 2026\nSecretaria de Gestão de Pessoas\nPortaria nº 9615/2026\nO PROCURADOR-GERAL DE JUSTIÇA DO ESTADO DO\nCEARÁ, ou seu substituto legal na forma da Lei Complementar\nn° 72/2008 (Lei Orgânica e Estatuto do Ministério Público do\nEstado do Ceará), bem como a autoridade com poderes\ndelegados, abaixo subscrito, no uso de suas atribuições legais;\nCONSIDERANDO o  teor do Processo de Gestão\nAdministrativa n° 31.00165562/2026-14.\nRESOLVE CONCEDER ao Servidor RARISON MARIANO\nDA SILVA MUNIZ, Técnico Ministerial, matrícula funcional\nn° 21834319, lotado na 10ª Promotoria de Justiça de\nMaracanaú, o pagamento de 02 diárias, cada uma no valor\nunitário de R$ 415,00, totalizando R$ 830,00, descontando o\nAuxilio Alimentação de R$ 154,47 do total de diárias,\ntotalizando o montante individual de R$ 675,53, em virtude do\nevento Fiscalização da Unidade Descentralizada do DECON-\nMaracanaú, realizado em Pacajus/CE, no dia 18/11/2026, com\nsaída no dia 18/11/2026 e retorno no dia 19/11/2026, devendo a\ndespesa correr por conta de verba própria da Procuradoria-\nGeral de Justiça.\nRegistre-se. Publique-se. Cumpra-se.\nFortaleza, aos 02 de Dezembro de 2026.\nFrancisco Diassis Alves Leitão\nSubprocurador-Geral de Justiça de Administração",
-  "titulo": "Portaria Nº 9615/2026/SERH",
-  "tipo": "Portaria",
-  "numero": "9615/2026/SERH",
-  "data_ato": "2026-11-18",
-  "diarias": [
-   {
-    "destino": "Pacajus/CE",
-    "inicio": "2026-11-18",
-    "fim": "2026-11-18",
-    "saida": "2026-11-18",
-    "retorno": "2026-11-19",
-    "revogacao": false,
-    "pessoa": "Rarison Mariano da Silva Muniz",
-    "qtd": 2,
-    "valor_unitario": 415.0,
-    "valor_total": 830.0
-   }
-  ],
+  "ato_id": "278194",
+  "grupo": "ATOS DA PROCURADORIA GERAL DE JUSTIÇA",
+  "texto": "Extrato\nFortaleza, 2 de dezembro de 2026\nE X T R A T O  T E R M O D E D E F E R I M E N T O D A\nC O N T R A T A Ç Ã O D I R E T A\nPGA Nº: 09.2026.00039840-8\nINTERESSADO: SECRETARIA DE ADMINISTRAÇÃO\nOBJETO E FINALIDADE: Contratação direta da empresa D M\nPINHEIRO BEZERRA COMERCIAL E SERVIÇOS., por\ndispensa de licitação, para a execução de serviços de\nengenharia destinados à adequação da fachada envidraçada do\nGabinete do Procurador-Geral de Justiça, localizado na sede da\nProcuradoria-Geral de Justiça do Estado do Ceará.\nCONTRATANTE: Procuradoria-Geral de Justiça do Estado do\nCeará - CNPJ Nº 06.928.790/0001-56\nCONTRATADO: D M PINHEIRO BEZERRA COMERCIAL\nE SERVIÇOS - CNPJ n°: 39.738.408/0001-09\nVALOR TOTAL DA CONTRATAÇÃO: R$ 23.910,00 (vinte e\ntrês mil, novecentos e dez reais).\nFUNDAMENTO DA DISPENSA DE LICITAÇÃO: Art. 75,\ninciso II, da Lei Nº 14.133/2021.\nAUTORIZO A DISPENSA DE LICITAÇÃO NOS TERMOS\nDO ART. 72, INCISO VIII, DA LEI Nº 14.133/2021.\nFortaleza, 02 de dezembro de 2026\nHERBET GONÇALVES SANTOS\nPROCURADOR-GERAL DE JUSTIÇA\nPROCURADORIA-GERAL DE JUSTIÇA DO ESTADO DO\nCEARÁ",
+  "titulo": "Extrato",
+  "tipo": "Extrato",
+  "numero": "",
+  "data_ato": "2026-12-02",
+  "licitacao": {
+   "modalidade": "Dispensa",
+   "pga": "09.2026.00039840-8",
+   "interessado": "SECRETARIA DE ADMINISTRAÇÃO",
+   "objeto": "Contratação direta da empresa D M PINHEIRO BEZERRA COMERCIAL E SERVIÇOS., por dispensa de licitação, para a execução de serviços de engenharia destinados à adequação da fachada envidraçada do Gabinete do Procurador-Geral de Justiça, localizado na sede da Procuradoria-Geral de Justiça do Estado do Ceará.",
+   "contratado": "D M PINHEIRO BEZERRA COMERCIAL E SERVIÇOS - CNPJ n°: 39.738.408/0001-09",
+   "fundamento": "Art. 75, inciso II, da Lei Nº 14.133/2021.",
+   "valor": 23910.0
+  },
   "abas": [
-   "diarias"
+   "licitacoes"
+  ],
+  "data": "2026-12-02",
+  "edicao": 2390,
+  "edicao_id": 2803
+ },
+ {
+  "ato_id": "278074",
+  "grupo": "ATOS DA PROCURADORIA GERAL DE JUSTIÇA",
+  "texto": "Aviso\nFortaleza, 2 de dezembro de 2026\nTERMO DE HOMOLOGAÇÃO\nDISPENSA ELETRÔNICA Nº 019/2026\n(Comprasgov - 0228/2026 - UASG 926484)\nPGA Nº 09.2026.00003606-4\nOBJETO: seleção da proposta mais vantajosa para a aquisição\nde claviculário, conforme as condições, quantidades e\nexigências estabelecidas neste Aviso de Contratação Direta e\nseus anexos.\nITEM ÚNICO\nRESULTADOFRACASSADO – TODAS AS PROPOSTAS\nFORAM DESCLASSIFICADAS\nConstatada a regularidade dos atos procedimentais, a\nAutoridade Competente da Procuradoria Geral de Justiça do\nEstado do Ceará HOMOLOGA a Dispensa Eletrônica nº\n019/2026 (228/2026 Comprasgov), conforme relatório do\nsistema em anexo.\nPublique-se e cientifique-se a unidade requisitante para\nprovidências cabíveis.\nFortaleza, 02 de dezembro de 2026.\n____________________________________________\nHERBET GONÇALVES SANTOS\nPROCURADOR-GERAL DE JUSTIÇA DO ESTADO DO\nCEARÁ",
+  "titulo": "Aviso",
+  "tipo": "Aviso",
+  "numero": "",
+  "data_ato": "2026-12-02",
+  "licitacao": {
+   "modalidade": "Dispensa",
+   "pga": "09.2026.00003606-4",
+   "interessado": "",
+   "objeto": "",
+   "contratado": "",
+   "fundamento": "",
+   "valor": null
+  },
+  "abas": [
+   "licitacoes"
+  ],
+  "data": "2026-12-02",
+  "edicao": 2390,
+  "edicao_id": 2803
+ },
+ {
+  "ato_id": "278076",
+  "grupo": "ATOS DA PROCURADORIA GERAL DE JUSTIÇA",
+  "texto": "Aviso\nFortaleza, 2 de dezembro de 2026\nTERMO DE HOMOLOGAÇÃO\nDISPENSA ELETRÔNICA Nº 024/2026\n(Comprasgov - 0258/2026 - UASG 926484)\nPGA Nº 09.2026.00038801-0\nOBJETO: seleção da proposta mais vantajosa para o\nfornecimento e instalação de cortinas motorizadas, incluindo\ntodos os acessórios de montagem, destinadas à composição e\nadequada ambientação dos espaços institucionais da\nProcuradoria-Geral de Justiça do Ceará, conforme as condições,\nquantidades e exigências estabelecidas neste Aviso de\nContratação Direta e seus anexos.\nGRUPO ÚNICO\nRESULTADOFRACASSADO – TODAS AS PROPOSTAS\nFORAM DESCLASSIFICADAS\nConstatada a regularidade dos atos procedimentais, a\nAutoridade Competente da Procuradoria Geral de Justiça do\nEstado do Ceará HOMOLOGA a Dispensa Eletrônica nº\n024/2026 (258/2026 Comprasgov), conforme relatório do\nsistema em anexo.\nEm face do previsto no subitem 9.1.2 do aviso de dispensa\neletrônica, determino à Se-cretaria de Aquisições de Contratos\nse valer, para a contratação, de proposta obtida na pesquisa de\npreços que serviu de base ao procedimento, se houver,\nprivilegiando-se os menores preços, sempre que possível, e\ndesde que atendidas às condições de habilitação exigidas\nPublique-se e cientifique-se a unidade requisitante.\nFortaleza, 02 de dezembro de 2026.\n____________________________________________\nHERBET GONÇALVES SANTOS\nPROCURADOR-GERAL DE JUSTIÇA DO ESTADO DO\nCEARÁ",
+  "titulo": "Aviso",
+  "tipo": "Aviso",
+  "numero": "",
+  "data_ato": "2026-12-02",
+  "licitacao": {
+   "modalidade": "Dispensa",
+   "pga": "09.2026.00038801-0",
+   "interessado": "",
+   "objeto": "",
+   "contratado": "",
+   "fundamento": "",
+   "valor": null
+  },
+  "abas": [
+   "licitacoes"
+  ],
+  "data": "2026-12-02",
+  "edicao": 2390,
+  "edicao_id": 2803
+ },
+ {
+  "ato_id": "277832",
+  "grupo": "ATOS DA PROCURADORIA GERAL DE JUSTIÇA",
+  "texto": "Extrato de Contrato\nFortaleza, 30 de novembro de 2026\nCONTRATO Nº 058/2026/PGJ\nO MINISTÉRIO PÚBLICO DO ESTADO DO CEARÁ, por\nmeio da PROCURADORIA-GERAL DE JUSTIÇA, com sede\nna Av. General Afonso Albuquerque Lima, 130, Cambeba,\nFortaleza/CE, CEP 60822-325, inscrita no CNPJ nº\n06.928.790/0001-56, neste ato representado pelo Procurador-\nGeral de Justiça, Herbet Gonçalves Santos, brasileiro, casado,\nresidente e domiciliado nesta capital, doravante denominada\nsimplesmente CONTRATANTE ou PGJ/CE,  e a empresa\nR2OH DIGITAL LTDA, CNPJ nº 13.611.772/0001-01,\nestabelecida à Rodovia José Carlos Daux, 5500, Saco Grande,\nFlorianópolis/SC, representada neste ato por seu representante,\no Sr. Rodrigo Alexandro Abella, brasileiro, casado, qualificado\nnos autos, doravante denominada CONTRATADA, tendo em\nvista o que consta no PGA nº 09.2026.00032184-0 e em\nobservância às disposições da Lei nº 14.133, de 2021, resolvem\nfirmar o presente contrato, por inexigibilidade de licitação, de\nacordo com as seguintes cláusulas e condições:\nCLÁUSULA PRIMEIRA - FUNDAMENTAÇÃO\n1.1 O presente CONTRATO fundamenta-se no disposto no art.\n74, inciso I, da Lei nº 14.133/2021, bem como nas informações\nconstantes do processo de inexigibilidade de licitação nº\n09.2026.00032184-0.\nCLÁUSULA SEGUNDA – DO OBJETO\n2.1 O objeto do presente contrato consiste no fornecimento,\nmediante subscrição, de 01 (uma) licença de uso da plataforma\nSocial Media Gov, destinada à inteligência e ao benchmarking\nda comunicação pública em redes sociais, disponibilizada em\nambiente web, no modelo Software como Serviço (SaaS), pelo\nperíodo de 24 (vinte e quatro) meses, com acesso para até 04\n(quatro) usuários cadastrados, incluindo treinamento para\nutilização da ferramenta, em modalidade remota, suporte\ntécnico, atualizações, correções e melhorias da plataforma\ndurante toda a vigência contratual, visando ao atendimento das\ndemandas do Ministério Público do Estado do Ceará.\nCLÁUSULA QUINTA - DA DOTAÇÃO ORÇAMENTÁRIA\n5.1 A despesa com a execução do presente contrato correrá à\nconta de créditos orçamentários consignados nas seguintes\nclassificações:\nP G J       - 1 5 0 0 0 0 0 0  . 0 0 1  . 0 1  . 0 3  . 1 2 2  .\n421.20154.0.1.5.00.9.100000.3.3.90.40. 15. 2. 1.0000.\nF       R     M     M        P             -\n15200005.005.01.03.126.421.20905.1.2.7.59.1.200070.3.3.90.4\n0.15.2.1.0000.\nCLÁUSULA SEXTA - DO VALOR DA CONTRATAÇÃO E\nDO REAJUSTE\n6.1 O valor global do contrato é de R$ 43.020,00 (quarenta e\ntrês mil e vinte reais).\nCLÁUSULA SÉTIMA – DO PRAZO DE VIGÊNCIA\nCONTRATUAL\n7.1 O prazo de vigência contratual é de 24 (vinte e quatro)\nmeses, contados  a  partir da sua  assinatura  pela\nCONTRATADA, estando sua eficácia condicionada à\npublicação do seu extrato nos termos do art. 94, da Lei n°\n14.133/2021.\nFortaleza, 30 de novembro de 2026.\nHERBET GONÇALVES SANTOS\nPROCURADOR-GERAL DE JUSTIÇA\nPROCURADORIA-GERAL DE JUSTIÇA DO ESTADO DO\nCEARÁ\n(CONTRATANTE)\nR2OH DIGITAL LTDA\n(CONTRATADA)",
+  "titulo": "Extrato de Contrato",
+  "tipo": "Extrato De Contrato",
+  "numero": "",
+  "data_ato": "2026-11-30",
+  "licitacao": {
+   "modalidade": "Contrato",
+   "pga": "",
+   "interessado": "",
+   "objeto": "2.1 O objeto do presente contrato consiste no fornecimento, mediante subscrição, de 01 (uma) licença de uso da plataforma Social Media Gov, destinada à inteligência e ao benchmarking da comunicação pública em redes sociais, disponibilizada em ambiente web, no modelo Software como Serviço (SaaS), pelo período de 24 (vinte e quatro) meses, com acesso para até 04 (quatro) usuários cadastrados, inclui",
+   "contratado": ", tendo em vista o que consta no PGA nº 09.2026.00032184-0 e em observância às disposições da Lei nº 14.133, de 2021, resolvem firmar o presente contrato, por inexigibilidade de licitação, de acordo com as seguintes cláusulas e condições: CLÁUSULA PRIMEIRA - FUNDAMENTAÇÃO 1.1 O presente CONTRATO fundamenta-se no disposto no art. 74, inciso I, da Lei nº 14.133/2021, bem como nas informações constan",
+   "fundamento": "",
+   "valor": null
+  },
+  "abas": [
+   "licitacoes"
+  ],
+  "data": "2026-12-02",
+  "edicao": 2390,
+  "edicao_id": 2803
+ },
+ {
+  "ato_id": "277830",
+  "grupo": "ATOS DA PROCURADORIA GERAL DE JUSTIÇA",
+  "texto": "Extrato de Contrato\nFortaleza, 1 de dezembro de 2026\nCONTRATO Nº 059/2026PGJ\nO MINISTÉRIO PÚBLICO DO ESTADO DO CEARÁ, por\nmeio da PROCURADORIA-GERAL DE JUSTIÇA, com sede\nna Av. General Afonso Albuquerque Lima, 130, Cambeba,\nFortaleza/CE, CEP 60822-325, inscrita no CNPJ nº\n06.928.790/0001-56, neste ato representado pelo Procurador-\nGeral de Justiça, Herbet Gonçalves Santos, brasileiro, casado,\nresidente e domiciliado nesta capital, doravante denominada\nsimplesmente CONTRATANTE ou PGJ/CE, e a empresa\nAVANTIA TECNOLOGIA E ENGENHARIA S/A, CNPJ N.º\n02.543.302/0001-31, situada na Av. Marechal Mascarenhas de\nMorais, 4204 – Imbiribeira, Recife-PE, representada neste ato\npor seus representantes, o Sr. Silvio Aragão Melo Júnior e o Sr.\nEduardo de Albuquerque Ferreira Lima, qualificados nos autos\ndo PGA nº 09.2026.00030459-6, doravante denominada\nCONTRATADA, têm por si justo e acordado, celebrar o\npresente contrato de prestação de serviços, sujeitando-se às\ndisposições previstas na Lei Federal nº 14.133/2021, no Decreto\nEstadual nº 53.384/2022, Decreto Estadual nº 54.700/2023, Lei\nEstadual n° 17.555/2021, Decreto Estadual nº 52.153/2022, e\ndemais normas aplicáveis, tendo em vista o que consta no\nprocedimento de ADESÃO À ATA DE REGISTRO DE\nPREÇOS Nº 007/2026 – PREGÃO ELETRÔNICO Nº\n0022.2026.DEMLPA.PE.0010.MPPE – MINISTÉRIO\nPÚBLICO DO ESTADO DE PERNAMBUCO, PGA Nº\n09.2026.00030459-6.\nCLÁUSULA PRIMEIRA - DO OBJETO: Constitui objeto do\npresente instrumento a contratação de empresa especializada\npara fornecimento, instalação, configuração e garantia de\nfuncionamento de equipamentos e acessórios de CONTROLE\nDE ACESSO FÍSICO (itens 08, 20 e 24), destinados a atender\nas demandas do Ministério Público do Estado do Ceará,\nconforme especificado no Termo de Referência - ANEXO I do\nEdital do citado Processo Licitatório, a Ata de Registro de\nPreços n.º 007/2026, bem como o que consta no procedimento\nde ADESÃO À ATA DE REGISTRO DE PREÇOS Nº\n007/2026, PGA Nº 09.2026.00030459-6, a Proposta de Preços\nda CONTRATADA, independentemente de transcrição, além\nda descrição de quantitativos constantes da nota de empenho\nanexada a este instrumento.\nC L Á U S U L A  S E G U N D A   - D O S  R E C U R S O S\nORÇAMENTÁRIOS : As despesas decorrentes da execução do\npresente contrato correrão à conta da Dotação Orçamentária:\nP G J      -    1 5 0 0 0 0 0 0  . 0 0 1  . 0 1  . 0 3  . 1 2 2  .\n421.20154.0.1.5.00.9.100000.3.3.90.30. 15. 2.1.0000.\nP G J      -    1 5 0 0 0 0 0 0  . 0 0 1  . 0 1  . 0 3  . 1 2 2  .\n421.20154.0.1.5.01.1.100000.4.4.90.52. 15. 2. 1.0000.\nCLÁUSULA TERCEIRA - DO PREÇO: Pela execução do\nobjeto do presente contrato, o CONTRATANTE pagará à\nCONTRATADA o valor global de R$ 18.704,37 (dezoito mil,\nsetecentos e quatro reais e  trinta e sete centavos),\ncorrespondendo ao fornecimento efetivamente realizado em\nconformidade com o Anexo I - Termo de Referência, parte\nintegrante deste instrumento contratual, bem como\nconsiderando:\n[Vide tabela anexa ao final da publicação]\nCLÁUSULA NONA – DO PRAZO DE VIGÊNCIA - O prazo\nde vigência deste termo de contrato será de 02 (dois) anos,\ncontados a partir da data de sua assinatura, na forma do art. 105\nda Lei nº 14.133, de 2021.\nFortaleza, 01 de dezembro de 2026.\nHERBET GONÇALVES SANTOS\nPROCURADOR-GERAL DE JUSTIÇA\nPROCURADORIA-GERAL DE JUSTIÇA DO ESTADO DO\nCEARÁ\n(CONTRATANTE)\nAVANTIA TECNOLOGIA E ENGENHARIA S/A\n(CONTRATADA)\nAVANTIA TECNOLOGIA E ENGENHARIA S/A\n(CONTRATADA)",
+  "titulo": "Extrato de Contrato",
+  "tipo": "Extrato De Contrato",
+  "numero": "",
+  "data_ato": "2026-12-01",
+  "licitacao": {
+   "modalidade": "Contrato",
+   "pga": "09.2026.00030459-6.",
+   "interessado": "",
+   "objeto": "Constitui objeto do presente instrumento a contratação de empresa especializada para fornecimento, instalação, configuração e garantia de funcionamento de equipamentos e acessórios de CONTROLE DE ACESSO FÍSICO (itens 08, 20 e 24), destinados a atender as demandas do Ministério Público do Estado do Ceará, conforme especificado no Termo de Referência - ANEXO I do Edital do citado Processo Licitatóri",
+   "contratado": ", têm por si justo e acordado, celebrar o presente contrato de prestação de serviços, sujeitando-se às disposições previstas na Lei Federal nº 14.133/2021, no Decreto Estadual nº 53.384/2022, Decreto Estadual nº 54.700/2023, Lei Estadual n° 17.555/2021, Decreto Estadual nº 52.153/2022, e demais normas aplicáveis, tendo em vista o que consta no procedimento de ADESÃO À ATA DE REGISTRO DE PREÇOS Nº ",
+   "fundamento": "",
+   "valor": 18704.37
+  },
+  "abas": [
+   "licitacoes"
+  ],
+  "data": "2026-12-02",
+  "edicao": 2390,
+  "edicao_id": 2803
+ },
+ {
+  "ato_id": "277988",
+  "grupo": "ATOS DA SECRETARIA GERAL",
+  "texto": "Portaria Nº 10447/2026/SEGE\nFortaleza, 1 de dezembro de 2026\nO PROCURADOR-GERAL DE JUSTIÇA DO ESTADO DO\nCEARÁ,  ou seu substituto legal na forma da Lei\nComplementar n° 72/2008 (Lei Orgânica e Estatuto do\nMinistério Público do Ceará), bem como a autoridade com\npoderes delegados, abaixo subscrito, no uso de suas atribuições\nlegais e tendo em vista o que consta no Processo n°\n31.00171675/2026-57 e PGA n° 09.2026.00040060-9,\nRESOLVE DESIGNAR OS PROMOTORES DE JUSTIÇA\nAMISTERDAN DE LIMA XIMENES, JOSÉ AURÉLIO DA\nSILVA, RUBEM MACHADO REBOUÇAS, FRANCISCO\nROMÉRIO PINHEIRO LANDIM, MORGANA DUARTE\nCHAVES, SOLANGE ARAÚJO PAIVA DE CARVALHO E\nVICENTE ANASTÁCIO MARTINS BEZERRA DE SOUSA,\npara, sem prejuízo de suas atribuições, auxiliar o Ministério\nPúblico junto à 2ª Turma da Junta Recursal do Programa\nEstadual de Proteção ao Consumidor, a partir de 28/11/2026 a\n27/12/2026, sem ônus para a Procuradoria-Geral de Justiça.\nRegistre-se. Publique-se. Cumpra-se\nFortaleza, aos 01 de dezembro de 2026.\nEDILSON IZAIAS DE JESUS JUNIOR\nSECRETÁRIO GERAL",
+  "titulo": "Portaria Nº 10447/2026/SEGE",
+  "tipo": "Portaria",
+  "numero": "10447/2026/SEGE",
+  "data_ato": "2026-12-01",
+  "designacao": {
+   "destino": "auxiliar o Ministério Público junto à 2ª Turma da Junta Recursal do Programa Estadual de Proteção ao Consumidor",
+   "pessoas": "Amisterdan de Lima Ximenes, José Aurélio da Silva, Rubem Machado Rebouças, Francisco Romério Pinheiro Landim, Morgana Duarte Chaves, Solange Araújo Paiva de Carvalho e Vicente Anastácio Martins Bezerra de Sousa"
+  },
+  "abas": [
+   "designacoes"
+  ],
+  "data": "2026-12-02",
+  "edicao": 2390,
+  "edicao_id": 2803
+ },
+ {
+  "ato_id": "277994",
+  "grupo": "ATOS DA SECRETARIA GERAL",
+  "texto": "Portaria Nº 10449/2026/SEGE\nFortaleza, 1 de dezembro de 2026\nO PROCURADOR-GERAL DE JUSTIÇA DO ESTADO DO\nCEARÁ,  ou seu substituto legal na forma da Lei\nComplementar n° 72/2008 (Lei Orgânica e Estatuto do\nMinistério Público do Ceará), bem como a autoridade com\npoderes delegados, abaixo subscrito, no uso de suas atribuições\nlegais e tendo em vista o que consta no Processo n°\n31.00171820/2026-22.\nRESOLVE REVOGAR a partir de 02 de dezembro de 2026, a\nPortaria n° 10111/2026/SEGE datada de 30/11/2026 que\ndesignou O PROMOTOR DE JUSTIÇA FRANCISCO DAS\nCHAGAS DE VASCONCELOS NETO, titular da 156ª\nPromotoria de Justiça de Fortaleza, para sem prejuízo de suas\natribuições, representar o Ministério Público  junto à 105ª\nPromotoria de Justiça de Fortaleza.\nRegistre-se. Publique-se. Cumpra-se\nFortaleza, aos 01 de dezembro de 2026.\nEDILSON IZAIAS DE JESUS JUNIOR\nSECRETÁRIO GERAL",
+  "titulo": "Portaria Nº 10449/2026/SEGE",
+  "tipo": "Portaria",
+  "numero": "10449/2026/SEGE",
+  "data_ato": "2026-12-01",
+  "revogada": "10111/2026/",
+  "revogacao_tipo": "Revoga",
+  "abas": [
+   "revogacoes"
+  ],
+  "data": "2026-12-02",
+  "edicao": 2390,
+  "edicao_id": 2803
+ },
+ {
+  "ato_id": "277991",
+  "grupo": "ATOS DA SECRETARIA GERAL",
+  "texto": "Portaria Nº 10451/2026/SEGE\nFortaleza, 1 de dezembro de 2026\nO PROCURADOR-GERAL DE JUSTIÇA DO ESTADO DO\nCEARÁ, ou seu substituto legal na forma da Lei\nComplementar n° 72/2008 (Lei Orgânica e Estatuto do\nMinistério Público do Ceará), bem como a autoridade com\npoderes delegados, abaixo subscrito, no uso de suas atribuições\nlegais e tendo em vista o que consta no Processo n°\n31.00171895/2026-34 e PGA n° 09.2026.00040349-4.\nRESOLVE REVOGAR parcialmente,  a Portaria n°\n476/2025/SEGE, datada de 22/01/2025, no que se refere à\ndesignação do PROMOTOR DE JUSTIÇA LÍVIO ARAUJO\nBRITO, para, sem prejuízo de suas atribuições, compor o\nGrupo de Trabalho destinado à atualização do Plano\nOperacional Padrão (POP) do exercício de controle externo da\natividade policial no âmbito do Ministério Público do Ceará.\nRegistre-se. Publique-se. Cumpra-se\nFortaleza, aos 01 de dezembro de 2026.\nEDILSON IZAIAS DE JESUS JUNIOR\nSECRETÁRIO GERAL",
+  "titulo": "Portaria Nº 10451/2026/SEGE",
+  "tipo": "Portaria",
+  "numero": "10451/2026/SEGE",
+  "data_ato": "2026-12-01",
+  "revogada": "476/2025/",
+  "revogacao_tipo": "Revoga parcialmente",
+  "abas": [
+   "revogacoes"
+  ],
+  "data": "2026-12-02",
+  "edicao": 2390,
+  "edicao_id": 2803
+ },
+ {
+  "ato_id": "277995",
+  "grupo": "ATOS DA SECRETARIA GERAL",
+  "texto": "Portaria Nº 10452/2026/SEGE\nFortaleza, 1 de dezembro de 2026\nO PROCURADOR-GERAL DE JUSTIÇA DO ESTADO DO\nCEARÁ,  ou seu substituto legal na forma da Lei\nComplementar n° 72/2008 (Lei Orgânica e Estatuto do\nMinistério Público do Ceará), bem como a autoridade com\npoderes delegados, abaixo subscrito, no uso de suas atribuições\nlegais e tendo em vista o que consta no Processo n°\n31.00171898/2026-50 e PGA n° 09.2026.00040349-4.\nRESOLVE REVOGAR parcialmente,  a Portaria n°\n476/2025/SEGE, datada de 22/01/2025, no que se refere à\ndesignação da PROMOTORA DE JUSTIÇA CAROLINA\nNUNES CARVALHO BERNARDES, para, sem prejuízo de\nsuas atribuições, compor o Grupo de Trabalho destinado à\natualização do Plano Operacional Padrão (POP) do exercício de\ncontrole externo da atividade policial no âmbito do Ministério\nPúblico do Ceará.\nRegistre-se. Publique-se. Cumpra-se\nFortaleza, aos 01 de dezembro de 2026.\nEDILSON IZAIAS DE JESUS JUNIOR\nSECRETÁRIO GERAL",
+  "titulo": "Portaria Nº 10452/2026/SEGE",
+  "tipo": "Portaria",
+  "numero": "10452/2026/SEGE",
+  "data_ato": "2026-12-01",
+  "revogada": "476/2025/",
+  "revogacao_tipo": "Revoga parcialmente",
+  "abas": [
+   "revogacoes"
+  ],
+  "data": "2026-12-02",
+  "edicao": 2390,
+  "edicao_id": 2803
+ },
+ {
+  "ato_id": "277996",
+  "grupo": "ATOS DA SECRETARIA GERAL",
+  "texto": "Portaria Nº 10453/2026/SEGE\nFortaleza, 1 de dezembro de 2026\nO PROCURADOR-GERAL DE JUSTIÇA DO ESTADO DO\nCEARÁ,  ou seu substituto legal na forma da Lei\nComplementar n° 72/2008 (Lei Orgânica e Estatuto do\nMinistério Público do Ceará), bem como a autoridade com\npoderes delegados, abaixo subscrito, no uso de suas atribuições\nlegais e tendo em vista o que consta no Processo n°\n31.00171901/2026-66 e PGA n° 09.2026.00040349-4.\nRESOLVE REVOGAR parcialmente,  a Portaria n°\n476/2025/SEGE, datada de 22/01/2025, no que se refere à\ndesignação do PROMOTOR DE JUSTIÇA PAULO\nFIGUEIREDO FONSECA LIMA, para, sem prejuízo de suas\natribuições, compor o Grupo de Trabalho destinado à\natualização do Plano Operacional Padrão (POP) do exercício de\ncontrole externo da atividade policial no âmbito do Ministério\nPúblico do Ceará.\nRegistre-se. Publique-se. Cumpra-se\nFortaleza, aos 01 de dezembro de 2026.\nEDILSON IZAIAS DE JESUS JUNIOR\nSECRETÁRIO GERAL",
+  "titulo": "Portaria Nº 10453/2026/SEGE",
+  "tipo": "Portaria",
+  "numero": "10453/2026/SEGE",
+  "data_ato": "2026-12-01",
+  "revogada": "476/2025/",
+  "revogacao_tipo": "Revoga parcialmente",
+  "abas": [
+   "revogacoes"
   ],
   "data": "2026-12-02",
   "edicao": 2390,
@@ -73,155 +246,15 @@
     "saida": "2026-11-18",
     "retorno": "2026-11-19",
     "revogacao": false,
+    "evento": "Deflagração de Operação do GAECO Norte em Sobral",
     "pessoa": "Jairo Pereira Pequeno Neto",
+    "membro": true,
     "qtd": 2,
     "valor_unitario": 1325.11,
-    "valor_total": 2650.21
-   }
-  ],
-  "abas": [
-   "diarias"
-  ],
-  "data": "2026-12-02",
-  "edicao": 2390,
-  "edicao_id": 2803
- },
- {
-  "ato_id": "278046",
-  "grupo": "ATOS DA SECRETARIA DE GESTÃO DE PESSOAS",
-  "texto": "Portaria Nº 9617/2026/SERH\nFortaleza, 26 de novembro de 2026\nSecretaria de Gestão de Pessoas\nPortaria nº 9617/2026\nO PROCURADOR-GERAL DE JUSTIÇA DO ESTADO DO\nCEARÁ, ou seu substituto legal na forma da Lei Complementar\nn° 72/2008 (Lei Orgânica e Estatuto do Ministério Público do\nEstado do Ceará), bem como a autoridade com poderes\ndelegados, abaixo subscrito, no uso de suas atribuições legais;\nCONSIDERANDO o  teor do Processo de Gestão\nAdministrativa n° 31.00165815/2026-70.\nRESOLVE CONCEDER à Servidora REJANE SALES\nRODRIGUES, Assistente Social, matrícula funcional n°\n21642819, lotada no Centro de Apoio Operacional da\nCidadania, o pagamento de 03 diárias, cada uma no valor\nunitário de R$ 415,00, totalizando R$ 1.245,00, descontando o\nAuxilio Alimentação de R$ 231,70 do total de diárias,\ntotalizando o montante individual de R$ 1.013,30, em virtude\ndo evento Mutirão Racial na Justiça Estadual e participação no\nSeminário: o que é fazer a coisa certa na justiça, realizado em\nJuazeiro do Norte/CE, no período de 26/11/2026 a 28/11/2026,\ncom saída no dia 26/11/2026 e retorno no dia 28/11/2026,\ndevendo a despesa correr por conta de verba própria da\nProcuradoria-Geral de Justiça.\nRegistre-se. Publique-se. Cumpra-se.\nFortaleza, aos 02 de Dezembro de 2026.\nFrancisco Diassis Alves Leitão\nSubprocurador-Geral de Justiça de Administração",
-  "titulo": "Portaria Nº 9617/2026/SERH",
-  "tipo": "Portaria",
-  "numero": "9617/2026/SERH",
-  "data_ato": "2026-11-26",
-  "diarias": [
-   {
-    "destino": "Juazeiro do Norte/CE",
-    "inicio": "2026-11-26",
-    "fim": "2026-11-28",
-    "saida": "2026-11-26",
-    "retorno": "2026-11-28",
-    "revogacao": false,
-    "pessoa": "Rejane Sales Rodrigues",
-    "qtd": 3,
-    "valor_unitario": 415.0,
-    "valor_total": 1245.0
-   }
-  ],
-  "abas": [
-   "diarias"
-  ],
-  "data": "2026-12-02",
-  "edicao": 2390,
-  "edicao_id": 2803
- },
- {
-  "ato_id": "278048",
-  "grupo": "ATOS DA SECRETARIA DE GESTÃO DE PESSOAS",
-  "texto": "Portaria Nº 9618/2026/SERH\nFortaleza, 26 de novembro de 2026\nSecretaria de Gestão de Pessoas\nPortaria nº 9618/2026\nO PROCURADOR-GERAL DE JUSTIÇA DO ESTADO DO\nCEARÁ, ou seu substituto legal na forma da Lei Complementar\nn° 72/2008 (Lei Orgânica e Estatuto do Ministério Público do\nEstado do Ceará), bem como a autoridade com poderes\ndelegados, abaixo subscrito, no uso de suas atribuições legais;\nCONSIDERANDO o  teor do Processo de Gestão\nAdministrativa n° 31.00166524/2026-36.\nRESOLVE CONCEDER à Servidora VIVIANNE DA SILVA\nALBUQUERQUE, Técnico Ministerial, matrícula funcional n°\n16824410, lotada no Centro de Apoio Operacional da\nCidadania, o pagamento de 03 diárias, cada uma no valor\nunitário de R$ 415,00, totalizando R$ 1.245,00, descontando o\nAuxilio Alimentação de R$ 231,70 do total de diárias,\ntotalizando o montante individual de R$ 1.013,30, em virtude\ndo evento Mutirão Racial 2026 na JUstiça Estadual nas\ncomarcas do Crato e do Juazeiro do Norte, realizado em\nJuazeiro do Norte/CE, no período de 26/11/2026 a 28/11/2026,\ncom saída no dia 26/11/2026 e retorno no dia 28/11/2026,\ndevendo a despesa correr por conta de verba própria da\nProcuradoria-Geral de Justiça.\nRegistre-se. Publique-se. Cumpra-se.\nFortaleza, aos 02 de Dezembro de 2026.\nFrancisco Diassis Alves Leitão\nSubprocurador-Geral de Justiça de Administração",
-  "titulo": "Portaria Nº 9618/2026/SERH",
-  "tipo": "Portaria",
-  "numero": "9618/2026/SERH",
-  "data_ato": "2026-11-26",
-  "diarias": [
-   {
-    "destino": "Juazeiro do Norte/CE",
-    "inicio": "2026-11-26",
-    "fim": "2026-11-28",
-    "saida": "2026-11-26",
-    "retorno": "2026-11-28",
-    "revogacao": false,
-    "pessoa": "Vivianne da Silva Albuquerque",
-    "qtd": 3,
-    "valor_unitario": 415.0,
-    "valor_total": 1245.0
-   }
-  ],
-  "abas": [
-   "diarias"
-  ],
-  "data": "2026-12-02",
-  "edicao": 2390,
-  "edicao_id": 2803
- },
- {
-  "ato_id": "278050",
-  "grupo": "ATOS DA SECRETARIA DE GESTÃO DE PESSOAS",
-  "texto": "Portaria Nº 9619/2026/SERH\nFortaleza, 16 de novembro de 2026\nSecretaria de Gestão de Pessoas\nPortaria nº 9619/2026\nO PROCURADOR-GERAL DE JUSTIÇA DO ESTADO DO\nCEARÁ, ou seu substituto legal na forma da Lei Complementar\nn° 72/2008 (Lei Orgânica e Estatuto do Ministério Público do\nEstado do Ceará), bem como a autoridade com poderes\ndelegados, abaixo subscrito, no uso de suas atribuições legais;\nCONSIDERANDO o  teor do Processo de Gestão\nAdministrativa n° 31.00168387/2026-78.\nRESOLVE CONCEDER à Servidora RAFAELA SOUSA\nOLIVEIRA, Função Comissionada Nível I, matrícula funcional\nn° 16831913, lotada no Meio Ambiente do Núcleo de Apoio\nTécnico, o pagamento de 03 diárias, cada uma no valor unitário\nde R$ 415,00, totalizando R$ 1.245,00, descontando o Auxilio\nAlimentação de R$ 231,70 do total de diárias, totalizando o\nmontante individual de R$ 1.013,30, em virtude do evento\nVISTORIA TÉCNICA AMBIENTAL TIANGUÁ, realizado\nem Tianguá/CE, no período de 16/11/2026 a 18/11/2026, com\nsaída no dia 16/11/2026 e retorno no dia 18/11/2026, devendo a\ndespesa correr por conta de verba própria da Procuradoria-\nGeral de Justiça.\nRegistre-se. Publique-se. Cumpra-se.\nFortaleza, aos 02 de Dezembro de 2026.\nFrancisco Diassis Alves Leitão\nSubprocurador-Geral de Justiça de Administração",
-  "titulo": "Portaria Nº 9619/2026/SERH",
-  "tipo": "Portaria",
-  "numero": "9619/2026/SERH",
-  "data_ato": "2026-11-16",
-  "diarias": [
-   {
-    "destino": "Tianguá/CE",
-    "inicio": "2026-11-16",
-    "fim": "2026-11-18",
-    "saida": "2026-11-16",
-    "retorno": "2026-11-18",
-    "revogacao": false,
-    "pessoa": "Rafaela Sousa Oliveira",
-    "qtd": 3,
-    "valor_unitario": 415.0,
-    "valor_total": 1245.0
-   }
-  ],
-  "abas": [
-   "diarias"
-  ],
-  "data": "2026-12-02",
-  "edicao": 2390,
-  "edicao_id": 2803
- },
- {
-  "ato_id": "278055",
-  "grupo": "ATOS DA SECRETARIA DE GESTÃO DE PESSOAS",
-  "texto": "Portaria Nº 9620/2026/SERH\nFortaleza, 17 de novembro de 2026\nSecretaria de Gestão de Pessoas\nPortaria nº 9620/2026\nO PROCURADOR-GERAL DE JUSTIÇA DO ESTADO DO\nCEARÁ, ou seu substituto legal na forma da Lei Complementar\nn° 72/2008 (Lei Orgânica e Estatuto do Ministério Público do\nEstado do Ceará), bem como a autoridade com poderes\ndelegados, abaixo subscrito, no uso de suas atribuições legais;\nCONSIDERANDO o  teor do Processo de Gestão\nAdministrativa n° 31.00169876/2026-33.\nRESOLVE CONCEDER ao Servidor AGBERTO MOREIRA\nCORDEIRO, Assessor Jurídico I, matrícula funcional n°\n22055119, lotado na Promotoria de Justiça de Assaré, o\npagamento de 01 diária, no valor unitário de R$ 415,00,\ndescontando o Auxilio Alimentação de R$ 77,23 do total de\ndiárias, totalizando o montante individual de R$ 337,77, em\nvirtude do evento Deslocamento para a Comarca vinculada de\nTarrafas/CE, realizado em Tarrafas/CE, no dia 17/11/2026,\ndevendo a despesa correr por conta de verba própria da\nProcuradoria-Geral de Justiça.\nRegistre-se. Publique-se. Cumpra-se.\nFortaleza, aos 02 de Dezembro de 2026.\nFrancisco Diassis Alves Leitão\nSubprocurador-Geral de Justiça de Administração",
-  "titulo": "Portaria Nº 9620/2026/SERH",
-  "tipo": "Portaria",
-  "numero": "9620/2026/SERH",
-  "data_ato": "2026-11-17",
-  "diarias": [
-   {
-    "destino": "Tarrafas/CE",
-    "inicio": "2026-11-17",
-    "fim": "2026-11-17",
-    "saida": "",
-    "retorno": "",
-    "revogacao": false,
-    "pessoa": "Agberto Moreira Cordeiro",
-    "qtd": 1,
-    "valor_unitario": 415.0,
-    "valor_total": 337.77
-   }
-  ],
-  "abas": [
-   "diarias"
-  ],
-  "data": "2026-12-02",
-  "edicao": 2390,
-  "edicao_id": 2803
- },
- {
-  "ato_id": "278067",
-  "grupo": "ATOS DA SECRETARIA DE GESTÃO DE PESSOAS",
-  "texto": "Portaria Nº 9621/2026/SERH\nFortaleza, 3 de novembro de 2026\nSecretaria de Gestão de Pessoas\nPortaria nº 9621/2026\nO PROCURADOR-GERAL DE JUSTIÇA DO ESTADO DO\nCEARÁ, ou seu substituto legal na forma da Lei Complementar\nn° 72/2008 (Lei Orgânica e Estatuto do Ministério Público do\nEstado do Ceará), bem como a autoridade com poderes\ndelegados, abaixo subscrito, no uso de suas atribuições legais;\nCONSIDERANDO o  teor do Processo de Gestão\nAdministrativa n° 31.00169950/2026-72.\nRESOLVE CONCEDER ao Servidor CICERO LUIS DE\nSOUSA, Assessor Jurídico I, matrícula funcional n° 21589918,\nlotado na Promotoria de Justiça de Campos Sales, o pagamento\nde 01 diária, no valor unitário de R$ 415,00, descontando o\nAuxilio Alimentação de R$ 77,23 do total de diárias,\ntotalizando o montante individual de R$ 337,77, em virtude do\nevento Comparecimento à Promotoria de Justiça da Comarca\nVinculada de Salitre., realizado em Salitre/CE, no dia\n03/11/2026, devendo a despesa correr por conta de verba\nprópria da Procuradoria-Geral de Justiça.\nRegistre-se. Publique-se. Cumpra-se.\nFortaleza, aos 02 de Dezembro de 2026.\nFrancisco Diassis Alves Leitão\nSubprocurador-Geral de Justiça de Administração",
-  "titulo": "Portaria Nº 9621/2026/SERH",
-  "tipo": "Portaria",
-  "numero": "9621/2026/SERH",
-  "data_ato": "2026-11-03",
-  "diarias": [
-   {
-    "destino": "Salitre/CE",
-    "inicio": "2026-11-03",
-    "fim": "2026-11-03",
-    "saida": "",
-    "retorno": "",
-    "revogacao": false,
-    "pessoa": "Cicero Luis de Sousa",
-    "qtd": 1,
-    "valor_unitario": 415.0,
-    "valor_total": 337.77
+    "valor_total": 2650.22,
+    "valor_liquido": 2650.21,
+    "pgj": false,
+    "na_aba": true
    }
   ],
   "abas": [
@@ -247,10 +280,15 @@
     "saida": "",
     "retorno": "",
     "revogacao": false,
+    "evento": "MÊS DO JÚRI",
     "pessoa": "Danilo de Freitas",
+    "membro": true,
     "qtd": 1,
     "valor_unitario": 1258.85,
-    "valor_total": 1258.85
+    "valor_total": 1258.85,
+    "valor_liquido": null,
+    "pgj": false,
+    "na_aba": true
    }
   ],
   "abas": [
@@ -276,10 +314,15 @@
     "saida": "",
     "retorno": "",
     "revogacao": false,
+    "evento": "Comparecimento institucional à sede do GAECO Norte para atividades institucionais",
     "pessoa": "Rafael Medeiros Rodrigues",
+    "membro": true,
     "qtd": 1,
     "valor_unitario": 1195.91,
-    "valor_total": 1195.91
+    "valor_total": 1195.91,
+    "valor_liquido": null,
+    "pgj": false,
+    "na_aba": true
    }
   ],
   "abas": [
@@ -305,10 +348,15 @@
     "saida": "2026-11-27",
     "retorno": "2026-11-28",
     "revogacao": false,
-    "pessoa": "Dra. SÂMIA LARISSA DIAS BARROS",
+    "evento": "IX Curso de Ingresso e Vitaliciamento dos membros do Ministério Público do Estado do Ceará",
+    "pessoa": "Sâmia Larissa Dias Barros",
+    "membro": true,
     "qtd": 2,
     "valor_unitario": 1195.91,
-    "valor_total": 2391.82
+    "valor_total": 2391.82,
+    "valor_liquido": 2391.82,
+    "pgj": false,
+    "na_aba": true
    }
   ],
   "abas": [
@@ -334,10 +382,15 @@
     "saida": "2026-11-26",
     "retorno": "2026-11-28",
     "revogacao": false,
-    "pessoa": "Dra. LORENA BRASILEIRO CATUNDA",
+    "evento": "CURSO DE VITALICIAMENTO",
+    "pessoa": "Lorena Brasileiro Catunda",
+    "membro": true,
     "qtd": 2,
     "valor_unitario": 1195.91,
-    "valor_total": 2391.82
+    "valor_total": 2391.82,
+    "valor_liquido": 2391.82,
+    "pgj": false,
+    "na_aba": true
    }
   ],
   "abas": [
@@ -363,10 +416,15 @@
     "saida": "2026-11-18",
     "retorno": "2026-11-19",
     "revogacao": false,
+    "evento": "Mês do Júri",
     "pessoa": "Klecyus Weyne de Oliveira Costa",
+    "membro": true,
     "qtd": 2,
     "valor_unitario": 1258.85,
-    "valor_total": 2517.7
+    "valor_total": 2517.7,
+    "valor_liquido": 2517.7,
+    "pgj": false,
+    "na_aba": true
    }
   ],
   "abas": [
@@ -392,10 +450,15 @@
     "saida": "2026-11-26",
     "retorno": "2026-11-27",
     "revogacao": false,
+    "evento": "Mês do Júri",
     "pessoa": "Klecyus Weyne de Oliveira Costa",
+    "membro": true,
     "qtd": 2,
     "valor_unitario": 1258.85,
-    "valor_total": 2517.7
+    "valor_total": 2517.7,
+    "valor_liquido": 2517.7,
+    "pgj": false,
+    "na_aba": true
    }
   ],
   "abas": [
@@ -421,39 +484,15 @@
     "saida": "2026-11-27",
     "retorno": "2026-11-28",
     "revogacao": false,
-    "pessoa": "Dra. MARIANA PINHEIRO DE MACÊDO CORREA",
+    "evento": "Curso de Vitaliciamento",
+    "pessoa": "Mariana Pinheiro de Macêdo Correa",
+    "membro": true,
     "qtd": 2,
     "valor_unitario": 1195.91,
-    "valor_total": 2391.82
-   }
-  ],
-  "abas": [
-   "diarias"
-  ],
-  "data": "2026-12-02",
-  "edicao": 2390,
-  "edicao_id": 2803
- },
- {
-  "ato_id": "278130",
-  "grupo": "ATOS DA SECRETARIA DE GESTÃO DE PESSOAS",
-  "texto": "Portaria Nº 9630/2026/SERH\nFortaleza, 19 de outubro de 2026\nSecretaria de Gestão de Pessoas\nPortaria nº 9630/2026\nO PROCURADOR-GERAL DE JUSTIÇA DO ESTADO DO\nCEARÁ, ou seu substituto legal na forma da Lei Complementar\nn° 72/2008 (Lei Orgânica e Estatuto do Ministério Público do\nEstado do Ceará), bem como a autoridade com poderes\ndelegados, abaixo subscrito, no uso de suas atribuições legais;\nCONSIDERANDO o  teor do Processo de Gestão\nAdministrativa n° 31.00171116/2026-18.\nRESOLVE CONCEDER ao Servidor LUCAS MARCIO\nMARQUES DE OLIVEIRA, Cabo da Policia Militar  ,\nmatrícula funcional n° 21429813, lotado na Assistência Militar\ndo Ministério Público, o pagamento de 02 diárias, cada uma no\nvalor unitário de R$ 415,00, totalizando R$ 830,00,\ndescontando o Auxilio Alimentação de R$ 154,47 do total de\ndiárias, totalizando o montante individual de R$ 675,53, ao\nServidor GABRIEL YURI DE FREITAS, Cabo da Policia\nMilitar, matrícula funcional n° 21666610, lotado na Assistência\nMilitar do Ministério Público, o pagamento de 02 diárias, cada\numa no valor unitário de R$ 415,00, totalizando R$ 830,00,\ndescontando o Auxilio Alimentação de R$ 154,47 do total de\ndiárias, totalizando o montante individual de R$ 675,53,\nperfazendo o valor total das verbas indenizatórias em R$\n1.351,06, em virtude do evento Acompanhamento Especial,\nrealizado em Juazeiro do Norte/CE, no período de 19/10/2026 a\n20/10/2026, com saída no dia 19/10/2026 e retorno no dia\n20/10/2026, devendo a despesa correr por conta de verba\nprópria da Procuradoria-Geral de Justiça.\nRegistre-se. Publique-se. Cumpra-se.\nFortaleza, aos 02 de Dezembro de 2026.\nFrancisco Diassis Alves Leitão\nSubprocurador-Geral de Justiça de Administração",
-  "titulo": "Portaria Nº 9630/2026/SERH",
-  "tipo": "Portaria",
-  "numero": "9630/2026/SERH",
-  "data_ato": "2026-10-19",
-  "diarias": [
-   {
-    "destino": "Juazeiro do Norte/CE",
-    "inicio": "2026-10-19",
-    "fim": "2026-10-20",
-    "saida": "2026-10-19",
-    "retorno": "2026-10-20",
-    "revogacao": false,
-    "pessoa": "Lucas Marcio Marques de Oliveira",
-    "qtd": 2,
-    "valor_unitario": 415.0,
-    "valor_total": 830.0
+    "valor_total": 2391.82,
+    "valor_liquido": 2391.82,
+    "pgj": false,
+    "na_aba": true
    }
   ],
   "abas": [
@@ -479,10 +518,15 @@
     "saida": "2026-11-26",
     "retorno": "2026-11-28",
     "revogacao": false,
+    "evento": "IX Curso de Ingresso e Vitaliciamento dos membros do Ministério Público do Estado do Ceará",
     "pessoa": "Lucas Morais de Carvalho",
+    "membro": true,
     "qtd": 3,
     "valor_unitario": 1195.91,
-    "valor_total": 3587.73
+    "valor_total": 3587.73,
+    "valor_liquido": 3587.73,
+    "pgj": false,
+    "na_aba": true
    }
   ],
   "abas": [
@@ -508,68 +552,15 @@
     "saida": "2026-09-29",
     "retorno": "2026-10-02",
     "revogacao": false,
+    "evento": "Reuniões regionais para alinhar ações de segurança e combater crimes eleitorais no pleito de 2026",
     "pessoa": "Daniel Formiga Porto",
+    "membro": true,
     "qtd": 4,
     "valor_unitario": 1325.11,
-    "valor_total": 5300.43
-   }
-  ],
-  "abas": [
-   "diarias"
-  ],
-  "data": "2026-12-02",
-  "edicao": 2390,
-  "edicao_id": 2803
- },
- {
-  "ato_id": "278143",
-  "grupo": "ATOS DA SECRETARIA DE GESTÃO DE PESSOAS",
-  "texto": "Portaria Nº 9633/2026/SERH\nFortaleza, 15 de novembro de 2026\nSecretaria de Gestão de Pessoas\nPortaria nº 9633/2026\nO PROCURADOR-GERAL DE JUSTIÇA DO ESTADO DO\nCEARÁ, ou seu substituto legal na forma da Lei Complementar\nn° 72/2008 (Lei Orgânica e Estatuto do Ministério Público do\nEstado do Ceará), bem como a autoridade com poderes\ndelegados, abaixo subscrito, no uso de suas atribuições legais;\nCONSIDERANDO o  teor do Processo de Gestão\nAdministrativa n° 31.00169286/2026-55.\nR E S O L V E  C O N C E D E R   à  D r a .   J U L I A N A\nCRONEMBERGER DE NEGREIROS MOURA, Promotora de\nJustiça, matrícula funcional n° 13686718, titular da 9ª\nPromotoria de Justiça de Sobral, o pagamento de 05 diárias,\ncada uma no valor unitário de R$ 1.325,11, totalizando o\nmontante individual de R$ 6.625,53, em virtude do evento 40ª\nReunião da SENACON e XVIII Congresso Brasileiro de\nDireito do Consumidor, realizado em Fortaleza/CE, no período\nde 16/11/2026 a 19/11/2026, com saída no dia 15/11/2026 e\nretorno no dia 19/11/2026, devendo a despesa correr por conta\nde verba própria da Procuradoria-Geral de Justiça.\nRegistre-se. Publique-se. Cumpra-se.\nFortaleza, aos 02 de Dezembro de 2026.\nFrancisco Diassis Alves Leitão\nSubprocurador-Geral de Justiça de Administração",
-  "titulo": "Portaria Nº 9633/2026/SERH",
-  "tipo": "Portaria",
-  "numero": "9633/2026/SERH",
-  "data_ato": "2026-11-15",
-  "diarias": [
-   {
-    "destino": "Fortaleza/CE",
-    "inicio": "2026-11-16",
-    "fim": "2026-11-19",
-    "saida": "2026-11-15",
-    "retorno": "2026-11-19",
-    "revogacao": false,
-    "pessoa": "",
-    "qtd": 5,
-    "valor_unitario": 1325.11,
-    "valor_total": 6625.53
-   }
-  ],
-  "abas": [
-   "diarias"
-  ],
-  "data": "2026-12-02",
-  "edicao": 2390,
-  "edicao_id": 2803
- },
- {
-  "ato_id": "278145",
-  "grupo": "ATOS DA SECRETARIA DE GESTÃO DE PESSOAS",
-  "texto": "Portaria Nº 9634/2026/SERH\nFortaleza, 6 de novembro de 2026\nSecretaria de Gestão de Pessoas\nPortaria nº 9634/2026\nO PROCURADOR-GERAL DE JUSTIÇA DO ESTADO DO\nCEARÁ, ou seu substituto legal na forma da Lei Complementar\nn° 72/2008 (Lei Orgânica e Estatuto do Ministério Público do\nEstado do Ceará), bem como a autoridade com poderes\ndelegados, abaixo subscrito, no uso de suas atribuições legais;\nCONSIDERANDO o  teor do Processo de Gestão\nAdministrativa n° 31.00169870/2026-98.\nRESOLVE CONCEDER ao Servidor AGBERTO MOREIRA\nCORDEIRO, Assessor Jurídico I, matrícula funcional n°\n22055119, lotado na Promotoria de Justiça de Assaré, o\npagamento de 01 diária, no valor unitário de R$ 415,00,\ndescontando o Auxilio Alimentação de R$ 77,23 do total de\ndiárias, totalizando o montante individual de R$ 337,77, em\nvirtude do evento Deslocamento para comarca vinculada de\nTarrafas/CE, realizado em Tarrafas/CE, no dia 06/11/2026,\ndevendo a despesa correr por conta de verba própria da\nProcuradoria-Geral de Justiça.\nRegistre-se. Publique-se. Cumpra-se.\nFortaleza, aos 02 de Dezembro de 2026.\nFrancisco Diassis Alves Leitão\nSubprocurador-Geral de Justiça de Administração",
-  "titulo": "Portaria Nº 9634/2026/SERH",
-  "tipo": "Portaria",
-  "numero": "9634/2026/SERH",
-  "data_ato": "2026-11-06",
-  "diarias": [
-   {
-    "destino": "Tarrafas/CE",
-    "inicio": "2026-11-06",
-    "fim": "2026-11-06",
-    "saida": "",
-    "retorno": "",
-    "revogacao": false,
-    "pessoa": "Agberto Moreira Cordeiro",
-    "qtd": 1,
-    "valor_unitario": 415.0,
-    "valor_total": 337.77
+    "valor_total": 5300.44,
+    "valor_liquido": 5300.43,
+    "pgj": false,
+    "na_aba": true
    }
   ],
   "abas": [
@@ -595,10 +586,15 @@
     "saida": "2026-11-27",
     "retorno": "2026-11-28",
     "revogacao": false,
+    "evento": "Curso de Vitaliciamento",
     "pessoa": "Guilherme Martins Lima",
+    "membro": true,
     "qtd": 2,
     "valor_unitario": 1195.91,
-    "valor_total": 2391.82
+    "valor_total": 2391.82,
+    "valor_liquido": 2391.82,
+    "pgj": false,
+    "na_aba": true
    }
   ],
   "abas": [
@@ -624,10 +620,15 @@
     "saida": "2026-11-27",
     "retorno": "2026-11-28",
     "revogacao": false,
+    "evento": "IX Curso de Ingresso e Vitaliciamento dos membros do Ministério Público do Estado do Ceará",
     "pessoa": "Bruno Moretti Ferreira da Silva",
+    "membro": true,
     "qtd": 2,
     "valor_unitario": 1195.91,
-    "valor_total": 2391.82
+    "valor_total": 2391.82,
+    "valor_liquido": 2391.82,
+    "pgj": false,
+    "na_aba": true
    }
   ],
   "abas": [
@@ -653,10 +654,15 @@
     "saida": "2026-11-27",
     "retorno": "2026-11-28",
     "revogacao": false,
+    "evento": "IX Curso de Ingresso e Vitaliciamento dos membros do Ministério Público do Estado do Ceará",
     "pessoa": "Francisco Atylla Trajano Bezerra",
+    "membro": true,
     "qtd": 2,
     "valor_unitario": 1195.91,
-    "valor_total": 2391.82
+    "valor_total": 2391.82,
+    "valor_liquido": 2391.82,
+    "pgj": false,
+    "na_aba": true
    }
   ],
   "abas": [
@@ -682,10 +688,15 @@
     "saida": "",
     "retorno": "",
     "revogacao": false,
+    "evento": "MÊS DO JÚRI",
     "pessoa": "Danilo de Freitas",
+    "membro": true,
     "qtd": 1,
     "valor_unitario": 1258.85,
-    "valor_total": 1258.85
+    "valor_total": 1258.85,
+    "valor_liquido": null,
+    "pgj": false,
+    "na_aba": true
    }
   ],
   "abas": [
@@ -711,10 +722,15 @@
     "saida": "2026-11-27",
     "retorno": "2026-11-28",
     "revogacao": false,
+    "evento": "IX Curso de Ingresso e Vitaliciamento dos membros do Ministério Público do Estado do Ceará",
     "pessoa": "Leandro Ramalho Pessoa Negromonte",
+    "membro": true,
     "qtd": 2,
     "valor_unitario": 1195.91,
-    "valor_total": 2391.82
+    "valor_total": 2391.82,
+    "valor_liquido": 2391.82,
+    "pgj": false,
+    "na_aba": true
    }
   ],
   "abas": [
@@ -740,10 +756,15 @@
     "saida": "",
     "retorno": "",
     "revogacao": false,
+    "evento": "operação",
     "pessoa": "Danilo de Freitas",
+    "membro": true,
     "qtd": 1,
     "valor_unitario": 1258.85,
-    "valor_total": 1258.85
+    "valor_total": 1258.85,
+    "valor_liquido": null,
+    "pgj": false,
+    "na_aba": true
    }
   ],
   "abas": [
@@ -769,10 +790,15 @@
     "saida": "",
     "retorno": "",
     "revogacao": false,
+    "evento": "Mês Nacional do Júri",
     "pessoa": "Erick Alves Pessoa",
+    "membro": true,
     "qtd": 1,
     "valor_unitario": 1325.11,
-    "valor_total": 1325.11
+    "valor_total": 1325.11,
+    "valor_liquido": null,
+    "pgj": false,
+    "na_aba": true
    }
   ],
   "abas": [
@@ -798,10 +824,15 @@
     "saida": "",
     "retorno": "",
     "revogacao": false,
+    "evento": "COORDENADOR NUDAF - BASE 3",
     "pessoa": "Gleydson Leanndro Carneiro Pereira",
+    "membro": true,
     "qtd": 1,
     "valor_unitario": 1258.85,
-    "valor_total": 1258.85
+    "valor_total": 1258.85,
+    "valor_liquido": null,
+    "pgj": false,
+    "na_aba": true
    }
   ],
   "abas": [
