@@ -21,7 +21,7 @@ Baixa todo dia o Diário Oficial Eletrônico do MPCE (<https://consultaexternado
 1. `src/coletar.py` consulta `/edicoes?data=` para cada dia dos últimos 7 (idempotente), baixa o PDF de cada edição nova, extrai o texto respeitando as duas colunas e segmenta pelos marcadores "Início/Final do ato".
 2. `src/classifica.py` aplica as regras. Só os atos relevantes são gravados em `data/atos/AAAA-MM-DD-<edição>.json` (o PDF não é versionado); `data/estado.json` registra o que já foi processado.
 3. `src/site.py` agrega tudo em `docs/dados.js`. O `docs/index.html` funciona abrindo o arquivo direto no navegador.
-4. GitHub Actions (`.github/workflows/coleta.yml`) roda todo dia às 07h30 (Fortaleza) e faz commit se houver novidade.
+4. GitHub Actions (`.github/workflows/coleta.yml`) roda à noite, a partir das 20h (Fortaleza), com novas tentativas até pouco depois da meia-noite, e faz commit se houver novidade.
 
 ## Uso manual
 

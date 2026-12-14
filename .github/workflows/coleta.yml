@@ -2,7 +2,10 @@ name: Coleta diária do DOE-MPCE
 
 on:
   schedule:
-    - cron: "30 10 * * *"   # 07h30 em Fortaleza (UTC-3)
+    # Fortaleza = UTC-3. O agendador do GitHub atrasa e às vezes pula disparos,
+    # por isso há várias tentativas; sem edição nova, nada é enviado nem gravado.
+    - cron: "7,37 23 * * *"     # 20h07 e 20h37
+    - cron: "7 0,1,2,3 * * *"   # 21h07 a 00h07
   workflow_dispatch:
     inputs:
       desde:
@@ -45,13 +48,16 @@ jobs:
           cache-dependency-path: requirements.txt
       - run: pip install -r requirements.txt
       - name: Coletar
+        id: coletar
         run: |
           args=""
           [ -n "${{ inputs.desde }}" ] && args="$args --desde ${{ inputs.desde }}"
           [ -n "${{ inputs.ate }}" ] && args="$args --ate ${{ inputs.ate }}"
           [ "${{ inputs.refazer }}" = "true" ] && args="$args --refazer"
           python src/coletar.py $args
+          [ -n "$(git status --porcelain data)" ] && echo "novo=true" >> "$GITHUB_OUTPUT" || true
       - name: Gerar site
+        if: github.event_name != 'schedule' || steps.coletar.outputs.novo == 'true'
         run: python src/site.py
       - name: Briefing por e-mail
         env:
